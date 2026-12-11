@@ -109,6 +109,9 @@ import com.microsoft.identity.common.java.telemetry.TelemetryEventStrings;
 import com.mxtech.SkinViewInflater;
 import com.mxtech.app.Apps;
 import com.mxtech.bean.TranslateInfo;
+import com.mxtech.autodub.AutoDub;
+import com.mxtech.autodub.AutoDubActivity;
+import com.mxtech.autodub.AutoDubController;
 import com.mxtech.cast.CastActivity;
 import com.mxtech.media.FFPlayer;
 import com.mxtech.media.InterfaceC3562a;
@@ -364,6 +367,9 @@ import p000.Z10;
 /* JADX INFO: loaded from: /home/ubuntu/mx-apk-build/build/apk/classes.dex */
 @TargetApi(14)
 public class ActivityScreen extends ActivityC3741d implements SubView.InterfaceC3958a, InterfaceC0031AK, SurfaceHolder.Callback, View.OnTouchListener, SeekBar.OnSeekBarChangeListener, PlaybackController.InterfaceC3978b, PlayService.InterfaceC3953f, RunnableC3915c.a, C3767l.c, ActionBar.InterfaceC2259a, Handler.Callback, DialogInterfaceOnDismissListenerC1329Ps.a, M90.InterfaceC1020a, C3792m.a, DialogInterfaceOnDismissListenerC3669f.c, RunnableC6940br0.InterfaceC2851a, View.OnSystemUiVisibilityChangeListener, InterfaceC8104rr0, InterfaceC5357rg, InterfaceC6749Xy0, InterfaceC1840WK, C3766k.c, BookmarkSeekBar.InterfaceC3799a, InterfaceC5750wD {
+
+    private static final int AUTO_DUB_MENU_ID = 0x7f0b9001;
+    private static final int AUTO_DUB_REQUEST = 7402;
 
     /* JADX INFO: renamed from: A4 */
     public static HashMap f20976A4;
@@ -796,6 +802,8 @@ public class ActivityScreen extends ActivityC3741d implements SubView.InterfaceC
 
     /* JADX INFO: renamed from: i0 */
     public C3767l f21126i0;
+
+    private AutoDubController autoDubController;
 
     /* JADX INFO: renamed from: i1 */
     public int f21127i1;
@@ -8266,6 +8274,10 @@ public class ActivityScreen extends ActivityC3741d implements SubView.InterfaceC
             return true;
         }
         int itemId = menuItem.getItemId();
+        if (itemId == AUTO_DUB_MENU_ID) {
+            startActivityForResult(new Intent(this, AutoDubActivity.class), AUTO_DUB_REQUEST);
+            return true;
+        }
         if (itemId == 16908332) {
             m11072G4(-1, "user");
             try {
@@ -9966,6 +9978,25 @@ public class ActivityScreen extends ActivityC3741d implements SubView.InterfaceC
                 finish();
             }
         }
+        if (i == AUTO_DUB_REQUEST && i2 == RESULT_OK && intent != null) {
+            String path = intent.getStringExtra(AutoDubActivity.EXTRA_TRANSLATED_SRT);
+            String target = intent.getStringExtra(AutoDubActivity.EXTRA_TARGET_LANGUAGE);
+            if (path != null && target != null && this.f21126i0 != null && this.f21126i0.f21589U != null) {
+                if (this.autoDubController != null) {
+                    this.autoDubController.stop();
+                    this.autoDubController = null;
+                }
+                try {
+                    String localeTag = "hi".equalsIgnoreCase(target) ? "hi-IN" : "gu-IN";
+                    this.autoDubController = AutoDub.fromSrt(this, this.f21126i0.f21589U,
+                            new File(path), AutoDub.language(localeTag));
+                    this.autoDubController.start();
+                    Toast.makeText(this, "Auto dubbing started", Toast.LENGTH_SHORT).show();
+                } catch (IOException error) {
+                    Toast.makeText(this, "Auto dubbing failed: " + error.getMessage(), Toast.LENGTH_LONG).show();
+                }
+            }
+        }
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
@@ -10563,6 +10594,10 @@ public class ActivityScreen extends ActivityC3741d implements SubView.InterfaceC
         SubMenu subMenu5;
         SubMenu subMenu6;
         getMenuInflater().inflate(C5721vs.f32715g ? 2131623952 : 2131623953, menu);
+        if (menu.findItem(AUTO_DUB_MENU_ID) == null) {
+            menu.add(0, AUTO_DUB_MENU_ID, 98, "Auto Translate / Dub")
+                    .setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER);
+        }
         MenuItem menuItemFindItem2 = menu.findItem(2131363503);
         this.f21005F2 = menuItemFindItem2;
         if (menuItemFindItem2 != null && C7099e20.m12275a(menuItemFindItem2) != null) {
@@ -10662,6 +10697,10 @@ public class ActivityScreen extends ActivityC3741d implements SubView.InterfaceC
 
     @Override // com.mxtech.videoplayer.ActivityC3741d, p000.AbstractActivityC4478hV, p000.ActivityC4555iV, androidx.appcompat.app.ActivityC2269e, androidx.fragment.app.ActivityC2523m, android.app.Activity
     public final void onDestroy() {
+        if (this.autoDubController != null) {
+            this.autoDubController.stop();
+            this.autoDubController = null;
+        }
         C5436sS c5436sS = this.f21202x2;
         if (c5436sS != null) {
             c5436sS.m15022d(this.f21206y2);

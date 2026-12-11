@@ -292,6 +292,9 @@
                 android:resource="@xml/shortcuts" />
         </activity>
         <activity
+            android:name="com.mxtech.autodub.AutoDubActivity"
+            android:exported="false" />
+        <activity
             android:theme="@style/Platform.Theme.MX"
             android:name="com.mxtech.videoplayer.pro.UsbActivityMediaList"
             android:configChanges="keyboardHidden|orientation|screenSize" />
