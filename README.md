@@ -14,6 +14,3 @@ This repository is organized to look and open like a conventional Android Studio
 
 Open the repository root in Android Studio and allow Gradle sync.
 
-## Important limitation
-
-The input was an APKTool-decompiled archive, not the original developer repository. The Java files are JADX-reconstructed/decompiled code; class names may be obfuscated and some files may contain decompiler fallback code. This is therefore suitable for browsing and further reverse-engineering, but it is not guaranteed to compile or match the original source exactly.
