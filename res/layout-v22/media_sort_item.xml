@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:paddingTop="@dimen/dp11"
+    android:paddingBottom="@dimen/dp11"
+    android:layout_width="@dimen/dp188"
+    android:layout_height="wrap_content"
+    android:paddingVertical="@dimen/dp11"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_sort"
+        android:layout_width="@dimen/dp20"
+        android:layout_height="@dimen/dp20"
+        android:layout_marginStart="@dimen/dp19"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__505a78_dadde4__light"
+        android:ellipsize="end"
+        android:id="@id/tv_sort"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp12"
+        android:layout_marginEnd="@dimen/dp10"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iv_sort"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="textColor" />
+</androidx.constraintlayout.widget.ConstraintLayout>

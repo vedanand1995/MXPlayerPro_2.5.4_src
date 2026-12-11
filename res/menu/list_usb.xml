@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/ic_action_media_scan"
+        android:id="@id/media_scan"
+        android:menuCategory="container"
+        android:orderInCategory="2"
+        android:title="@string/refresh"
+        android:alphabeticShortcut="r"
+        app:showAsAction="always" />
+</menu>

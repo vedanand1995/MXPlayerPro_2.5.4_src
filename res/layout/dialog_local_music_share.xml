@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/root_view"
+    android:background="@color/transparent"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="@id/bg"
+        android:background="@color/mxskin__local_share_navi_background__light"
+        android:layout_width="@dimen/dp360"
+        android:layout_height="fill_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="background" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/cl_bottom"
+        android:background="@color/transparent"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+        <FrameLayout
+            android:id="@id/fl_ad_container"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/dp10"
+            app:layout_constraintBottom_toTopOf="@id/content" />
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/content"
+            android:background="@drawable/mxskin__bg_local_share__light"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:mxSkin="background">
+            <TextView
+                android:textSize="@dimen/sp18"
+                android:textStyle="normal"
+                android:textColor="@color/mxskin__smb_dialog_title_color__light"
+                android:id="@id/title_share"
+                android:paddingTop="@dimen/dp16"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/dp48"
+                android:text="@string/share"
+                android:lineSpacingExtra="4.0sp"
+                android:fontFamily="@font/font_muli_semibold"
+                android:paddingStart="@dimen/dp16"
+                android:paddingEnd="@dimen/dp16"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:mxSkin="textColor" />
+            <View
+                android:id="@id/divider"
+                android:background="@color/mxskin__local_share_split_line__light"
+                android:layout_width="fill_parent"
+                android:layout_height="1.0dip"
+                app:layout_constraintTop_toBottomOf="@id/title_share"
+                app:mxSkin="background" />
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@id/view_pager"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/dp212"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/title_share" />
+            <com.mxtech.videoplayer.menu.DotIndicator
+                android:id="@id/indicator"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp16"
+                app:dotColor="#333c8cf0"
+                app:dotHighlightColor="@color/dark_sky_blue"
+                app:dotHighlightPos="0"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/view_pager" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

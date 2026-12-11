@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:background="@color/transparent"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:layout_gravity="center"
+        android:id="@id/loading_layout"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/mxskin__ffffff_26374c__light"
+        app:cardCornerRadius="@dimen/dp2"
+        app:cardElevation="@dimen/dp4"
+        app:mxSkin="cardBackgroundColor">
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="@dimen/dp20"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <com.mxtech.cast.controller.view.AutoRotateView
+                android:layout_gravity="center_vertical"
+                android:layout_width="@dimen/dp24"
+                android:layout_height="@dimen/dp24"
+                android:src="@drawable/ic_loading" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="@dimen/sp14"
+                android:textColor="@color/mxskin__505a78_dadde4__light"
+                android:ellipsize="end"
+                android:layout_gravity="center_vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/version_checking"
+                android:fontFamily="@font/font_semibold"
+                android:layout_marginStart="@dimen/dp12"
+                app:mxSkin="textColor" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView
+        android:layout_gravity="center"
+        android:visibility="visible"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/mxskin__ffffff_26374c__light"
+        app:cardCornerRadius="@dimen/dp2"
+        app:cardElevation="@dimen/dp4"
+        app:mxSkin="cardBackgroundColor">
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:orientation="vertical"
+            android:id="@id/latest_layout"
+            android:padding="@dimen/dp20"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="@dimen/sp16"
+                android:textStyle="normal"
+                android:textColor="@color/mxskin__35344c_dadde4__light"
+                android:layout_gravity="center_vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/version_checking_uptodate"
+                android:includeFontPadding="false"
+                android:lineSpacingExtra="@dimen/sp10"
+                android:fontFamily="@font/font_regular"
+                app:mxSkin="textColor" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="@dimen/sp14"
+                android:textStyle="normal"
+                android:textColor="@color/mxskin__smb_dialog_connect__light"
+                android:layout_gravity="end"
+                android:id="@id/ok_tv"
+                android:padding="@dimen/dp8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp20"
+                android:text="@string/okay_small"
+                android:letterSpacing="0.02"
+                app:fontFamily="@font/font_muli_bold"
+                app:mxSkin="textColor" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

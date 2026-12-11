@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d елемента са добавени</item>
+        <item quantity="one">%1$d елемент е добавен</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">Избрани са %1$d албума</item>
+        <item quantity="one">Избран е %1$d албум</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">Избрани са %1$d изпълнители</item>
+        <item quantity="one">Избран е %1$d изпълнител</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Вече има файлове със същото име. Следните файлове ще бъдат заменени с нови.</item>
+        <item quantity="one">Вече има файл със същото име. Следният файл ще бъде заменен с новия.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Наистина ли искате да изтриете тези елементи?</item>
+        <item quantity="one">Наистина ли искате да изтриете</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d дни</item>
+        <item quantity="one">%1$d ден</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d файла</item>
+        <item quantity="one">%1$d файл</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d папки</item>
+        <item quantity="one">%1$d папка</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d часа</item>
+        <item quantity="one">%1$d час</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">Избрани са %1$d елемента</item>
+        <item quantity="one">Избран е %1$d елемент</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d елемента</item>
+        <item quantity="one">%1$d елемент</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d медийни файла</item>
+        <item quantity="one">%1$d медиен файл</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d минути</item>
+        <item quantity="one">%1$d минута</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d видеоклипа</item>
+        <item quantity="one">%1$d видеоклип</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">Наистина ли искате да изтриете тези албуми?</item>
+        <item quantity="one">Наистина ли искате да изтриете този албум?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">Наистина ли искате да изтриете тези изпълнители?</item>
+        <item quantity="one">Наистина ли искате да изтриете този изпълнител?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">Наистина ли искате да изтриете тези папки?</item>
+        <item quantity="one">Наистина ли искате да изтриете тази папка?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">Наистина ли искате да изтриете тези песни?</item>
+        <item quantity="one">Наистина ли искате да изтриете тази песен?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Наистина ли искате да премахнете тези видеоклипове?</item>
+        <item quantity="one">Наистина ли искате да премахнете този видеоклип?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Следните файлове ще бъдат изтрити завинаги.</item>
+        <item quantity="one">Следният файл ще бъде изтрит завинаги.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Следните елементи ще бъдат изтрити завинаги.</item>
+        <item quantity="one">Следният елемент ще бъде изтрит завинаги.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">файлове</item>
+        <item quantity="one">файл</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">Избрани са %1$d папки</item>
+        <item quantity="one">Избрана е %1$d папка</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">папки</item>
+        <item quantity="one">папка</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d часа</item>
+        <item quantity="one">%1$d час</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d елемента</item>
+        <item quantity="one">%1$d елемент</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d елемента са копирани.</item>
+        <item quantity="one">%1$d елемент е копиран.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d елемента са преместени.</item>
+        <item quantity="one">%1$d елемент е преместен.</item>
+    </plurals>
+    <plurals name="media_manager_large_music_tips">
+        <item quantity="other">%1$d музикални файла с размер над 50 MB могат да бъдат почистени</item>
+        <item quantity="one">%1$d музикален файл над 50 MB може да бъде почистен</item>
+    </plurals>
+    <plurals name="media_manager_large_video_tips">
+        <item quantity="other">%1$d видеоклипа над 50MB могат да бъдат почистени</item>
+        <item quantity="one">%1$d видеоклип над 50MB може да бъде почистен</item>
+    </plurals>
+    <plurals name="media_manager_watched_video_tips">
+        <item quantity="other">%1$d гледани видеоклипа могат да бъдат изчистени</item>
+        <item quantity="one">%1$d гледан видеоклип може да бъде почистен</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d минути</item>
+        <item quantity="one">%1$d минута</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d файла ще бъдат заключени в личната ви папка и ще бъдат достъпни само от вас.</item>
+        <item quantity="one">%1$d файл ще бъде заключен в личната ви папка и ще бъде достъпен само от вас.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d нови известия</item>
+        <item quantity="one">%d ново известие</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">Песните са изтрити от любимите.</item>
+        <item quantity="one">Песента е изтрита от любимите.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">Песните са изтрити от плейлиста.</item>
+        <item quantity="one">Песента е изтрита от плейлиста.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">Избрани са %1$d песни</item>
+        <item quantity="one">Избрана е %1$d песен</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Добавяне към плейлист (%1$d видеоклипа)</item>
+        <item quantity="one">Добавяне към плейлист (%1$d видеоклип)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Добавяне на %1$d видеоклипа към плейлист</item>
+        <item quantity="one">Добавяне на %1$d видеоклип към плейлист</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">Избрани са %1$d видеоклипа</item>
+        <item quantity="one">Избран е %1$d видеоклип</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d песни</item>
+        <item quantity="one">%1$d песен</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d песни</item>
+        <item quantity="one">%1$d песен</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d видеоклипа</item>
+        <item quantity="one">%1$d видеоклип</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s байта)</item>
+        <item quantity="one">%1$s (%2$s байта)</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">Наистина ли искате да премахнете тези песни?</item>
+        <item quantity="one">Наистина ли искате да премахнете тази песен?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d секунди</item>
+        <item quantity="one">%1$d секунда</item>
+    </plurals>
+    <plurals name="share_notification_complete_info">
+        <item quantity="other">%1$d файла са прехвърлени</item>
+        <item quantity="one">%1$d файл е прехвърлен</item>
+    </plurals>
+    <plurals name="share_notification_transmission_progress">
+        <item quantity="other">%1$d файла се прехвърлят…</item>
+        <item quantity="one">%1$d файл се прехвърля…</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">Избрани са %1$d песни</item>
+        <item quantity="one">Избрана е %1$d песен</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d файла са заключени успешно. Можете да получите достъп от менюто вляво → Лична папка.</item>
+        <item quantity="one">%1$d файл е заключен успешно. Можете да получите достъп от менюто вляво → Лична папка.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d файла са добавени успешно. Можете да зададете ПИН, за да защитите поверителността си.</item>
+        <item quantity="one">%1$d файл е добавен успешно. Можете да зададете ПИН, за да защитите поверителността си.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d файла са успешно заключени в личната ви папка.</item>
+        <item quantity="one">%1$d файл е успешно заключен в личната ви папка.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d файла са успешно възстановени от личната ви папка.</item>
+        <item quantity="one">%1$d файл е успешно възстановен от личната ви папка.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Отключване на %1$d видеоклипа?</item>
+        <item quantity="one">Отключване на %1$d видео?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">видеоклипа</item>
+        <item quantity="one">видеоклип</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d видеоклипа</item>
+        <item quantity="one">%1$d видеоклип</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Видеоклиповете ще бъдат преместени в публични.</item>
+        <item quantity="one">Видеото ще бъде преместено в публични.</item>
+    </plurals>
+</resources>

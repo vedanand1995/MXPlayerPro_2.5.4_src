@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/dp36"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:id="@id/card_progress"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:elevation="0.0dip"
+        app:cardCornerRadius="@dimen/dp2">
+        <ProgressBar
+            android:id="@id/pb_progress"
+            android:background="@android:color/transparent"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:max="100"
+            android:progress="0"
+            android:progressDrawable="@drawable/progress_bar_torrent_plugin_download"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            style="?android:progressBarStyleHorizontal" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/_ffffff"
+            android:gravity="center"
+            android:id="@id/tv_progress"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:lineSpacingExtra="@dimen/sp4"
+            android:fontFamily="@font/font_muli_semibold" />
+    </androidx.cardview.widget.CardView>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:enabled="false"
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__selector_torrent_download_text_color__light"
+        android:gravity="center"
+        android:id="@id/tv_download"
+        android:background="@drawable/torrent_download_btn_background_selector"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:foreground="?selectableItemBackground"
+        android:text="@string/torrent_download_button_text"
+        android:lineSpacingExtra="@dimen/sp4"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/_ffffff"
+        android:gravity="center"
+        android:id="@id/tv_retry"
+        android:background="@drawable/bg_3c8cf0_rectangle_corner_2dp"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:foreground="?selectableItemBackground"
+        android:text="@string/share_plugin_download_dialog_retry"
+        android:lineSpacingExtra="@dimen/sp4"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="textColor" />
+</androidx.constraintlayout.widget.ConstraintLayout>

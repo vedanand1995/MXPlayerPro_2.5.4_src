@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:orientation="vertical"
+    android:id="@id/choose_folder_path_viewstub"
+    android:background="@color/guide_bg"
+    android:clickable="true"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:background="@drawable/mxskin__shape_corner_white_no_stroke__light"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_80"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_marginBottom="@dimen/dp_80"
+        app:mxSkin="background">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/back_title"
+            android:paddingLeft="@dimen/dp_14"
+            android:paddingRight="@dimen/dp_20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/path_title"
+            android:layout_alignBottom="@id/path_title"
+            app:mxSkin="tint"
+            app:srcCompat="@drawable/arrow_back_choose_px"
+            app:tint="@color/mxskin__choose_folder_path_text__light" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp_14"
+            android:textColor="@color/mxskin__choose_folder_path_text__light"
+            android:id="@id/path_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_16"
+            android:text="@string/choose_receiver_folder_path"
+            android:layout_centerHorizontal="true"
+            android:fontFamily="@font/font_muli_semibold"
+            app:mxSkin="textColor" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp_13"
+            android:textColor="@color/mxskin__choose_folder_path_bottom_btn__light"
+            android:id="@id/choose_path"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_20"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginRight="@dimen/dp_20"
+            android:text="/"
+            android:layout_below="@id/path_title"
+            android:fontFamily="@font/font_muli"
+            app:mxSkin="textColor" />
+        <LinearLayout
+            android:gravity="center"
+            android:id="@id/create_btn_layout"
+            android:background="@drawable/mxskin__choose_create_folder_btn__light"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp_36"
+            android:layout_marginLeft="@dimen/dp_20"
+            android:layout_marginTop="@dimen/dp_8"
+            android:layout_marginRight="@dimen/dp_20"
+            android:layout_below="@id/choose_path"
+            app:mxSkin="background">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@id/create_btn"
+                android:layout_alignBottom="@id/create_btn"
+                app:mxSkin="tint"
+                app:srcCompat="@drawable/add_24_px"
+                app:tint="@color/mxskin__choose_folder_path_text__light" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="@dimen/sp_14"
+                android:textColor="@color/mxskin__choose_folder_path_text__light"
+                android:gravity="center"
+                android:id="@id/create_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:text="@string/create_new_folder_path"
+                android:fontFamily="@font/font_muli_semibold"
+                app:mxSkin="textColor" />
+        </LinearLayout>
+        <FrameLayout
+            android:id="@id/declarepath_container"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_marginLeft="@dimen/dp_20"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginRight="@dimen/dp_20"
+            android:layout_above="@id/split_bottom"
+            android:layout_below="@id/create_btn_layout" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@id/split_bottom"
+            android:background="@color/choose_folder_path_hor_split"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp_2"
+            android:layout_above="@id/opt_layout"
+            android:elevation="4.0dip" />
+        <RelativeLayout
+            android:id="@id/opt_layout"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp_50"
+            android:layout_alignParentBottom="true">
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="@dimen/sp_14"
+                android:textColor="@color/mxskin__choose_folder_path_bottom_btn__light"
+                android:gravity="center"
+                android:id="@id/cancel_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:text="@string/choose_folder_path_cancle"
+                android:layout_alignRight="@id/span_line"
+                android:layout_alignParentLeft="true"
+                android:fontFamily="@font/font_muli_semibold"
+                app:mxSkin="textColor" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:gravity="center"
+                android:id="@id/span_line"
+                android:background="@color/mxskin__choose_folder_path_btn_split__light"
+                android:layout_width="@dimen/dp_1"
+                android:layout_height="@dimen/dp_27"
+                android:layout_centerInParent="true"
+                app:mxSkin="background" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="@dimen/sp_14"
+                android:textColor="@color/mxskin__choose_folder_path_bottom_btn__light"
+                android:gravity="center"
+                android:id="@id/ok_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:text="@string/choose_folder_path_sure"
+                android:layout_alignLeft="@id/span_line"
+                android:layout_alignParentRight="true"
+                android:fontFamily="@font/font_muli_semibold"
+                app:mxSkin="textColor" />
+        </RelativeLayout>
+    </RelativeLayout>
+</FrameLayout>

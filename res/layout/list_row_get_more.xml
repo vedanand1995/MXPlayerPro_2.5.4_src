@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mxtech.videoplayer.list.MediaListItemLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="54.0dip"
+    app:paddingLeftNoThumb="10.0dip"
+    style="?listItemStyle"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Button
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@android:color/white"
+        android:layout_gravity="center"
+        android:id="@id/btn_get_more"
+        android:background="@drawable/whats_app_download_more_btn_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="36.0dip"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginTop="8.0dip"
+        android:layout_marginRight="@dimen/dp16"
+        android:layout_marginBottom="8.0dip"
+        android:text="@string/get_more"
+        android:shadowColor="#3d000000"
+        android:textAllCaps="true"
+        android:fontFamily="@font/font_muli_semibold" />
+</com.mxtech.videoplayer.list.MediaListItemLayout>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/rl_root"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/dp140"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView
+        android:id="@id/bg_img"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:src="@drawable/bg_music_widget"
+        android:tint="@color/color_0071ff" />
+    <ImageView
+        android:background="@drawable/bg_gradient_music_widget"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <ImageView
+        android:id="@id/bg_disk"
+        android:layout_width="@dimen/dp72"
+        android:layout_height="@dimen/dp72"
+        android:layout_marginLeft="@dimen/dp16"
+        android:src="@drawable/bg_music_widget_disk"
+        android:layout_centerVertical="true" />
+    <FrameLayout
+        android:id="@id/fl_disk_view_rotate"
+        android:layout_width="@dimen/dp44"
+        android:layout_height="@dimen/dp44"
+        android:layout_marginLeft="@dimen/dp30"
+        android:layout_centerVertical="true" />
+    <ImageView
+        android:id="@id/disk_view"
+        android:layout_width="@dimen/dp44"
+        android:layout_height="@dimen/dp44"
+        android:layout_marginLeft="@dimen/dp30"
+        android:layout_centerVertical="true" />
+    <TextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/color_black_33"
+        android:ellipsize="marquee"
+        android:id="@id/tv_title"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp8"
+        android:layout_marginTop="@dimen/dp32"
+        android:layout_marginRight="@dimen/dp34"
+        android:text="@string/mx_player_music"
+        android:singleLine="true"
+        android:layout_toRightOf="@id/bg_disk"
+        android:lineSpacingExtra="6.0sp"
+        android:fontFamily="@font/font_muli_semibold"
+        android:layout_alignParentEnd="true"
+        android:letterSpacing="-0.01" />
+    <TextView
+        android:textSize="@dimen/sp12"
+        android:textStyle="normal"
+        android:textColor="@color/gray_99"
+        android:id="@id/tv_desc"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp8"
+        android:layout_marginRight="@dimen/dp34"
+        android:text="@string/artist"
+        android:maxLines="1"
+        android:layout_toRightOf="@id/bg_disk"
+        android:layout_below="@id/tv_title"
+        android:fontFamily="@font/font_muli"
+        android:layout_alignParentEnd="true" />
+    <ImageView
+        android:id="@id/iv_fav"
+        android:padding="@dimen/dp5"
+        android:layout_width="@dimen/dp34"
+        android:layout_height="@dimen/dp34"
+        android:layout_marginLeft="@dimen/dp3"
+        android:layout_marginBottom="@dimen/dp26"
+        android:src="@drawable/ic_music_widget_fav"
+        android:layout_toRightOf="@id/bg_disk"
+        android:layout_alignParentBottom="true" />
+    <ImageView
+        android:id="@id/iv_next"
+        android:padding="@dimen/dp4"
+        android:layout_width="@dimen/dp32"
+        android:layout_height="@dimen/dp32"
+        android:layout_marginRight="@dimen/dp30"
+        android:layout_marginBottom="@dimen/dp27"
+        android:src="@drawable/ic_play_next"
+        android:tint="@color/black"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true" />
+    <ImageView
+        android:id="@id/iv_play"
+        android:padding="@dimen/dp4"
+        android:layout_width="@dimen/dp32"
+        android:layout_height="@dimen/dp32"
+        android:layout_marginBottom="@dimen/dp27"
+        android:src="@drawable/mxskin__music_mini_player__dark"
+        android:tint="@color/black"
+        android:layout_toLeftOf="@id/iv_next"
+        android:layout_alignParentBottom="true" />
+    <ImageView
+        android:id="@id/iv_prev"
+        android:padding="@dimen/dp4"
+        android:layout_width="@dimen/dp32"
+        android:layout_height="@dimen/dp32"
+        android:layout_marginBottom="@dimen/dp27"
+        android:src="@drawable/ic_play_pre"
+        android:tint="@color/black"
+        android:layout_toLeftOf="@id/iv_play"
+        android:layout_alignParentBottom="true" />
+</RelativeLayout>

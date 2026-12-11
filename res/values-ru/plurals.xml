@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">треков вставлено: %1$d</item>
+        <item quantity="one">трек вставлен: %1$d</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">Выбрано %1$d альбомов</item>
+        <item quantity="one">Выбран %1$d альбом</item>
+        <item quantity="few">Выбрано %1$d альбома</item>
+        <item quantity="many">Выбрано %1$d альбомов</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">Выбрано %1$d исполнителей</item>
+        <item quantity="one">Выбран %1$d исполнитель</item>
+        <item quantity="few">Выбрано %1$d исполнителя</item>
+        <item quantity="many">Выбрано %1$d исполнителей</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Файлы с такими именами уже существуют. Следующие файлы будут заменены новыми.</item>
+        <item quantity="one">Файл с таким именем уже существует. Следующий файл будет заменен новым.</item>
+        <item quantity="few">Файлы с такими именами уже существуют. Следующие файлы будут заменены новыми.</item>
+        <item quantity="many">Файлы с такими именами уже существуют. Следующие файлы будут заменены новыми.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Хотите удалить эти элементы?</item>
+        <item quantity="one">Хотите удалить</item>
+        <item quantity="few">Хотите удалить эти элементы?</item>
+        <item quantity="many">Хотите удалить эти элементы?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d дней</item>
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дня</item>
+        <item quantity="many">%1$d дней</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d файлов</item>
+        <item quantity="one">%1$d файл</item>
+        <item quantity="few">%1$d файла</item>
+        <item quantity="many">%1$d файлов</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d папок</item>
+        <item quantity="one">%1$d папка</item>
+        <item quantity="few">%1$d папки</item>
+        <item quantity="many">%1$d папок</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d часов</item>
+        <item quantity="one">%1$d час</item>
+        <item quantity="few">%1$d часа</item>
+        <item quantity="many">%1$d часов</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">Выбрано %1$d элементов</item>
+        <item quantity="one">Выбран %1$d элемент</item>
+        <item quantity="few">Выбрано %1$d элемента</item>
+        <item quantity="many">Выбрано %1$d элементов</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d элементов</item>
+        <item quantity="one">%1$d элемент</item>
+        <item quantity="few">%1$d элемента</item>
+        <item quantity="many">%1$d элементов</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d медиа</item>
+        <item quantity="one">%1$d медиа</item>
+        <item quantity="few">%1$d медиа</item>
+        <item quantity="many">%1$d медиа</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d минут</item>
+        <item quantity="one">%1$d минута</item>
+        <item quantity="few">%1$d минуты</item>
+        <item quantity="many">%1$d минут</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d видео</item>
+        <item quantity="one">%1$d видео</item>
+        <item quantity="few">%1$d видео</item>
+        <item quantity="many">%1$d видео</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">Действительно удалить эти альбомы?</item>
+        <item quantity="one">Действительно удалить этот альбом?</item>
+        <item quantity="few">Действительно удалить эти альбомы?</item>
+        <item quantity="many">Действительно удалить эти альбомы?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">Действительно удалить этих исполнителей?</item>
+        <item quantity="one">Действительно удалить этого исполнителя?</item>
+        <item quantity="few">Действительно удалить этих исполнителей?</item>
+        <item quantity="many">Действительно удалить этих исполнителей?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">Действительно удалить эти папки?</item>
+        <item quantity="one">Действительно удалить эту папку?</item>
+        <item quantity="few">Действительно удалить эти папки?</item>
+        <item quantity="many">Действительно удалить эти папки?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">Вы уверены, что хотите удалить эти треки?</item>
+        <item quantity="one">Вы уверены, что хотите удалить этот трек?</item>
+        <item quantity="few">Вы уверены, что хотите удалить эти треки?</item>
+        <item quantity="many">Вы уверены, что хотите удалить эти треки?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Действительно хотите удалить эти видео?</item>
+        <item quantity="one">Действительно хотите удалить это видео?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Следующие файлы будут удалены навсегда.</item>
+        <item quantity="one">Следующий файл будет удален навсегда.</item>
+        <item quantity="few">Следующие файлы будут удалены навсегда.</item>
+        <item quantity="many">Следующие файлы будут удалены навсегда.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Следующие элементы будут удалены навсегда.</item>
+        <item quantity="one">Следующий элемент будет удален навсегда.</item>
+        <item quantity="few">Следующие элементы будут удалены навсегда.</item>
+        <item quantity="many">Следующие элементы будут удалены навсегда.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">файлов</item>
+        <item quantity="one">файл</item>
+        <item quantity="few">файла</item>
+        <item quantity="many">файлов</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">Выбрано %1$d папок</item>
+        <item quantity="one">Выбрана %1$d папка</item>
+        <item quantity="few">Выбрано %1$d папки</item>
+        <item quantity="many">Выбрано %1$d папок</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">папок</item>
+        <item quantity="one">папка</item>
+        <item quantity="few">папки</item>
+        <item quantity="many">папок</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d ч.</item>
+        <item quantity="one">%1$d час</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d элементов</item>
+        <item quantity="one">%1$d элемент</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">Скопировано элементов %1$d.</item>
+        <item quantity="one">%1$d элемент скопирован.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">Перемещено элементов %1$d.</item>
+        <item quantity="one">%1$d элемент перемещён.</item>
+    </plurals>
+    <plurals name="media_manager_large_music_tips">
+        <item quantity="other">%1$d музыкальных файлов размером более 50 МБ можно очистить</item>
+        <item quantity="one">%1$d музыкальный файл размером более 50 МБ можно очистить</item>
+    </plurals>
+    <plurals name="media_manager_large_video_tips">
+        <item quantity="other">%1$d видео размером более 50 МБ можно очистить</item>
+        <item quantity="one">%1$d видео размером более 50 МБ можно очистить</item>
+    </plurals>
+    <plurals name="media_manager_watched_video_tips">
+        <item quantity="other">%1$d просмотренных видео можно очистить</item>
+        <item quantity="one">%1$d просмотренное видео можно очистить</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d мин.</item>
+        <item quantity="one">%1$d минута</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d файла(ов) будут заблокированы в Вашей личной папке и будут доступны только Вам.</item>
+        <item quantity="one">%1$d файл будет заблокирован в Вашей личной папке и будет доступен только Вам.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d нового уведомления</item>
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">Песни удалены из моего избранного.</item>
+        <item quantity="one">Песня удалена из моего избранного.</item>
+        <item quantity="few">Песни удалены из моего избранного.</item>
+        <item quantity="many">Песни удалены из моего избранного.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">Песни удалены из плейлиста.</item>
+        <item quantity="one">Песня удалена из плейлиста.</item>
+        <item quantity="few">Песни удалены из плейлиста.</item>
+        <item quantity="many">Песни удалены из плейлиста.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d песен выбрано</item>
+        <item quantity="one">%1$d песня выбрана</item>
+        <item quantity="few">%1$d песни выбрано</item>
+        <item quantity="many">%1$d песен выбрано</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Добавить в плейлист (%1$d видео)</item>
+        <item quantity="one">Добавить в плейлист (%1$d видео)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Добавить %1$d видео в плейлист</item>
+        <item quantity="one">Добавить %1$d видео в плейлист</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d видео выбрано</item>
+        <item quantity="one">%1$d видео выбрано</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d песен</item>
+        <item quantity="one">%1$d песня</item>
+        <item quantity="few">%1$d песни</item>
+        <item quantity="many">%1$d песен</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d песен</item>
+        <item quantity="one">%1$d песня</item>
+        <item quantity="few">%1$d песни</item>
+        <item quantity="many">%1$d песен</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d видео</item>
+        <item quantity="one">%1$d видео</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s байт)</item>
+        <item quantity="one">%1$s (%2$s байт)</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d сек.</item>
+        <item quantity="one">%1$d секунда</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">ПОДЕЛИТЬСЯ %1$d ФАЙЛАМИ</item>
+        <item quantity="one">ПОДЕЛИТЬСЯ %1$d ФАЙЛОМ</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d песен выбрано</item>
+        <item quantity="one">%1$d песня выбрана</item>
+        <item quantity="few">%1$d песни выбрано</item>
+        <item quantity="many">%1$d песен выбрано</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d файла(ов) успешно заблокировано. Вы можете получить доступ из выпадающего Меню → Личная папка.</item>
+        <item quantity="one">%1$d файл успешно заблокирован. Вы можете получить доступ из выпадающего Меню → Личная папка.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">Файлы %1$d успешно добавлены. Вы можете поставить PIN-код для защиты конфиденциальности.</item>
+        <item quantity="one">Файл %1$d успешно добавлен. Вы можете поставить PIN-код для защиты конфиденциальности.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d файла(ов) успешно заблокировано в Вашей Личной папке.</item>
+        <item quantity="one">%1$d файл успешно заблокирован в Вашей Личной папке.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d файла(ов) успешно восстановлено из Вашей Личной папки.</item>
+        <item quantity="one">%1$d файл успешно восстановлен из Вашей Личной папки.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Разблокировать %1$d видео?</item>
+        <item quantity="one">Разблокировать %1$d видео?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">видео</item>
+        <item quantity="one">видео</item>
+        <item quantity="few">видео</item>
+        <item quantity="many">видео</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d видео</item>
+        <item quantity="one">%1$d видео</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Видео будут перемещены в раздел \"Общедоступное\".</item>
+        <item quantity="one">Видео будет перемещено в раздел \"Общедоступное\".</item>
+    </plurals>
+</resources>

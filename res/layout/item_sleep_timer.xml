@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp44"
+    android:layout_marginTop="@dimen/dp4"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="@dimen/sp16"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__505a78_dadde4__light"
+        android:id="@id/tv_time"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_centerVertical="true"
+        android:lineSpacingExtra="4.0sp"
+        android:fontFamily="@font/font_muli"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatRadioButton
+        android:id="@id/radio_button"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/dp16"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        app:buttonTint="?mxMusicRadioButtonTint" />
+</RelativeLayout>

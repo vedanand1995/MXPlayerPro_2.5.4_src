@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>ಜಾಡುಗಳು</item>
+        <item>ಪ್ಲೇಪಟ್ಟಿಗಳು</item>
+        <item>ಆಲ್ಬಂ</item>
+        <item>ಕಲಾವಿದರು</item>
+        <item>ಪಟ್ಟು</item>
+    </string-array>
+</resources>

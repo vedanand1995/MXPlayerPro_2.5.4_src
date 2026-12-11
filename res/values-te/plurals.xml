@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d ట్రాక్‌లు చేర్చబడ్డాయి</item>
+        <item quantity="one">%1$d ట్రాక్ చేర్చబడింది</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d ఆల్బమ్‌లు ఎంచుకున్నాయి</item>
+        <item quantity="one">%1$d ఆల్బమ్ ఎంపిక చేయబడింది</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d కళాకారులు ఎంపిక చేశారు</item>
+        <item quantity="one">%1$d ఆర్టిస్ట్ ఎంపిక</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">అదే పేరుతో కొన్ని ఫైల్‌లు ఇప్పటికే ఉన్నాయి. క్రింది ఫైల్‌లు కొత్త ఫైల్‌లతో భర్తీ చేయబడతాయి.</item>
+        <item quantity="one">అదే పేరుతో ఒక ఫైల్ ఇప్పటికే ఉంది. క్రింది ఫైల్ కొత్త ఫైల్‌తో భర్తీ చేయబడుతుంది.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">మీరు ఈ ఐటెమ్‌లను తొలగించాలనుకుంటున్నారా?</item>
+        <item quantity="one">మీరు తొలగించాలనుకుంటున్నారా</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d రోజులు</item>
+        <item quantity="one">%1$d రోజు</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d ఫైల్‌లు</item>
+        <item quantity="one">%1$d ఫైల్</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d ఫోల్డర్‌లు</item>
+        <item quantity="one">%1$d ఫోల్డర్</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d గంటలు</item>
+        <item quantity="one">%1$d గంట</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d ఐటెమ్‌లు ఎంచుకోబడ్డాయి</item>
+        <item quantity="one">%1$d ఐటెమ్ ఎంచుకోబడింది</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d అంశాలు</item>
+        <item quantity="one">%1$d అంశం</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d మీడియా ఫైల్‌లు</item>
+        <item quantity="one">%1$d మీడియా ఫైల్</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d నిమిషాలు</item>
+        <item quantity="one">%1$d నిమిషం</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d వీడియోలు</item>
+        <item quantity="one">%1$d వీడియో</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">మీరు ఖచ్చితంగా ఈ ఆల్బమ్‌లను తొలగించాలనుకుంటున్నారా?</item>
+        <item quantity="one">మీరు ఖచ్చితంగా ఈ ఆల్బమ్‌ను తొలగించాలనుకుంటున్నారా?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">మీరు ఖచ్చితంగా ఈ కళాకారులను తొలగించాలనుకుంటున్నారా?</item>
+        <item quantity="one">మీరు ఖచ్చితంగా ఈ కళాకారుడిని తొలగించాలనుకుంటున్నారా?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">మీరు ఖచ్చితంగా ఈ ఫోల్డర్‌లను తొలగించాలనుకుంటున్నారా?</item>
+        <item quantity="one">మీరు ఖచ్చితంగా ఈ ఫోల్డర్‌ను తొలగించాలనుకుంటున్నారా?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">మీరు ఖచ్చితంగా ఈ పాటలను తొలగించాలనుకుంటున్నారా?</item>
+        <item quantity="one">మీరు ఖచ్చితంగా ఈ పాటను తొలగించాలనుకుంటున్నారా?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">మీరు ఖచ్చితంగా ఈ వీడియోలను తీసివేయాలనుకుంటున్నారా?</item>
+        <item quantity="one">మీరు ఖచ్చితంగా ఈ వీడియోను తీసివేయాలనుకుంటున్నారా?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">ఈ క్రింది ఫైల్‌లు శాశ్వతంగా డిలీట్ చేయబడతాయి.</item>
+        <item quantity="one">ఈ క్రింది ఫైల్ శాశ్వతంగా డిలీట్ చేయబడుతుంది.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">ఈ క్రింది అంశాలు శాశ్వతంగా డిలీట్ చేయబడతాయి.</item>
+        <item quantity="one">ఈ క్రింది అంశం శాశ్వతంగా డిలీట్ చేయబడుతుంది.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">ఫైల్‌లు</item>
+        <item quantity="one">ఫైల్</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d ఫోల్డర్లు ఎంచుకున్నాయి</item>
+        <item quantity="one">%1$d ఫోల్డర్ ఎంచుకున్నారు</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">ఫోల్డర్‌లు</item>
+        <item quantity="one">ఫోల్డర్</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d గంటలు</item>
+        <item quantity="one">%1$d గంట</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d ఐటెమ్‌లు</item>
+        <item quantity="one">%1$d ఐటెమ్</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d ఐటెమ్‌లు కాపీ చేయబడ్డాయి.</item>
+        <item quantity="one">%1$d ఐటెమ్ కాపీ చేయబడింది.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d ఐటెమ్‌లు తరలించబడ్డాయి.</item>
+        <item quantity="one">%1$d ఐటెమ్ తరలించబడింది.</item>
+    </plurals>
+    <plurals name="media_manager_large_music_tips">
+        <item quantity="other">50MB కంటే ఎక్కువ ఉన్న %1$d మ్యూజిక్ ఫైల్‌లను శుభ్రం చేయవచ్చు</item>
+        <item quantity="one">50MB కంటే ఎక్కువ ఉన్న %1$d మ్యూజిక్ ఫైల్‌ను క్లీన్ అప్ చేయవచ్చు</item>
+    </plurals>
+    <plurals name="media_manager_large_video_tips">
+        <item quantity="other">50MB కంటే ఎక్కువ ఉన్న %1$d వీడియోలను క్లీన్ అప్ చేయవచ్చు</item>
+        <item quantity="one">50MB కంటే ఎక్కువ ఉన్న %1$d వీడియోని క్లీన్ అప్ చేయవచ్చు</item>
+    </plurals>
+    <plurals name="media_manager_watched_video_tips">
+        <item quantity="other">%1$d వీక్షించిన వీడియోలను క్లీన్ అప్ చేయవచ్చు</item>
+        <item quantity="one">%1$d వీక్షించిన వీడియోను క్లీన్ అప్ చేయవచ్చు</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d నిమిషాలు</item>
+        <item quantity="one">%1$d నిమిషం</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">మీరు మాత్రమే యాక్సెస్ చేయగలిగేలా %1$d ఫైల్‌లు మీ ప్రైవేట్ ఫోల్డర్‌లో లాక్ చేయబడతాయి.</item>
+        <item quantity="one">మీరు మాత్రమే యాక్సెస్ చేయగలిగేలా %1$d ఫైల్ మీ ప్రైవేట్ ఫోల్డర్‌లో లాక్ చేయబడుతుంది.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d కొత్త నోటిఫికేషన్‌లు</item>
+        <item quantity="one">%d కొత్త నోటిఫికేషన్</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">నా అభిమానాల నుండి పాటలు తొలగించబడ్డాయి.</item>
+        <item quantity="one">పాట నా అభిమానాల నుండి తొలగించబడింది.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">ప్లేజాబితా నుండి పాటలు తొలగించబడ్డాయి.</item>
+        <item quantity="one">పాట ప్లేజాబితా నుండి తొలగించబడింది.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d పాటలు ఎంచుకున్నారు</item>
+        <item quantity="one">%1$d పాట ఎంచుకున్నారు</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">ప్లేలిస్ట్‌లో చేర్చు (%1$d వీడియోలు)</item>
+        <item quantity="one">ప్లేలిస్ట్‌లో చేర్చు (%1$d వీడియో)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">%1$d వీడియోలను ప్లేలిస్ట్‌లో చేర్చు</item>
+        <item quantity="one">%1$d వీడియోను ప్లేలిస్ట్‌లో చేర్చు</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d వీడియోలు ఎంచుకోబడ్డాయి</item>
+        <item quantity="one">%1$d వీడియో ఎంచుకోబడింది</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d పాటలు</item>
+        <item quantity="one">%1$d పాట</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d పాటలు</item>
+        <item quantity="one">%1$d పాట</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d వీడియోలు</item>
+        <item quantity="one">%1$d వీడియో</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s బైట్‌లు)</item>
+        <item quantity="one">%1$s (%2$s బైట్‌లు)</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">మీరు ఖచ్చితంగా ఈ పాటను తీసివేయాలనుకుంటున్నారా?</item>
+        <item quantity="one">మీరు ఖచ్చితంగా ఈ పాటను తీసివేయాలనుకుంటున్నారా?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d సెకన్లు</item>
+        <item quantity="one">%1$d సెకను</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">%1$d ఫైల్‌లను భాగస్వామ్యం చేయండి</item>
+        <item quantity="one">%1$d ఫైల్‌ని భాగస్వామ్యం చేయండి</item>
+    </plurals>
+    <plurals name="share_file_btn_text">
+        <item quantity="other">ఫైల్‌లను భాగస్వామ్యం చేయండి (%1$d)</item>
+        <item quantity="one">ఫైల్‌ను భాగస్వామ్యం చేయండి(%1$d)</item>
+    </plurals>
+    <plurals name="share_notification_complete_info">
+        <item quantity="other">%1$d ఫైల్‌లు బదిలీ చేయబడ్డాయి</item>
+        <item quantity="one">%1$d ఫైల్ బదిలీ చేయబడింది</item>
+    </plurals>
+    <plurals name="share_notification_transmission_progress">
+        <item quantity="other">%1$d ఫైల్‌లు బదిలీ అవుతున్నాయి…</item>
+        <item quantity="one">%1$d ఫైల్ బదిలీ చేయబడుతోంది…</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d పాటలు ఎంచుకున్నాయి</item>
+        <item quantity="one">%1$d పాట ఎంచుకోబడింది</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d ఫైల్‌లు లాక్ చేయబడ్డాయి. డ్రాయర్ మెనూ → ప్రైవేట్ ఫోల్డర్ నుండి యాక్సెస్ చేయండి.</item>
+        <item quantity="one">%1$d ఫైల్ లాక్ చేయబడింది. డ్రాయర్ మెనూ → ప్రైవేట్ ఫోల్డర్ నుండి యాక్సెస్ చేయండి.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1 $ D ఫైల్స్ విజయవంతంగా జోడించబడ్డాయి. మీ గోప్యతను కాపాడటానికి మీరు పిన్ను సెట్ చేయవచ్చు.</item>
+        <item quantity="one">%1 $ D ఫైల్ విజయవంతంగా జోడించబడింది. మీ గోప్యతను కాపాడటానికి మీరు పిన్ను సెట్ చేయవచ్చు.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d ఫైల్‌లు మీ ప్రైవేట్ ఫోల్డర్‌లో లాక్ చేయబడ్డాయి.</item>
+        <item quantity="one">%1$d ఫైల్ మీ ప్రైవేట్ ఫోల్డర్‌లో లాక్ చేయబడింది.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d ఫైల్‌లు‌ మీ ప్రైవేట్ ఫోల్డర్ నుండి రికవర్ చేయబడ్డాయి.</item>
+        <item quantity="one">%1$d ఫైల్‌ మీ ప్రైవేట్ ఫోల్డర్ నుండి రికవర్ చేయబడింది.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$d వీడియోలు అన్‌లాక్ చేయాలా?</item>
+        <item quantity="one">%1$d వీడియో అన్‌లాక్ చేయాలా?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">వీడియోలు</item>
+        <item quantity="one">వీడియో</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d వీడియోలు</item>
+        <item quantity="one">%1$d వీడియో</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">వీడియోలు పబ్లిక్‌కు తరలించబడతాయి.</item>
+        <item quantity="one">వీడియో పబ్లిక్‌కు తరలించబడుతుంది.</item>
+    </plurals>
+</resources>

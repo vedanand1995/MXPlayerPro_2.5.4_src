@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableRow
+    android:layout_marginTop="2.0dip"
+    android:layout_marginBottom="2.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textSize="14.0sp"
+        android:textColor="#7fffffff"
+        android:id="@id/name"
+        android:focusable="false"
+        android:layout_marginTop="6.0dip"
+        android:layout_marginBottom="6.0dip"
+        android:fontFamily="@font/font_muli" />
+    <TextView
+        android:textSize="14.0sp"
+        android:textColor="#ffffffff"
+        android:gravity="left"
+        android:id="@id/value"
+        android:focusable="@bool/text_selectable_on_dialog"
+        android:layout_marginLeft="12.0dip"
+        android:textIsSelectable="@bool/text_selectable_on_dialog"
+        android:fontFamily="@font/font_muli" />
+</TableRow>

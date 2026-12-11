@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Ja existeixen fitxers amb el mateix nom. Els següents fitxers seran substituïts pels nous.</item>
+        <item quantity="one">Ja existeix un fitxer amb el mateix nom. El següent fitxer serà substituït pel nou.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dies</item>
+        <item quantity="one">%1$d dia</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d fitxers</item>
+        <item quantity="one">%1$d fitxer</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d carpetes</item>
+        <item quantity="one">%1$d carpeta</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d hores</item>
+        <item quantity="one">%1$d hora</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d ítems</item>
+        <item quantity="one">%1$d ítem</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d fitxers multimèdia</item>
+        <item quantity="one">%1$d fitxer multimèdia</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minuts</item>
+        <item quantity="one">%1$d minut</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d vídeos</item>
+        <item quantity="one">%1$d vídeo</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">El següents arxius seràn esborrats permanentment.</item>
+        <item quantity="one">El següent arxiu serà esborrat permanentment.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">"S'eliminaran permenentment els següents elements."</item>
+        <item quantity="one">"S'eliminarà el següent element permenentment."</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">fitxers</item>
+        <item quantity="one">fitxer</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">carpetes</item>
+        <item quantity="one">carpeta</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d ítems</item>
+        <item quantity="one">%1$d ítem</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d ítems copiats.</item>
+        <item quantity="one">%1$d ítem copiat.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d ítems moguts.</item>
+        <item quantity="one">%1$d ítem mogut.</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d Els fitxers es bloquejaran a la vostra carpeta privada i només seran accessibles per vós.</item>
+        <item quantity="one">%1$d El fitxer es bloquejarà a la vostra carpeta privada i només serà accessible per vós.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d notificacions noves</item>
+        <item quantity="one">%d notificació nova</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">"%1$d Els fitxers s'han blocat correctament. Podeu accedir des del menú del Drawer → Carpeta privada."</item>
+        <item quantity="one">"%1$d El fitxer s'ha blocat correctament. Podeu accedir des del menú del Drawer → Carpeta privada."</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">"%1$d Els fitxers s'han blocat correctament a la vostra carpeta privada."</item>
+        <item quantity="one">"%1$d El fitxer s'ha blocat correctament a la vostra carpeta privada."</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d Fitxers recuperats correctament de la vostra carpeta privada.</item>
+        <item quantity="one">"%1$d El fitxer s'ha recuperat correctament de la vostra carpeta privada."</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Desbloquejar %1$d vídeos?</item>
+        <item quantity="one">Desbloquejar %1$d vídeo?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">vídeos</item>
+        <item quantity="one">vídeo</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Els vídeos es traslladaràn a Públic.</item>
+        <item quantity="one">El vídeo es traslladarà a Públic.</item>
+    </plurals>
+</resources>

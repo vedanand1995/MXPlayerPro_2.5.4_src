@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@id/app_bar_layout"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:divider="@null"
+        app:elevation="0.0dip"
+        app:layout_constraintTop_toTopOf="parent">
+        <com.mxtech.widget.MXImmersiveToolbar
+            android:id="@id/toolbar"
+            android:background="@color/transparent"
+            android:layout_width="fill_parent"
+            android:layout_height="?actionBarSize"
+            app:elevation="0.0dip"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:mxBackground="@drawable/mxskin__theme_toolbar_bg__light"
+            app:mxCropType="right|top"
+            app:mxEnableShadow="false"
+            style="?actionModeStyle">
+            <LinearLayout
+                android:gravity="center_vertical"
+                android:layout_gravity="center_vertical"
+                android:orientation="horizontal"
+                android:id="@id/layout_wa_select"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent">
+                <com.mxtech.videoplayer.whatsapp.WhatsAppSwitchView
+                    android:id="@id/wa_switch_view"
+                    android:layout_width="@dimen/dp60"
+                    android:layout_height="@dimen/dp30" />
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:textSize="@dimen/sp18"
+                    android:textColor="@color/mxskin__theme_toolbar_primary_color__light"
+                    android:ellipsize="marquee"
+                    android:id="@id/tv_wa_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:singleLine="true"
+                    android:fontFamily="@font/font_muli_bold"
+                    android:layout_marginStart="@dimen/dp8"
+                    app:mxSkin="textColor" />
+            </LinearLayout>
+        </com.mxtech.widget.MXImmersiveToolbar>
+        <net.lucode.hackware.magicindicator.MagicIndicator
+            android:id="@id/indicator"
+            android:background="?colorPrimary"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp40" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <View
+        android:background="@color/mxskin__mxtube_divider_bg__light"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp1"
+        app:layout_constraintBottom_toBottomOf="@id/app_bar_layout"
+        app:mxSkin="background" />
+    <ViewStub
+        android:id="@id/layout_banner"
+        android:visibility="gone"
+        android:inflatedId="@id/layout_banner"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/app_bar_layout" />
+    <com.mxtech.videoplayer.widget.LockableViewPager
+        android:id="@id/view_pager"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layout_banner" />
+    <FrameLayout
+        android:id="@id/ad_link_container"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp64"
+        android:layout_marginEnd="@dimen/dp12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

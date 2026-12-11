@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <layer-list>
+            <item>
+                <shape>
+                    <padding
+                        android:right="10.0dip" />
+                </shape>
+            </item>
+            <item>
+                <bitmap
+                    android:gravity="center|right"
+                    android:src="@drawable/ic_drop_down_3_up" />
+            </item>
+        </layer-list>
+    </item>
+</selector>

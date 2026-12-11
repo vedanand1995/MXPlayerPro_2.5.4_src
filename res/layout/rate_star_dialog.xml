@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    style="?mxRateDialogBgColor"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="end"
+        android:id="@id/btn_cancel"
+        android:layout_width="24.0dip"
+        android:layout_height="24.0dip"
+        android:layout_marginTop="12.0dip"
+        android:layout_marginRight="12.0dip"
+        app:mxSkin="tint"
+        app:srcCompat="@drawable/ic_rate_cancel"
+        app:tint="@color/mxskin__ic_rate_cancel__light" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center_horizontal"
+        android:layout_width="130.0dip"
+        android:layout_height="120.0dip"
+        android:layout_marginLeft="80.0dip"
+        android:layout_marginTop="@dimen/dp4"
+        android:layout_marginRight="80.0dip"
+        android:src="@drawable/mxskin__ic_rate_illustration__light"
+        android:contentDescription="@string/app_name_universal"
+        app:mxSkin="src" />
+    <TextView
+        android:textSize="18.0dip"
+        android:textStyle="normal"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp24"
+        android:layout_marginTop="@dimen/dp8"
+        android:layout_marginRight="@dimen/dp24"
+        android:text="@string/rate_title"
+        android:maxLines="2"
+        android:lineSpacingExtra="8.0dip"
+        style="?mxRateDialogContent" />
+    <androidx.cardview.widget.CardView
+        android:layout_gravity="center"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24.0dip"
+        android:layout_marginTop="15.0dip"
+        android:layout_marginRight="24.0dip"
+        app:cardCornerRadius="4.0dip"
+        app:cardElevation="2.0dip">
+        <TextView
+            android:textSize="@dimen/dp14"
+            android:textColor="@color/black_accent"
+            android:gravity="center"
+            android:id="@id/btn_rate_us_now"
+            android:background="@drawable/bg_btn_rate"
+            android:layout_width="fill_parent"
+            android:layout_height="36.0dip"
+            android:text="@string/rate_us_now"
+            android:elevation="5.0dip" />
+    </androidx.cardview.widget.CardView>
+    <TextView
+        android:textSize="@dimen/sp14"
+        android:textColor="@color/colored_btn_color"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/btn_leave_feedback"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp24"
+        android:layout_marginLeft="@dimen/dp8"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_marginRight="@dimen/dp8"
+        android:layout_marginBottom="@dimen/dp16"
+        android:text="@string/rate_leave_feedback"
+        android:letterSpacing="0.16" />
+</LinearLayout>

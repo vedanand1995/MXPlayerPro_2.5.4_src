@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mxtech.widget.MXImmersiveToolbar
+    android:theme="?actionBarTheme"
+    android:id="@id/toolbar"
+    android:background="@color/transparent"
+    android:layout_width="fill_parent"
+    android:layout_height="?actionBarSize"
+    android:minHeight="?actionBarSize"
+    app:mxBackground="@drawable/mxskin__theme_toolbar_bg__light"
+    app:mxCropType="right|top"
+    style="?actionBarStyle"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="@dimen/sp18"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__theme_toolbar_primary_color__light"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:id="@id/tv_title"
+        android:background="@color/transparent"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:maxLines="1"
+        android:fontFamily="@font/font_muli_bold"
+        app:mxSkin="textColor" />
+</com.mxtech.widget.MXImmersiveToolbar>

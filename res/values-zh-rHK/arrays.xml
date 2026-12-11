@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>曲目</item>
+        <item>播放清單</item>
+        <item>專輯</item>
+        <item>演出者</item>
+        <item>資料夾</item>
+    </string-array>
+</resources>

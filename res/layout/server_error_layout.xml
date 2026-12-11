@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    style="?mxRateDialogBgColor"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp16"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__smb_dialog_title_color__light"
+        android:id="@id/smb_dialog_title"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_16"
+        android:layout_marginRight="@dimen/dp_16"
+        android:text="@string/smb_error_title"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="4.0sp"
+        android:fontFamily="@font/font_muli_semibold"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textColor="@color/mxskin__smb_dialog_title_color__light"
+        android:gravity="center_vertical"
+        android:layout_gravity="center"
+        android:id="@id/smb_error_msg"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginRight="@dimen/dp_16"
+        android:text="@string/smb_error_des"
+        android:lineSpacingExtra="4.0sp"
+        app:mxSkin="textColor" />
+    <LinearLayout
+        android:gravity="right"
+        android:orientation="horizontal"
+        android:paddingRight="@dimen/dp_12"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginBottom="@dimen/dp_12">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="bold"
+            android:textColor="@color/mxskin__smb_dialog_cancel__light"
+            android:gravity="center"
+            android:id="@id/smb_server_cancel"
+            android:background="?selectableItemBackground"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_12"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_42"
+            android:text="@string/smb_cancel"
+            android:letterSpacing="0.04"
+            app:mxSkin="textColor" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="bold"
+            android:textColor="@color/mxskin__smb_dialog_connect__light"
+            android:gravity="center"
+            android:id="@id/smb_edit_server"
+            android:background="?selectableItemBackground"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_12"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_42"
+            android:text="@string/smb_edit_server"
+            android:letterSpacing="0.04"
+            app:mxSkin="textColor" />
+    </LinearLayout>
+</LinearLayout>

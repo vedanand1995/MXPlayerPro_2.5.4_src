@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/mxskin__ic_private_folder_sort__light"
+        android:id="@id/grid"
+        android:checked="false"
+        android:title="@string/display_way_menu_list_title"
+        android:alphabeticShortcut="u"
+        app:actionLayout="@layout/layout_action_menu_red_dot"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@id/refresh"
+        android:title="@string/refresh"
+        android:alphabeticShortcut="d"
+        app:showAsAction="never" />
+    <item
+        android:id="@id/modify_pin"
+        android:title="@string/modify_pin"
+        app:showAsAction="never" />
+    <item
+        android:id="@id/change_email"
+        android:title="@string/change_email_title"
+        app:showAsAction="never" />
+    <item
+        android:id="@id/select"
+        android:title="@string/select"
+        app:showAsAction="never" />
+</menu>

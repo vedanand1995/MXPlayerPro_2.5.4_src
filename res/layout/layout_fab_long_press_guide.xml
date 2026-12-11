@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@color/black_a50"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp13"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:background="@drawable/bg_round_corner_4dp_black"
+        android:paddingTop="@dimen/dp8"
+        android:paddingBottom="@dimen/dp8"
+        android:layout_width="@dimen/dp144"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp11"
+        android:text="@string/local_long_press_show_watch_history"
+        android:includeFontPadding="false"
+        android:lineSpacingMultiplier="1.3"
+        android:fontFamily="@font/font_muli_bold"
+        android:paddingStart="@dimen/dp11"
+        android:paddingEnd="@dimen/dp11"
+        android:layout_marginEnd="@dimen/dp16"
+        app:layout_constraintBottom_toTopOf="@id/view_fab_guide"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_circle"
+        android:layout_width="@dimen/dp49"
+        android:layout_height="@dimen/dp49"
+        android:src="@drawable/ic_playlast_circle"
+        app:layout_constraintBottom_toBottomOf="@id/view_fab_guide"
+        app:layout_constraintEnd_toEndOf="@id/view_fab_guide"
+        app:layout_constraintStart_toStartOf="@id/view_fab_guide"
+        app:layout_constraintTop_toTopOf="@id/view_fab_guide" />
+    <com.mxtech.widget.FABGuideView
+        android:id="@id/view_fab_guide"
+        android:layout_width="@dimen/dp56"
+        android:layout_height="@dimen/dp56"
+        android:layout_marginBottom="61.0dip"
+        android:layout_marginEnd="@dimen/dp12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center"
+        android:id="@id/iv_triangle"
+        android:layout_width="@dimen/dp48"
+        android:layout_height="@dimen/dp48"
+        android:src="@drawable/ic_playlast_frame"
+        app:layout_constraintBottom_toBottomOf="@id/view_fab_guide"
+        app:layout_constraintEnd_toEndOf="@id/view_fab_guide"
+        app:layout_constraintStart_toStartOf="@id/view_fab_guide"
+        app:layout_constraintTop_toTopOf="@id/view_fab_guide" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_thumb"
+        android:layout_width="@dimen/dp25"
+        android:layout_height="@dimen/dp33"
+        android:layout_marginBottom="@dimen/dp56"
+        android:src="@drawable/ic_hand_thumb"
+        android:layout_marginEnd="@dimen/dp23"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

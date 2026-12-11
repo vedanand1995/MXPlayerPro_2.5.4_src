@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:orientation="horizontal"
+        android:id="@id/core_layout"
+        android:background="#ff323232"
+        android:padding="@dimen/dp16"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textColor="@color/_ffffff"
+            android:ellipsize="end"
+            android:id="@id/message_text_view"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:text="@string/add_to_home_screen_guide"
+            android:maxLines="2"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.822" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp13"
+            android:textStyle="normal"
+            android:textColor="@color/_3c8cf0"
+            android:id="@id/action"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:text="@string/add"
+            android:textAllCaps="true"
+            android:fontFamily="@font/muli_semibold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d اثرها درج شده‌اند</item>
+        <item quantity="one">%1$d اثر درج شده</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">در حال حاضر فایل هایی با همین نام وجود دارد فایل های زیر با فایل های جدید جایگزین می شود</item>
+        <item quantity="one">فایلی با نام مشابه از پیش وجود دارد. فایل مذکور با فایل جدید جایگزین خواهد شد.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">آیا از حذف این موارد اطمینان دارید؟</item>
+        <item quantity="one">آیا از حذف اطمینان دارید</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d روز</item>
+        <item quantity="one">%1$d روز</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d فایل</item>
+        <item quantity="one">%1$d فایل</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d پوشه ها</item>
+        <item quantity="one">%1$d پوشه</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ساعت</item>
+        <item quantity="one">%1$d ساعت</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d مورد انتخاب شده</item>
+        <item quantity="one">%1$d مورد انتخاب شده</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d عنوان</item>
+        <item quantity="one">%1$d عنوان</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d رسانه</item>
+        <item quantity="one">%1$d رسانه</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d دقیقه</item>
+        <item quantity="one">%1$d دقیقه</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d فیلم ها</item>
+        <item quantity="one">%1$d ویدیو</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">آیا مطمئنی که میخوای این فیلم ها رو بَرداری ؟</item>
+        <item quantity="one">آیا مطمئنی که میخوای این فیلم رو بَرداری ؟</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">این فایل ها برای همیشه حذف خواهند شد.</item>
+        <item quantity="one">این فایل برای همیشه حذف خواهد شد.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">این موارد برای همیشه حذف خواهند شد.</item>
+        <item quantity="one">این مورد برای همیشه حذف خواهد شد.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">فایل</item>
+        <item quantity="one">فایل</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">پوشه</item>
+        <item quantity="one">پوشه</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d ساعت‌ها</item>
+        <item quantity="one">%1$d ساعت</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d مورد ها</item>
+        <item quantity="one">%1$d مورد</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d مورد ها روگرفته شدند.</item>
+        <item quantity="one">%1$d مورد روگرفته شد.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d مورد ها حرکت داده شدند.</item>
+        <item quantity="one">%1$d مورد حرکت داده شد.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d دقیقه‌ها</item>
+        <item quantity="one">%1$d دقیقه</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d فایل ها در پوشه شخصی شما قفل خواهد شد و فقط برای شما قابل دسترسی است.</item>
+        <item quantity="one">%1$d فایل در پوشه شخصی شما قفل خواهد شد و فقط برای شما قابل دسترسی است.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d اعلان جدید</item>
+        <item quantity="one">%d اعلان جدید</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">(%1$d فیلم‌ها) اضافه کردن به فهرست‌پخش</item>
+        <item quantity="one">(%1$d فیلم ها) اضافه کردن به فهرست‌پخش</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">اضافه کردن فیلم ِِ%1$d به فهرست‌پخش</item>
+        <item quantity="one">اضافه کردن فیلم %1$d به فهرست‌پخش</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d فیلم ها انتخاب شدند</item>
+        <item quantity="one">%1$d فیلم انتخاب شد</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">آیا از حذف این آهنگ‌ها مطمئن هستید؟</item>
+        <item quantity="one">آیا از حذف این آهنگ‌ها مطمئن هستید؟</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d ثانیه‌ها</item>
+        <item quantity="one">%1$d ثانیه</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d فایلها با موفقیت قفل شد. شما میتوانید از منوی کشویی ← پوشه خصوصی دسترسی پیدا کنید.</item>
+        <item quantity="one">%1$d فایل با موفقیت قفل شد. شما میتوانید از منوی کشویی ← پوشه خصوصی دسترسی پیدا کنید.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d فایل با موفقیت اضافه شد. می توانید پین را برای محافظت از حریم خصوصی خود تنظیم کنید.</item>
+        <item quantity="one">%1$d فایل با موفقیت اضافه شد. می توانید پین را برای محافظت از حریم خصوصی خود تنظیم کنید.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d فایل ها با موفقیت در پوشه خصوصی شما قفل شد.</item>
+        <item quantity="one">%1$d فایل با موفقیت در پوشه خصوصی شما قفل شد.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d فایل ها با موفقیت از پوشه شخصی شما برگردانده شد.</item>
+        <item quantity="one">%1$d فایل با موفقیت از پوشه شخصی شما برگردانده شد.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">بازکردن %1$d ویدئو؟</item>
+        <item quantity="one">بازکردن %1$d ویدئو؟</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">فیلم ها</item>
+        <item quantity="one">ویدیو</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d فیلم‌ها</item>
+        <item quantity="one">%1$d فیلم</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">ویدئو به عمومی منتقل شد.</item>
+        <item quantity="one">فیلم به عمومی منتقل خواهد شد.</item>
+    </plurals>
+</resources>

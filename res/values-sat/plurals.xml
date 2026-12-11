@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d ᱴᱨᱮᱠ ᱟᱫᱮᱨ ᱢᱮᱱᱟᱜ-ᱟ</item>
+        <item quantity="one">%1$d ᱴᱨᱮᱠ ᱟᱫᱮᱨ ᱢᱮᱱᱟᱜ-ᱟ</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d ᱟᱞᱵᱟᱹᱢᱠᱚ ᱵᱟᱪᱷᱟᱣ ᱮᱱᱟ</item>
+        <item quantity="one">%1$d ᱟᱞᱵᱚᱢ ᱵᱟᱪᱷᱟᱣ ᱮᱱᱟ</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d ᱟᱴᱤᱥᱴᱠᱚ ᱵᱟᱪᱷᱟᱣᱮᱱᱟ ᱠᱚ</item>
+        <item quantity="one">%1$d ᱟᱴᱤᱥᱴ ᱵᱟᱪᱷᱟᱣᱮᱱᱟ</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">ᱚᱱᱟ ᱧᱩᱛᱩᱢ ᱛᱮ ᱢᱟᱲᱟᱝ ᱠᱷᱚᱱ ᱨᱮᱫ ᱠᱚ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱱᱚᱶᱟ ᱠᱚ ᱨᱮᱫ ᱫᱚ ᱱᱟᱶᱟ ᱨᱮᱫ ᱥᱟᱞᱟᱜ ᱵᱚᱫᱚᱞᱟᱜᱼᱟ ᱾</item>
+        <item quantity="one">ᱚᱱᱟ ᱧᱩᱛᱩᱢ ᱛᱮ ᱢᱟᱲᱟᱝ ᱠᱷᱚᱱ ᱨᱮᱫ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱱᱚᱶᱟ ᱨᱮᱫ ᱫᱚ ᱱᱟᱶᱟ ᱨᱮᱫ ᱥᱟᱞᱟᱜ ᱵᱚᱫᱚᱞᱟᱜᱼᱟ ᱾</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">ᱪᱮᱫ ᱟᱢ ᱱᱚᱶᱟ ᱡᱤᱱᱤᱥᱠᱚ ᱢᱮᱴᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱨᱮᱵᱮᱱ ᱢᱮᱱᱟᱢᱟᱸ ?</item>
+        <item quantity="one">ᱟᱢ ᱥᱟᱹᱨᱤ ᱛᱮ ᱢᱮᱴᱟᱣ ᱥᱮᱱᱟᱢ ᱠᱟᱱᱟ</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d ᱢᱟᱦᱟᱸ ᱠᱚ</item>
+        <item quantity="one">%1$d ᱢᱟᱦᱟᱸ</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d ᱨᱮᱫ ᱠᱚ</item>
+        <item quantity="one">%1$d ᱨᱮᱫ</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d ᱯᱚᱴᱚᱢ ᱠᱚ</item>
+        <item quantity="one">%1$d ᱯᱚᱴᱚᱢ</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ᱴᱟᱲᱟᱝ ᱠᱚ</item>
+        <item quantity="one">%1$d ᱴᱟᱲᱟᱝ</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d ᱡᱤᱱᱤᱥ ᱠᱚ ᱵᱟᱪᱷᱟᱣᱮᱱᱟ</item>
+        <item quantity="one">%1$d ᱡᱤᱱᱤᱥ ᱵᱟᱪᱷᱟᱣᱮᱱᱟ</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d ᱟᱭᱴᱮᱢ ᱠᱚ</item>
+        <item quantity="one">%1$d ᱟᱭᱴᱮᱢ</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d ᱢᱤᱰᱤᱭᱟ ᱨᱮᱫ ᱠᱚ</item>
+        <item quantity="one">%1$d ᱢᱤᱰᱤᱭᱟ ᱨᱮᱫ</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d ᱴᱤᱯᱤᱡ ᱠᱚ</item>
+        <item quantity="one">%1$d ᱴᱤᱯᱤᱡ</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d ᱣᱤᱰᱤᱭᱚ ᱠᱚ</item>
+        <item quantity="one">%1$d ᱣᱤᱰᱤᱭᱚ</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">ᱟᱢ ᱥᱟᱹᱨᱤ ᱛᱮ ᱱᱚᱶᱟ ᱟᱞᱵᱚᱢ ᱟᱢ ᱢᱮᱴᱟᱣ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ ?</item>
+        <item quantity="one">ᱟᱢ ᱥᱟᱹᱨᱤ ᱛᱮ ᱱᱚᱶᱟ ᱟᱞᱵᱚᱢ ᱠᱚᱢ ᱢᱮᱴᱟᱣ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ ?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">ᱟᱢ ᱥᱟᱹᱨᱤᱛᱮ ᱱᱩᱠᱩ ᱟᱴᱤᱥᱴᱠᱚ ᱢᱮᱴᱟᱣ ᱥᱮᱱᱟᱢ ᱠᱟᱱᱟ ᱥᱮ ?</item>
+        <item quantity="one">ᱟᱢ ᱥᱟᱹᱨᱤᱛᱮ ᱱᱩᱭ ᱟᱴᱤᱥᱴ ᱢᱮᱴᱟᱣ ᱥᱮᱱᱟᱮᱫ ᱢᱮᱭᱟ ᱥᱮ ?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">ᱟᱢ ᱥᱟᱹᱨᱤᱛᱮ ᱱᱚᱶᱟ ᱯᱚᱴᱚᱢᱠᱚ ᱢᱮᱴᱟᱣ ᱥᱟᱱᱟᱢ ᱠᱟᱟᱱ ᱥᱮ ?</item>
+        <item quantity="one">ᱟᱢ ᱥᱟᱹᱨᱤᱛᱮ ᱱᱚᱶᱟ ᱯᱚᱴᱚᱢ ᱢᱮᱴᱟᱣ ᱥᱟᱱᱟᱢ ᱠᱟᱟᱱ ᱥᱮ ?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">ᱟᱢ ᱡᱷᱚᱛᱚ ᱞᱮᱠᱷᱟᱛᱮ ᱱᱚᱶᱟ ᱥᱮᱨᱮᱧᱠᱚ ᱢᱮᱴᱟᱣ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ ᱥᱮ ?</item>
+        <item quantity="one">ᱟᱢ ᱡᱷᱚᱛᱚ ᱞᱮᱠᱷᱟᱛᱮ ᱱᱚᱶᱟ ᱥᱮᱨᱮᱧ ᱢᱮᱴᱟᱣ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ ᱥᱮ ?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">ᱡᱷᱚᱛᱚ ᱞᱮᱠᱷᱟ ᱛᱮ ᱟᱢ ᱱᱚᱶᱟ ᱣᱤᱰᱤᱭᱚᱠᱚ ᱚᱪᱮᱜ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ ᱥᱮ?</item>
+        <item quantity="one">ᱡᱷᱚᱛᱚ ᱞᱮᱠᱷᱟ ᱛᱮ ᱟᱢ ᱱᱚᱶᱟ ᱣᱤᱰᱤᱭᱚ ᱚᱪᱮᱜ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ ᱥᱮ?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">ᱱᱚᱶᱟ ᱢᱮᱱᱟᱜ ᱠᱟᱱ ᱨᱮᱫ ᱠᱚ ᱛᱷᱟᱱᱤᱛ ᱜᱮᱫ ᱜᱤᱰᱤᱜᱼᱟ ᱾</item>
+        <item quantity="one">ᱱᱚᱶᱟ ᱢᱮᱱᱟᱜ ᱠᱟᱱ ᱨᱮᱫ ᱛᱷᱟᱱᱤᱛ ᱜᱮᱫ ᱜᱤᱰᱤᱜᱼᱟ ᱾</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">ᱱᱚᱶᱟ ᱢᱮᱱᱟᱜ ᱠᱟᱱ ᱡᱤᱱᱤᱥ ᱠᱚ ᱛᱷᱟᱱᱤᱛ ᱜᱮᱫ ᱜᱤᱰᱤᱜᱼᱟ ᱾</item>
+        <item quantity="one">ᱱᱚᱶᱟ ᱢᱮᱱᱟᱜ ᱠᱟᱱ ᱡᱤᱱᱤᱥ ᱛᱷᱟᱱᱤᱛ ᱜᱮᱫ ᱜᱤᱰᱤᱜᱼᱟ ᱾</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">ᱨᱮᱫ ᱠᱚ</item>
+        <item quantity="one">ᱨᱮᱫ</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d ᱯᱚᱴᱚᱢᱠᱚ ᱵᱟᱪᱷᱟᱣᱮᱱᱟ</item>
+        <item quantity="one">%1$d ᱯᱚᱴᱚᱢ ᱵᱟᱪᱷᱟᱣᱮᱱᱟ</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">ᱯᱚᱴᱚᱢ ᱠᱚ</item>
+        <item quantity="one">ᱯᱚᱴᱚᱢ</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d ᱴᱟᱲᱟᱝᱠᱚ</item>
+        <item quantity="one">%1$d ᱴᱟᱲᱟᱝ</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d ᱡᱤᱱᱤᱥᱠᱚ</item>
+        <item quantity="one">%1$d ᱡᱤᱱᱤᱥ</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d ᱡᱤᱱᱤᱥᱠᱚ ᱱᱚᱠᱚᱞ ᱮᱱᱟ ᱾</item>
+        <item quantity="one">%1$d ᱡᱤᱱᱤᱥ ᱱᱚᱠᱚᱞ ᱮᱱᱟ ᱾</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d ᱡᱱᱤᱥᱠᱚ ᱩᱪᱟᱹᱲ ᱮᱱᱟ ᱾</item>
+        <item quantity="one">%1$d ᱡᱱᱤᱥ ᱩᱪᱟᱹᱲ ᱮᱱᱟ ᱾</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d ᱴᱤᱯᱤᱡᱞᱚ</item>
+        <item quantity="one">%1$d ᱴᱤᱯᱤᱡ</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d ᱨᱮᱫᱽᱠᱚ ᱫᱚ ᱱᱤᱡᱚᱨ ᱯᱚᱴᱚᱢ ᱨᱮ ᱠᱩᱞᱩᱯ ᱛᱟᱦᱮᱸᱱᱟ ᱟᱨ ᱟᱢ ᱠᱮ ᱟᱫᱮᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾</item>
+        <item quantity="one">%1$d ᱨᱮᱫᱽ ᱫᱚ ᱱᱤᱡᱚᱨ ᱯᱚᱴᱚᱢ ᱨᱮ ᱠᱩᱞᱩᱯ ᱛᱟᱦᱮᱸᱱᱟ ᱟᱨ ᱟᱢ ᱠᱮ ᱟᱫᱮᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">ᱤᱧᱟᱜ ᱠᱩᱥᱤᱠᱚᱨᱮ ᱠᱷᱚᱱ ᱥᱮᱨᱮᱧᱠᱚ ᱢᱮᱴᱟᱣ ᱮᱱᱟ ᱾</item>
+        <item quantity="one">ᱤᱧᱟᱜ ᱠᱩᱥᱤᱠᱚᱨᱮ ᱠᱷᱚᱱ ᱥᱮᱨᱮᱧ ᱢᱮᱴᱟᱣ ᱮᱱᱟ ᱾</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">ᱥᱮᱨᱮᱧᱠᱚ ᱫᱚ ᱵᱟᱡᱟᱣᱞᱤᱥᱴᱤ ᱠᱷᱚᱱ ᱢᱮᱴᱟᱣ ᱮᱱᱟ ᱾</item>
+        <item quantity="one">ᱥᱮᱨᱮᱧ ᱫᱚ ᱵᱟᱡᱟᱣᱞᱤᱥᱴᱤ ᱠᱷᱚᱱ ᱢᱮᱴᱟᱣ ᱮᱱᱟ ᱾</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d ᱥᱮᱨᱮᱧᱠᱚ ᱵᱟᱪᱷᱟᱣ ᱮᱱᱟ</item>
+        <item quantity="one">%1$d ᱥᱮᱨᱮᱧ ᱵᱟᱪᱷᱟᱣ ᱮᱱᱟ</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">ᱯᱞᱮᱞᱤᱥᱴ ᱛᱮ ᱥᱮᱞᱮᱫ ᱢᱮ (%1$d ᱣᱤᱰᱤᱭᱚᱠᱚ)</item>
+        <item quantity="one">ᱯᱞᱮᱞᱤᱥᱴ ᱛᱮ ᱥᱮᱞᱮᱫ ᱢᱮ (%1$d ᱣᱤᱰᱤᱭᱚ)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">ᱯᱞᱮᱞᱤᱥᱴ ᱛᱮ %1$d ᱣᱤᱰᱤᱭᱚᱠᱚ ᱥᱮᱞᱮᱫ ᱢᱮ</item>
+        <item quantity="one">ᱯᱞᱮᱞᱤᱥᱴ ᱛᱮ %1$d ᱣᱤᱰᱤᱭᱚ ᱥᱮᱞᱮᱫ ᱢᱮ</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d ᱣᱤᱰᱤᱭᱚᱠᱚ ᱵᱟᱪᱷᱟᱣ ᱮᱱᱟ</item>
+        <item quantity="one">%1$d ᱣᱤᱰᱤᱭᱚᱠᱚᱵᱟᱪᱷᱟᱣ ᱮᱱᱟ</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d ᱥᱮᱨᱮᱧᱠᱚ</item>
+        <item quantity="one">%1$d ᱥᱮᱨᱮᱧ</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d ᱥᱮᱨᱮᱧᱠᱚ</item>
+        <item quantity="one">%1$d ᱥᱮᱨᱮᱧ</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d ᱴᱤᱡᱽᱠᱚ</item>
+        <item quantity="one">%1$d ᱴᱤᱡ</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d ᱥᱮᱨᱮᱧ ᱠᱚ ᱵᱟᱪᱷᱟᱣ ᱮᱱᱟ</item>
+        <item quantity="one">%1$d ᱥᱮᱨᱮᱧ ᱵᱟᱪᱷᱟᱣ ᱮᱱᱟ</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d ᱨᱚᱫᱽᱠᱚ ᱵᱮᱥ ᱪᱚᱨᱚᱠ ᱠᱷᱩᱞᱟ ᱮᱱᱟ ᱾ ᱟᱢ ᱰᱨᱚᱣᱮᱨ ᱢᱮᱱᱩ → ᱱᱤᱡᱚᱨ ᱯᱚᱴᱚᱢ ᱠᱷᱚᱱ ᱟᱫᱮᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾</item>
+        <item quantity="one">%1$d ᱨᱚᱫᱽ ᱵᱮᱥ ᱪᱚᱨᱚᱠ ᱠᱷᱩᱞᱟ ᱮᱱᱟ ᱾ ᱟᱢ ᱰᱨᱚᱣᱮᱨ ᱢᱮᱱᱩ → ᱱᱤᱡᱚᱨ ᱯᱚᱴᱚᱢ ᱠᱷᱚᱱ ᱟᱫᱮᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d ᱨᱮᱫᱽ ᱠᱚ ᱫᱚ ᱨᱟᱹᱥ ᱞᱮᱠᱷᱟᱛᱮ ᱥᱮᱞᱮᱫ ᱮᱱᱟ ᱾ ᱟᱢ ᱟᱢᱟᱜ ᱱᱤᱥᱚᱱ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱪᱷᱚ ᱞᱟᱹᱜᱤᱫ PIN ᱥᱮᱴ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾</item>
+        <item quantity="one">%1$d ᱨᱮᱫᱽ ᱫᱚ ᱨᱟᱹᱥ ᱞᱮᱠᱷᱟᱛᱮ ᱥᱮᱞᱮᱫ ᱮᱱᱟ ᱾ ᱟᱢ ᱟᱢᱟᱜ ᱱᱤᱥᱚᱱ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱪᱷᱚ ᱞᱟᱹᱜᱤᱫ PIN ᱥᱮᱴ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d ᱨᱮᱫᱽᱠᱚ ᱵᱮᱥ ᱞᱮᱠᱷᱟ ᱛᱮ ᱱᱤᱡᱚᱨ ᱯᱚᱴᱚᱢ ᱨᱮ ᱠᱩᱞᱩᱯ ᱮᱱᱟ ᱾</item>
+        <item quantity="one">%1$d ᱨᱮᱫᱽ ᱵᱮᱥ ᱞᱮᱠᱷᱟ ᱛᱮ ᱱᱤᱡᱚᱨ ᱯᱚᱴᱚᱢ ᱨᱮ ᱠᱩᱞᱩᱯ ᱮᱱᱟ ᱾</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d ᱨᱮᱫᱽᱠᱚ ᱵᱮᱥ ᱞᱮᱠᱷᱟᱛᱮ ᱱᱤᱡᱚᱨ ᱯᱚᱴᱚᱢ ᱠᱷᱚᱱ ᱨᱤᱠᱚᱣᱟᱹᱨ ᱮᱱᱟ ᱾</item>
+        <item quantity="one">%1$d ᱨᱮᱫᱽ ᱵᱮᱥ ᱞᱮᱠᱷᱟᱛᱮ ᱱᱤᱡᱚᱨ ᱯᱚᱴᱚᱢ ᱠᱷᱚᱱ ᱨᱤᱠᱚᱣᱟᱹᱨ ᱮᱱᱟ ᱾</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$d ᱣᱤᱰᱤᱭᱚᱠᱚ ᱠᱷᱩᱞᱟᱹ ᱮᱱᱟ?</item>
+        <item quantity="one">%1$d ᱣᱤᱰᱤᱭᱚ ᱠᱷᱩᱞᱟᱹ ᱮᱱᱟ?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">ᱣᱤᱰᱤᱭᱚ ᱠᱚ</item>
+        <item quantity="one">ᱣᱤᱰᱤᱭᱚ</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d ᱣᱤᱰᱤᱭᱚᱠᱚ</item>
+        <item quantity="one">%1$d ᱣᱤᱰᱤᱭᱚ</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">ᱣᱤᱰᱤᱭᱚᱠᱚ ᱯᱟᱹᱵᱞᱤᱠ ᱛᱮ ᱩᱪᱟᱹᱲᱚᱜᱼᱟ ᱾</item>
+        <item quantity="one">ᱣᱤᱰᱤᱭᱚ ᱯᱟᱹᱵᱞᱤᱠ ᱛᱮ ᱩᱪᱟᱹᱲᱚᱜᱼᱟ ᱾</item>
+    </plurals>
+</resources>

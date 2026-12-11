@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@drawable/mxskin__bg_round_corner_4__light"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp_20"
+        android:textStyle="bold"
+        android:textColor="@color/mxskin__guide_text_color__light"
+        android:id="@id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp20"
+        android:text="@string/menu_delete"
+        android:lineSpacingExtra="@dimen/dp8"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp24"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp_13"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__move_dialog_content__light"
+        android:id="@id/message"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp12"
+        android:lineSpacingExtra="@dimen/dp_5"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp24"
+        android:layout_marginEnd="@dimen/dp24"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:mxSkin="textColor" />
+    <LinearLayout
+        android:gravity="right"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp_14"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__smb_dialog_cancel__light"
+            android:gravity="center"
+            android:id="@id/cancel"
+            android:layout_width="@dimen/dp_78"
+            android:layout_height="@dimen/dp_35"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginRight="@dimen/dp12"
+            android:layout_marginBottom="@dimen/dp_16"
+            android:text="@android:string/cancel"
+            android:fontFamily="@font/font_muli_semibold"
+            android:letterSpacing="0.04"
+            app:mxSkin="textColor" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp_14"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__smb_dialog_connect__light"
+            android:gravity="center"
+            android:id="@id/delete"
+            android:layout_width="@dimen/dp_78"
+            android:layout_height="@dimen/dp_35"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginBottom="@dimen/dp_16"
+            android:text="@string/delete_upper"
+            android:fontFamily="@font/font_muli_semibold"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:letterSpacing="0.04"
+            app:mxSkin="textColor" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mxtech.widget.MXImmersiveAppBarLayout
+    android:id="@id/app_bar_layout"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    app:elevation="0.0dip"
+    app:mxBackground="@drawable/mxskin__theme_toolbar_bg__light"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar
+        android:theme="?actionBarTheme"
+        android:id="@id/toolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="?actionBarSize"
+        app:contentInsetStart="0.0dip"
+        app:contentInsetStartWithNavigation="0.0dip"
+        app:popupTheme="?actionBarPopupTheme"
+        app:title="@string/private_folder"
+        style="?actionModeStyle" />
+</com.mxtech.widget.MXImmersiveAppBarLayout>

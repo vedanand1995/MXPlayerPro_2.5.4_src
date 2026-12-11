@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:orientation="vertical"
+    android:background="@drawable/mxskin__bg_local_music_more__light"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="@dimen/sp16"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__grid_primary_text__light"
+        android:gravity="center_vertical"
+        android:id="@id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp48"
+        android:layout_marginLeft="@dimen/dp16"
+        android:text="@string/custom"
+        android:layout_centerVertical="true"
+        android:lineSpacingExtra="4.0sp"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="textColor"
+        style="@style/ModernText.Primary.Small" />
+    <View
+        android:id="@id/divider1"
+        android:background="@color/mxskin__f1f1f1_30435b__light"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textView5"
+        app:mxSkin="background" />
+    <com.mxtech.music.view.MXTimePicker
+        android:id="@id/time_picker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toTopOf="@id/divider2"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/divider1" />
+    <View
+        android:id="@id/divider2"
+        android:background="@color/mxskin__f1f1f1_30435b__light"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        android:layout_marginBottom="@dimen/dp16"
+        app:layout_constraintBottom_toTopOf="@id/tv_ok"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:mxSkin="background" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__btn_blue_text_disable__light"
+        android:gravity="center"
+        android:id="@id/tv_ok"
+        android:background="@drawable/btn_blue_2dp_disable"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp36"
+        android:layout_margin="@dimen/dp16"
+        android:text="@string/done_small"
+        android:lineSpacingExtra="6.0sp"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:mxSkin="textColor" />
+</androidx.constraintlayout.widget.ConstraintLayout>

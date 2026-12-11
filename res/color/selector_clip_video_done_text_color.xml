@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_enabled="true"
+        android:color="@color/video_edit_select_time_color" />
+    <item
+        android:color="@color/video_edit_not_edited" />
+</selector>

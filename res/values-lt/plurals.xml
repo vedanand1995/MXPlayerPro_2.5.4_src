@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dienos(-ų)</item>
+        <item quantity="one">%1$d diena</item>
+        <item quantity="few">%1$d dienų</item>
+        <item quantity="many">%1$d dienų</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d failai(-ų)</item>
+        <item quantity="one">%1$d failas</item>
+        <item quantity="few">%1$d failų</item>
+        <item quantity="many">%1$d failai</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d valandos(-ų)</item>
+        <item quantity="one">%1$d valanda</item>
+        <item quantity="few">%1$d valandų</item>
+        <item quantity="many">%1$d valandų</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d elementai(-ų)</item>
+        <item quantity="one">%1$d elementas</item>
+        <item quantity="few">%1$d elementų</item>
+        <item quantity="many">%1$d elementų</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minutės(-čių)</item>
+        <item quantity="one">%1$d minutė</item>
+        <item quantity="few">%1$d minučių</item>
+        <item quantity="many">%1$d minučių</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d naujų pranešimų</item>
+        <item quantity="one">%d naujas pranešimas</item>
+        <item quantity="few">%d nauji pranešimai</item>
+        <item quantity="many">%d naujo pranešimo</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">vaizdo įrašai(-ų)</item>
+        <item quantity="one">vaizdo įrašas</item>
+        <item quantity="few">vaizdo įrašų</item>
+        <item quantity="many">vaizdo įrašų</item>
+    </plurals>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:id="@id/ll_remove"
+        android:background="@drawable/btn_round_f2405d"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp36"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="center_vertical"
+            android:layout_width="@dimen/dp16"
+            android:layout_height="@dimen/dp16"
+            android:layout_marginLeft="@dimen/dp10"
+            android:src="@drawable/ic_close"
+            app:tint="@color/white" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            android:layout_gravity="center_vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp2"
+            android:layout_marginRight="@dimen/dp14"
+            android:text="Remove"
+            android:lineSpacingExtra="6.0sp"
+            android:fontFamily="@font/font_muli_semibold" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_arrorw"
+        android:layout_width="@dimen/dp16"
+        android:layout_height="@dimen/dp16"
+        android:layout_marginBottom="@dimen/dp48"
+        android:src="@drawable/mxskin__arrow_down_guide_dialog__light"
+        android:tint="@color/color_f2405d"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/ll_remove"
+        app:layout_constraintStart_toStartOf="@id/ll_remove"
+        app:layout_constraintTop_toBottomOf="@id/ll_remove"
+        app:mxSkin="src" />
+</androidx.constraintlayout.widget.ConstraintLayout>

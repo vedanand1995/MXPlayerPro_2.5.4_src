@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>Tracks</item>
+        <item>Listas de reprodução</item>
+        <item>Albums</item>
+        <item>Artists</item>
+        <item>Folders</item>
+    </string-array>
+</resources>

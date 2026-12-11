@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="?android:selectableItemBackground"
+    android:paddingLeft="@dimen/dp4"
+    android:focusable="true"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/dp_44"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp12"
+        android:gravity="center_vertical"
+        android:id="@id/tv_title"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:layout_marginRight="@dimen/dp_10"
+        android:maxLines="2"
+        android:singleLine="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/switch_scan"
+        app:layout_constraintTop_toTopOf="parent"
+        style="?optionsMenuTextAppearance" />
+    <com.mxtech.videoplayer.optionsmenu.view.BlueModernSwitch
+        android:gravity="center_vertical"
+        android:id="@id/switch_scan"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:checked="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/tv_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

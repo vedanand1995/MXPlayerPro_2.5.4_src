@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@drawable/bg_focused_item"
+    android:focusable="true"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/dp74"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/iv_icon"
+        android:layout_width="@dimen/dp40"
+        android:layout_height="@dimen/dp40"
+        android:layout_marginTop="@dimen/dp1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_corner_radius="@dimen/dp20" />
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/iv_border"
+        android:layout_width="@dimen/dp42"
+        android:layout_height="@dimen/dp42"
+        android:src="@color/transparent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_border_width="@dimen/dp1"
+        app:riv_corner_radius="@dimen/dp21" />
+    <TextView
+        android:textSize="@dimen/sp11"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__local_share_item_subtitle_color__light"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:id="@id/tv_name"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:minLines="2"
+        android:fontFamily="@font/font_muli"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:mxSkin="textColor" />
+</androidx.constraintlayout.widget.ConstraintLayout>

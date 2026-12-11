@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>ট্র্যাক</item>
+        <item>প্লেলিস্ট</item>
+        <item>অ্যালবাম</item>
+        <item>শিল্পী</item>
+        <item>ফোল্ডার</item>
+    </string-array>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_selected="true"
+        android:color="@color/private_folder_question_select_color" />
+    <item
+        android:state_selected="false"
+        android:color="@color/private_folder_question_un_select_color" />
+</selector>

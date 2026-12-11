@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>Треклар</item>
+        <item>Уйнату битләре</item>
+        <item>Альбомнар</item>
+        <item>Башкаручылар</item>
+        <item>Папкалар</item>
+    </string-array>
+</resources>

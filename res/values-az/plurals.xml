@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Eyni ada sahib fayllar hal-hazırda mövcuddur. Aşağıdakı fayllar yenisi ilə dəyişdiriləcək.</item>
+        <item quantity="one">Eyni ada sahib bir fayl hal-hazırda mövcuddur. Aşağıdakı fayl yenisi ilə dəyişdiriləcək.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d gün</item>
+        <item quantity="one">%1$d gün</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d fayl</item>
+        <item quantity="one">%1$d fayl</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d qovluq</item>
+        <item quantity="one">%1$d qovluq</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d saat</item>
+        <item quantity="one">%1$d saat</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d element</item>
+        <item quantity="one">%1$d element</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d media</item>
+        <item quantity="one">%1$d media</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d dəqiqə</item>
+        <item quantity="one">%1$d dəqiqə</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Aşağıdakı fayllar daimi olaraq silinəcək.</item>
+        <item quantity="one">Aşağıdakı fayl daimi olaraq silinəcək.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Aşağıdakı bənd(lər) daimi olaraq silinəcək.</item>
+        <item quantity="one">Aşağıdakı bənd(lər) daimi olaraq silinəcək.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">fayllar</item>
+        <item quantity="one">fayl</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">qovluqlar</item>
+        <item quantity="one">qovluq</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d Fayl Şəxsi Qovluğunuza kilidlənəcək və ancaq sizin tərəfinizdən əlçatan olacaq.</item>
+        <item quantity="one">%1$d Fayl Şəxsi Qovluğunuza kilidlənəcək və ancaq sizin tərəfinizdən əlçatan olacaq.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d yeni bildiriş</item>
+        <item quantity="one">%d yeni bildiriş</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d Fayl uğurla kilidləndi. Çəkməcə Menyusu → Şəxsi Qovluq bölməsindən daxil ola bilərsiniz.</item>
+        <item quantity="one">%1$d Fayl uğurla kilidləndi. Çəkməcə Menyusu → Şəxsi Qovluq bölməsindən daxil ola bilərsiniz.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d Fayl Şəxsi Qovluğunuza uğurla kilidləndi.</item>
+        <item quantity="one">%1$d Fayl Şəxsi Qovluğunuza uğurla kilidləndi.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d Fayl Şəxsi Qovluğunuzdan uğurla bərpa edildi.</item>
+        <item quantity="one">%1$d Fayl Şəxsi Qovluğunuzdan uğurla bərpa edildi.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$d videonun kilidi açılsın?</item>
+        <item quantity="one">%1$d videonun kilidi açılsın?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">videolar</item>
+        <item quantity="one">video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Videolar Hərkəsə Açıq olaraq köçürüləcək.</item>
+        <item quantity="one">Video Hərkəsə Açıq olaraq köçürüləcək.</item>
+    </plurals>
+</resources>

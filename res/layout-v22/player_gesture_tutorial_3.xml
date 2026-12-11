@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline
+        android:orientation="horizontal"
+        android:id="@id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.36"
+        app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:id="@id/ll_player_gesture_zoom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toStartOf="@id/ll_player_gesture_speed_ff"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/guideline">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="@dimen/dp120"
+            android:layout_height="@dimen/dp100"
+            app:srcCompat="@drawable/gesture_zoom" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp12"
+            android:textColor="@color/white"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:paddingLeft="@dimen/dp4"
+            android:paddingRight="@dimen/dp4"
+            android:layout_width="@dimen/dp112"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp15"
+            android:text="@string/gesture_tutorial_zoom"
+            android:maxLines="4"
+            android:lineSpacingExtra="6.0sp"
+            android:fontFamily="@font/font_muli_semibold"
+            android:paddingHorizontal="@dimen/dp4" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp11"
+            android:textColor="@color/tag_blue"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:paddingLeft="@dimen/dp4"
+            android:paddingRight="@dimen/dp4"
+            android:layout_width="@dimen/dp120"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp6"
+            android:text="@string/gesture_tutorial_zoom_tip"
+            android:maxLines="2"
+            android:lineSpacingExtra="6.0sp"
+            android:fontFamily="@font/font_muli"
+            android:paddingHorizontal="@dimen/dp4" />
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:id="@id/ll_player_gesture_speed_ff"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/ll_player_gesture_zoom"
+        app:layout_constraintTop_toTopOf="@id/guideline">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="@dimen/dp120"
+            android:layout_height="@dimen/dp100"
+            app:srcCompat="@drawable/gesture_speed_ff" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp12"
+            android:textColor="@color/white"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:paddingLeft="@dimen/dp4"
+            android:paddingRight="@dimen/dp4"
+            android:layout_width="@dimen/dp108"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp15"
+            android:text="@string/gesture_tutorial_speed_ff"
+            android:maxLines="4"
+            android:lineSpacingExtra="6.0sp"
+            android:fontFamily="@font/font_muli_semibold"
+            android:paddingHorizontal="@dimen/dp4" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp11"
+            android:textColor="@color/tag_blue"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:paddingLeft="@dimen/dp4"
+            android:paddingRight="@dimen/dp4"
+            android:layout_width="@dimen/dp120"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp6"
+            android:text="@string/gesture_tutorial_speed_ff_tip"
+            android:maxLines="2"
+            android:lineSpacingExtra="6.0sp"
+            android:fontFamily="@font/font_muli"
+            android:paddingHorizontal="@dimen/dp4" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

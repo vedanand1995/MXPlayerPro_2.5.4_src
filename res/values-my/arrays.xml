@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>သီချင်းဖိုင်များ</item>
+        <item>သီချင်းစာရင်း</item>
+        <item>အယ်လ်ဘမ်များ</item>
+        <item>အနုပညာရှင်များ</item>
+        <item>ဖိုလ်ဒါများ</item>
+    </string-array>
+</resources>

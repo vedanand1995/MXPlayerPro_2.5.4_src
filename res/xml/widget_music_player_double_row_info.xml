@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider
+    android:minWidth="@dimen/dp250"
+    android:minHeight="@dimen/dp110"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/widget_music_player_double_row_long"
+    android:previewImage="@drawable/img_music_widget_double_row"
+    android:resizeMode="horizontal"
+    android:minResizeWidth="@dimen/dp250"
+    android:minResizeHeight="@dimen/dp110"
+    android:initialKeyguardLayout="@layout/widget_music_player_double_row_long"
+    android:widgetCategory="home_screen"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

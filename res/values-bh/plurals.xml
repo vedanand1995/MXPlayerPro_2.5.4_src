@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">अहि नामक फाइल पहिनेसँ उपस्थित अछि । इ फाइलके नव फाइलसँ प्रतिस्थापित कायल जा सकैत अछि ।</item>
+        <item quantity="one">अहि नामक फाइल पहिनेसँ उपस्थित अछि । इ फाइलके नव फाइलसँ प्रतिस्थापित कायल जा सकैत अछि ।</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d दिन</item>
+        <item quantity="one">%1$d दिन</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d फाइल</item>
+        <item quantity="one">%1$d फाइल</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d फोल्डर</item>
+        <item quantity="one">%1$d फोल्डर</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d घंटा</item>
+        <item quantity="one">%1$d घंटा</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d आइटम</item>
+        <item quantity="one">%1$d आइटम</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d मीडिया</item>
+        <item quantity="one">%1$d मीडिया</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d मिनट</item>
+        <item quantity="one">%1$d मिनट</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d भिडियो</item>
+        <item quantity="one">%1$d भिडियो</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">फाइल</item>
+        <item quantity="one">फाइल</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">फोल्डर</item>
+        <item quantity="one">फोल्डर</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">भिडियो</item>
+        <item quantity="one">भिडियो</item>
+    </plurals>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<afzkl.development.mColorPicker.views.ColorPanelView
+    android:id="@id/color_preview"
+    android:focusable="false"
+    android:layout_width="30.0dip"
+    android:layout_height="30.0dip"
+    android:layout_marginRight="@dimen/color_picker_preference_widget_right_margin"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

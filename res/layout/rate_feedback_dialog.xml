@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/mxskin__bg_round_corner_2__light"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="20.0sp"
+        android:textColor="@color/mxskin__35344c_dadde4__light"
+        android:ellipsize="end"
+        android:id="@id/title"
+        android:layout_width="232.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24.0dip"
+        android:layout_marginTop="23.0dip"
+        android:layout_marginRight="24.0dip"
+        android:text="@string/rate_feedback_title"
+        android:maxLines="2"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatEditText
+        android:textSize="16.0sp"
+        android:textColor="@color/mxskin__bug_report_regarding__light"
+        android:textColorHint="@color/_666666"
+        android:gravity="center|left|top"
+        android:id="@id/content"
+        android:background="@drawable/mxskin__rote_stroke_bg__light"
+        android:padding="8.0dip"
+        android:layout_width="232.0dip"
+        android:layout_height="103.0dip"
+        android:layout_marginLeft="24.0dip"
+        android:layout_marginTop="10.0dip"
+        android:layout_marginRight="24.0dip"
+        android:layout_marginBottom="15.0dip"
+        android:hint="@string/rate_feedback_hint"
+        android:selectAllOnFocus="true"
+        app:mxSkin="background|textColor" />
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@id/comment_top"
+        android:layout_width="232.0dip"
+        android:layout_height="52.0dip"
+        android:layout_marginLeft="24.0dip"
+        android:layout_marginRight="24.0dip">
+        <View
+            android:layout_width="0.0dip"
+            android:layout_height="1.0px"
+            android:layout_weight="1.0" />
+        <LinearLayout
+            android:id="@id/cancel_layout"
+            android:paddingLeft="8.0dip"
+            android:paddingRight="8.0dip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="14.0sp"
+                android:textStyle="bold"
+                android:textColor="@color/mxskin__smb_dialog_cancel__light"
+                android:gravity="center_vertical"
+                android:id="@id/cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="36.0dip"
+                android:text="@string/rate_feedback_cancel"
+                app:mxSkin="textColor" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@id/confirm_layout"
+            android:paddingLeft="8.0dip"
+            android:paddingRight="8.0dip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8.0dip"
+            android:layout_marginRight="8.0dip">
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="14.0sp"
+                android:textStyle="bold"
+                android:textColor="@color/mxskin__smb_dialog_connect__light"
+                android:gravity="center_vertical"
+                android:id="@id/confirm"
+                android:layout_width="wrap_content"
+                android:layout_height="36.0dip"
+                android:text="@string/rate_submit"
+                app:mxSkin="textColor" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

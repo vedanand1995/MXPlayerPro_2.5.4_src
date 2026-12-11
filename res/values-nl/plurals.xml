@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d nummers toegevoegd</item>
+        <item quantity="one">%1$d nummer toegevoegd</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Er zijn al bestanden met dezelfde namen. De volgende bestanden zullen vervangen worden.</item>
+        <item quantity="one">Er is al een bestand met dezelfde naam. Het volgende bestand zal vervangen worden.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Weet je zeker dat je de deze item(s) wilt verwijderen?</item>
+        <item quantity="one">Weet je zeker dat je wilt verwijderen</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dagen</item>
+        <item quantity="one">%1$d dag</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d bestanden</item>
+        <item quantity="one">%1$d bestand</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d mappen</item>
+        <item quantity="one">%1$d map</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d uren</item>
+        <item quantity="one">%1$d uur</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d items selected</item>
+        <item quantity="one">%1$d item geselecteerd</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d items</item>
+        <item quantity="one">%1$d item</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d mediabestanden</item>
+        <item quantity="one">%1$d mediabestand</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minuten</item>
+        <item quantity="one">%1$d minuut</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">"%1$d video's"</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">"Ben je zeker dat je deze video's wil verwijderen?"</item>
+        <item quantity="one">Ben je zeker dat je deze video wil verwijderen?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">De volgende bestanden zullen permanent verwijderd worden.</item>
+        <item quantity="one">Het volgende bestand zal permanent verwijderd worden.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">De volgende items zullen permanent verwijderd worden.</item>
+        <item quantity="one">Het volgende item zal permanent verwijderd worden.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">bestanden</item>
+        <item quantity="one">bestand</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">mappen</item>
+        <item quantity="one">map</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d uren</item>
+        <item quantity="one">%1$d u</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d items</item>
+        <item quantity="one">%1$d item</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d items gekopieerd.</item>
+        <item quantity="one">%1$d item gekopieerd.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d items verplaatst.</item>
+        <item quantity="one">%1$d item verplaatst.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d mins</item>
+        <item quantity="one">%1$d min</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d bestanden worden vergrendeld in je privé map en zijn enkel toegankelijk voor jou.</item>
+        <item quantity="one">%1$d bestand wordt vergrendeld in je privé map en is enkel toegankelijk voor jou.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nieuwe meldingen</item>
+        <item quantity="one">%d nieuwe melding</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">"Toevoegen aan playlist (%1$d video's)"</item>
+        <item quantity="one">"Toevoegen aan playlist (%1$d video's)"</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">%1$d video toevoegen aan playlist</item>
+        <item quantity="one">%1$d video toevoegen aan playlist</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">"%1$d video's geselecteerd"</item>
+        <item quantity="one">%1$d video geselecteerd</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">"%1$d video's"</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">Weet je zeker dat je deze nummers wilt verwijderen?</item>
+        <item quantity="one">Weet je zeker dat je dit nummer wilt verwijderen?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d secs</item>
+        <item quantity="one">%1$d sec</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d bestanden succesvol vergrendeld. Toegang via Menu → Privé Map.</item>
+        <item quantity="one">%1$d bestand succesvol vergrendeld. Toegang via Menu → Privé Map.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d bestanden succesvol vergrendeld in je privé map.</item>
+        <item quantity="one">%1$d bestand succesvol vergrendeld in je privé map.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d bestanden succesvol hersteld uit je privé map.</item>
+        <item quantity="one">%1$d bestand succesvol hersteld uit je privé map.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">"%1$d video's ontgrendelen?"</item>
+        <item quantity="one">%1$d video ontgrendelen?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">"video's"</item>
+        <item quantity="one">video</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">"%1$d video's"</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">"Video's worden verplaatst naar openbaar."</item>
+        <item quantity="one">Video wordt verplaatst naar openbaar.</item>
+    </plurals>
+</resources>

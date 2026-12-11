@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:paddingLeft="@dimen/dp16"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/dp56"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/icon"
+        android:layout_width="@dimen/dp24"
+        android:layout_height="@dimen/dp24"
+        android:layout_alignParentLeft="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="tint"
+        app:tint="@color/mxskin__shuffle_drawable_color__light" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp16"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__shuffle_drawable_color__light"
+        android:ellipsize="end"
+        android:id="@id/content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp16"
+        android:layout_marginEnd="16.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/icon"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_max="@dimen/dp240"
+        app:mxSkin="textColor" />
+</androidx.constraintlayout.widget.ConstraintLayout>

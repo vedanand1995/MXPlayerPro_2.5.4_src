@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">Đã thêm %1$d bài hát</item>
+        <item quantity="one">Đã thêm %1$d bài hát</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Đã có tập tin trùng tên. Tập tin sau sẽ được thay thế bằng một tên mới.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Bạn có chắc chắn muốn xóa?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d ngày</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d tập tin</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d thư mục</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d giờ</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d mục</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d tập tin</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d phút</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d video</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Bạn có chắc chắn muốn xóa các video này không?</item>
+        <item quantity="one">Bạn có chắc chắn muốn xóa video này không?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Những tập tin sau sẽ bị xoá vĩnh viễn.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Những mục sau sẽ bị xoá vĩnh viễn.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">Tập tin</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">thư mục</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d giờ</item>
+        <item quantity="one">%1$d giờ</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d mục</item>
+        <item quantity="one">%1$d mục</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">Đã sao chép %1$d mục.</item>
+        <item quantity="one">Đã sao chép %1$d mục.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">Di chuyển xong %1$d mục.</item>
+        <item quantity="one">Di chuyển xong %1$d mục.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d phút</item>
+        <item quantity="one">%1$d phút</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d tập tin sẽ khóa trong Thư mục riêng tư của bạn và chỉ bạn có thể truy cập.</item>
+        <item quantity="one">%1$d tập tin sẽ khóa trong Thư mục riêng tư của bạn và chỉ bạn có thể truy cập.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d thông báo mới</item>
+        <item quantity="one">%d thông báo mới</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Thêm vào danh sách phát (%1$d video)</item>
+        <item quantity="one">Thêm vào danh sách phát (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Thêm %1$d video vào danh sách phát</item>
+        <item quantity="one">Thêm %1$d video vào danh sách phát</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d video đã chọn</item>
+        <item quantity="one">%1$d video đã chọn</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d giây</item>
+        <item quantity="one">%1$d giây</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d tập tin đã khóa thành công. Bạn có thể truy cập từ ngăn chứa Menu → Thư mục riêng tư.</item>
+        <item quantity="one">%1$d tập tin đã khóa thành công. Bạn có thể truy cập từ ngăn chứa Menu → Thư mục riêng tư.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d tập tin đã khóa thành công trong Thư mục riêng tư của bạn.</item>
+        <item quantity="one">%1$d tập tin đã khóa thành công trong Thư mục riêng tư của bạn.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d tập tin khôi phục thành công từ Thư mục riêng tư của bạn.</item>
+        <item quantity="one">%1$d tập tin khôi phục thành công từ Thư mục riêng tư của bạn.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Mở khóa %1$d videos?</item>
+        <item quantity="one">Mở khóa %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">video</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Video sẽ được chuyển sang công khai.</item>
+        <item quantity="one">Video sẽ được chuyển sang công khai.</item>
+    </plurals>
+</resources>

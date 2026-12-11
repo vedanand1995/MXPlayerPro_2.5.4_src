@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:focusable="false"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/ll_title"
+        android:paddingLeft="@dimen/dp16"
+        android:paddingRight="@dimen/dp16"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp52">
+        <com.mxtech.videoplaylist.view.LocalMusicSearchView
+            android:id="@id/search_view"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp36"
+            android:layout_marginTop="@dimen/dp8"
+            android:layout_weight="1.0" />
+        <FrameLayout
+            android:id="@id/fl_shuffle"
+            android:background="@drawable/mxskin__bg_btn_shuffle__light"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp36"
+            android:layout_marginLeft="@dimen/dp8"
+            android:layout_marginTop="@dimen/dp8"
+            app:mxSkin="background">
+            <RelativeLayout
+                android:layout_gravity="center"
+                android:background="?selectableItemBackground"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp36">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@id/iv_shuffle"
+                    android:layout_width="@dimen/dp18"
+                    android:layout_height="@dimen/dp18"
+                    android:layout_marginLeft="@dimen/dp10"
+                    android:layout_marginRight="@dimen/dp5"
+                    android:src="@drawable/ic_shuffle_off"
+                    android:layout_centerVertical="true"
+                    app:mxSkin="tint"
+                    app:tint="@color/mxskin__shuffle_text_color__light" />
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:textSize="@dimen/sp14"
+                    android:textStyle="normal"
+                    android:textColor="@color/mxskin__shuffle_text_color__light"
+                    android:gravity="center_vertical"
+                    android:layout_gravity="center_vertical"
+                    android:paddingRight="@dimen/dp12"
+                    android:layout_width="wrap_content"
+                    android:layout_height="fill_parent"
+                    android:text="@string/shuffle_all"
+                    android:layout_toRightOf="@id/iv_shuffle"
+                    android:fontFamily="@font/font_muli_semibold"
+                    app:mxSkin="textColor" />
+            </RelativeLayout>
+        </FrameLayout>
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/iv_sort"
+            android:background="@drawable/circle_ripple_cover"
+            android:paddingLeft="@dimen/dp6"
+            android:paddingTop="@dimen/dp6"
+            android:paddingBottom="@dimen/dp6"
+            android:layout_width="@dimen/dp30"
+            android:layout_height="@dimen/dp36"
+            android:layout_marginTop="@dimen/dp8"
+            android:src="@drawable/ic_music_sort"
+            android:scaleType="centerInside"
+            app:mxSkin="tint"
+            app:tint="@color/mxskin__sort_drawable_color__light" />
+    </LinearLayout>
+    <RelativeLayout
+        android:id="@id/rl_select"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp42"
+        android:layout_below="@id/ll_title">
+        <TextView
+            android:textSize="@dimen/sp13"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__96a2ba_85929c__light"
+            android:id="@id/tv_found"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp16"
+            android:layout_centerVertical="true"
+            android:lineSpacingExtra="7.0sp"
+            android:fontFamily="@font/font_muli"
+            app:mxSkin="textColor" />
+        <CheckBox
+            android:id="@id/cb_all"
+            android:clickable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp16"
+            android:checked="false"
+            android:button="@drawable/mxskin__check_box_big__light"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            app:mxSkin="button" />
+        <View
+            android:background="@color/mxskin__f2f2f2_1c2939__light"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp1"
+            android:layout_alignParentBottom="true"
+            app:mxSkin="background" />
+    </RelativeLayout>
+    <com.mxtech.widget.FastScrollSwipeRefreshLayout
+        android:id="@id/swipe_refresh_layout"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_above="@id/action_mode_lower"
+        android:layout_below="@id/rl_select">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/rv_content"
+            android:descendantFocusability="blocksDescendants"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:fillViewport="true"
+            android:overScrollMode="never" />
+    </com.mxtech.widget.FastScrollSwipeRefreshLayout>
+    <FrameLayout
+        android:id="@id/assist_view_container"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@id/action_mode_lower"
+        android:background="@color/mxskin__ffffff_1c2939__light"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:mxSkin="background">
+        <View
+            android:background="@color/mxskin__divider__light"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp1"
+            app:mxSkin="background" />
+        <com.mxtech.videoplaylist.view.PlaylistActionModeLowerView
+            android:layout_gravity="center"
+            android:id="@id/action_mode_lower_content"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent" />
+    </LinearLayout>
+    <com.mxtech.videoplayer.fastscroll.FastScroller
+        android:orientation="vertical"
+        android:id="@id/fastscroll"
+        android:visibility="invisible"
+        android:layout_width="@dimen/fastscroll__handle_clickable_width"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/ll_title"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

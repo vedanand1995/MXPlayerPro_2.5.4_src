@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.mxtech.videoplayer.widget.bubble.BubbleLayout
+        android:id="@id/bubbleLayout"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip" />
+    <include
+        android:id="@id/image_view"
+        layout="@layout/view_player_tutorial_portrait_first" />
+    <TextView
+        android:textSize="@dimen/sp18"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:layout_gravity="right"
+        android:id="@id/tv_ok"
+        android:background="@drawable/btn_round_coner_blue"
+        android:paddingLeft="@dimen/dp24"
+        android:paddingRight="@dimen/dp24"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp36"
+        android:layout_marginTop="@dimen/dp40"
+        android:layout_marginRight="@dimen/dp24"
+        android:layout_marginBottom="@dimen/dp24"
+        android:text="@string/got_it_capital"
+        android:fontFamily="@font/font_muli_bold" />
+</LinearLayout>

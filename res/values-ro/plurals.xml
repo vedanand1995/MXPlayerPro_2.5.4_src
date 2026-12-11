@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Există deja fișiere cu aceleași nume. Acestea vor fi înlocuite de cele noi.</item>
+        <item quantity="one">Exista deja un fisier cu acelasi nume. Acesta va fi înlocuit cu cel nou.</item>
+        <item quantity="few">Există deja fișiere cu aceleași nume. Acestea vor fi înlocuite de cele noi.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d zile</item>
+        <item quantity="one">%1$d zi</item>
+        <item quantity="few">%1$d zile</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d fişiere</item>
+        <item quantity="one">%1$d fişier</item>
+        <item quantity="few">%1$d fişiere</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d dosare</item>
+        <item quantity="one">%1$d dosar</item>
+        <item quantity="few">%1$d dosare</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ore</item>
+        <item quantity="one">%1$d oră</item>
+        <item quantity="few">%1$d ore</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d obiecte</item>
+        <item quantity="one">%1$d obiect</item>
+        <item quantity="few">%1$d obiecte</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d fișiere media</item>
+        <item quantity="one">%1$d fișier media</item>
+        <item quantity="few">%1$d fișiere media</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minute</item>
+        <item quantity="one">%1$d minut</item>
+        <item quantity="few">%1$d minute</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d videoclipuri</item>
+        <item quantity="one">%1$d videoclip</item>
+        <item quantity="few">%1$d videoclipuri</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Următoarele fişiere vor fi şterse definitiv.</item>
+        <item quantity="one">Fișierul următor va fi şters definitiv.</item>
+        <item quantity="few">Următoarele fişiere vor fi şterse definitiv.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Următoarele elemente vor fi şterse definitiv.</item>
+        <item quantity="one">Următorul element va fi şters definitiv.</item>
+        <item quantity="few">Următoarele elemente vor fi şterse definitiv.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">fişiere</item>
+        <item quantity="one">fişier</item>
+        <item quantity="few">fişiere</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">dosare</item>
+        <item quantity="one">dosar</item>
+        <item quantity="few">dosare</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d de notificări noi</item>
+        <item quantity="one">%d notificare nouă</item>
+        <item quantity="few">%d notificări noi</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">videoclipuri</item>
+        <item quantity="one">videoclip</item>
+        <item quantity="few">videoclipuri</item>
+    </plurals>
+</resources>

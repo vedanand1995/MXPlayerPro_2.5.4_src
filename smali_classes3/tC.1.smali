@@ -1,0 +1,43 @@
+.class public final LtC;
+.super Lpi$a;
+
+
+# instance fields
+.field public final synthetic d:LsC;
+
+.field public final synthetic e:LvC$a;
+
+
+# direct methods
+.method public constructor <init>(LvC$a;LsC;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LtC;->e:LvC$a;
+
+    iput-object p2, p0, LtC;->d:LsC;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 2
+
+    iget-object v0, p0, LtC;->e:LvC$a;
+
+    iget-object v0, v0, LvC$a;->R:LvC;
+
+    iget-object v0, v0, LvC;->c:LwF0;
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, LtC;->d:LsC;
+
+    invoke-virtual {v0, v1}, LwF0;->P1(LS;)V
+
+    :cond_0
+    return-void
+.end method

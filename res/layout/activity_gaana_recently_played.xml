@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toTopOf="@id/bottomBanner"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@id/app_bar_layout"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <net.opacapp.multilinecollapsingtoolbar.CollapsingToolbarLayout
+                android:id="@id/collapsing_tool_bar_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                app:collapsedTitleTextAppearance="@style/GaanaCollapseTitleTextAppearance"
+                app:contentScrim="@color/gaana_tool_bar_mask_color"
+                app:expandedTitleGravity="bottom|center"
+                app:expandedTitleMarginBottom="@dimen/dp106"
+                app:expandedTitleTextAppearance="@style/GaanaExpandedTitleTextAppearance"
+                app:layout_scrollFlags="exitUntilCollapsed|scroll"
+                app:maxLines="2">
+                <include
+                    app:layout_collapseMode="parallax"
+                    layout="@layout/include_gaana_music_playlist_detail_header" />
+                <androidx.appcompat.widget.Toolbar
+                    android:id="@id/toolbar"
+                    android:paddingLeft="0.0dip"
+                    android:paddingRight="0.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_collapseMode="pin" />
+                <include
+                    android:layout_gravity="bottom"
+                    android:id="@id/select_option"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/dp120"
+                    layout="@layout/include_gaana_detail_music_select_option" />
+            </net.opacapp.multilinecollapsingtoolbar.CollapsingToolbarLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@id/swipe"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:fillViewport="true"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <FrameLayout
+                android:id="@id/layout_detail_container"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <FrameLayout
+        android:layout_gravity="center"
+        android:id="@id/bottomBanner"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

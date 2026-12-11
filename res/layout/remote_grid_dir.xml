@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/list_item"
+    android:background="?selectableItemBackground"
+    android:paddingLeft="@dimen/dp8"
+    android:paddingTop="@dimen/dp8"
+    android:paddingRight="@dimen/dp8"
+    android:paddingBottom="@dimen/dp8"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/mxskin__ic_default_folder__light"
+        android:layout_centerHorizontal="true"
+        app:mxSkin="tint"
+        app:tint="@color/mxskin__smb_folder_color__light" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__smb_text_color__light"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:id="@id/title"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:includeFontPadding="false"
+        android:layout_below="@id/icon"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="@font/font_muli_semibold"
+        app:mxSkin="textColor" />
+</RelativeLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@android:id/background">
+        <selector>
+            <item
+                android:drawable="@drawable/material_progress_background" />
+        </selector>
+    </item>
+    <item
+        android:id="@android:id/secondaryProgress">
+        <selector>
+            <item
+                android:drawable="@drawable/material_progress_secondary_progress" />
+        </selector>
+    </item>
+    <item
+        android:id="@android:id/progress">
+        <selector>
+            <item
+                android:drawable="@drawable/material_progress_progress" />
+        </selector>
+    </item>
+</layer-list>

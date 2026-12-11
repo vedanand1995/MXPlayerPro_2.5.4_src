@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:drawable="@color/whats_app_item_bg_color" />
+    <item
+        android:gravity="center"
+        android:drawable="@drawable/ic_whats_app_item_place_holder"
+        android:left="@dimen/dp8"
+        android:top="36.0dip"
+        android:right="@dimen/dp8"
+        android:bottom="36.0dip" />
+</layer-list>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:id="@id/bottom_panel"
+        android:background="@drawable/mxskin__bg_local_music_more__light"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:mxSkin="background">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="center_horizontal"
+            android:id="@id/image"
+            android:layout_width="@dimen/dp84"
+            android:layout_height="@dimen/dp84"
+            android:layout_marginTop="@dimen/dp62"
+            android:src="@drawable/ic_no_internet"
+            android:scaleType="fitXY" />
+        <TextView
+            android:textSize="@dimen/sp14"
+            android:textColor="@color/mxskin__search_history_text_color__light"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center_horizontal"
+            android:id="@id/retry_tip_text"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp70"
+            android:layout_marginTop="@dimen/dp15"
+            android:layout_marginRight="@dimen/dp70"
+            android:layout_marginBottom="@dimen/dp12"
+            android:text="@string/torrent_turn_on_internet_to_download"
+            app:mxSkin="textColor"
+            style="@style/roboto_regular" />
+        <TextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:id="@id/btn_turn_on_internet"
+            android:background="@drawable/home_offline_selector"
+            android:paddingLeft="@dimen/dp16"
+            android:paddingRight="@dimen/dp16"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp36"
+            android:layout_marginBottom="@dimen/dp62"
+            android:foreground="?selectableItemBackground"
+            android:text="@string/turn_on_internet"
+            android:lines="1"
+            android:drawablePadding="@dimen/dp6"
+            android:fontFamily="@font/font_muli_semibold"
+            android:stateListAnimator="@drawable/btn_home_offline_animator" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</FrameLayout>

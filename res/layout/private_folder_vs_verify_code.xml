@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@id/vs_create_pin"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp_18"
+        android:textColor="@color/mxskin__private_set_up_title_color__light"
+        android:id="@id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp84"
+        android:text="@string/verify_your_email"
+        android:fontFamily="@font/font_muli_semibold"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textColor="@color/mxskin__505a78_85929c__light"
+        android:gravity="center"
+        android:id="@id/tv_verify_email_sub_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp12"
+        android:text="@string/private_folder_opt_has_been_sent"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp_32"
+        android:layout_marginEnd="@dimen/dp_32"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp_14"
+        android:textColor="@color/mxskin__private_subtitle_color__light"
+        android:gravity="center"
+        android:id="@id/tv_verify_email_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp4"
+        android:fontFamily="@font/font_muli_semibold"
+        app:mxSkin="textColor" />
+    <com.mxtech.privatefolder.CodeInputView
+        android:id="@id/civ_code"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp30" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp11"
+        android:textColor="@color/tag_red"
+        android:id="@id/tv_verify_error"
+        android:visibility="invisible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp8" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="#ff3c8cf0"
+        android:gravity="center"
+        android:id="@id/tv_not_get"
+        android:paddingTop="@dimen/dp8"
+        android:paddingBottom="@dimen/dp8"
+        android:focusable="true"
+        android:visibility="gone"
+        android:clickable="true"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp2"
+        android:text="@string/private_folder_not_get_code"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp_32"
+        android:layout_marginEnd="@dimen/dp_32"
+        app:mxSkin="textColor" />
+    <TextView
+        android:textSize="@dimen/sp11"
+        android:textColor="@color/mxskin__96a2ba_85929c__light"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/tv_not_get_note"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp280"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp8"
+        android:text="@string/private_folder_not_get_code_note"
+        android:layout_marginStart="@dimen/dp_32"
+        android:layout_marginEnd="@dimen/dp_32"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textColor="@color/mxskin__96a2ba_85929c__light"
+        android:id="@id/tv_count_down_resend"
+        android:paddingTop="@dimen/dp8"
+        android:paddingBottom="@dimen/dp8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp8"
+        app:mxSkin="textColor" />
+</LinearLayout>

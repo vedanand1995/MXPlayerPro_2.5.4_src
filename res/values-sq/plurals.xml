@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">Janë futur %1$d pjesë</item>
+        <item quantity="one">Është futur %1$d pjesë</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d albume të përzgjedhur</item>
+        <item quantity="one">%1$d album i përzgjedhur</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d artistë të përzgjedhur</item>
+        <item quantity="one">%1$d artist i përzgjedhur</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Ka tashmë skedarë me të njëjtin emër. Skedarët në vijim do të zëvendësohen nga të rinjtë.</item>
+        <item quantity="one">Është tashmë një skedar me të njëjtin emër. Skedari në vijim do të zëvendësohet nga një i ri.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">"Jeni i sigurt se doni t'i hiqni këta artikuj?"</item>
+        <item quantity="one">Jeni i sigurt se doni ta hiqni</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d ditë</item>
+        <item quantity="one">%1$d ditë</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d skedarë</item>
+        <item quantity="one">%1$d skedar</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d dosje</item>
+        <item quantity="one">%1$d dosje</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d orë</item>
+        <item quantity="one">%1$d orë</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d artikuj të përzgjedhur</item>
+        <item quantity="one">%1$d artikull i përzgjedhur</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d artikuj</item>
+        <item quantity="one">%1$d artikull</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d media</item>
+        <item quantity="one">%1$d media</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minuta</item>
+        <item quantity="one">%1$d minutë</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">"Jeni i sigurt se doni t'i hiqni këto albume?"</item>
+        <item quantity="one">Jeni i sigurt se doni ta hiqni këtë album?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">"Jeni i sigurt se doni t'i hiqni këta artistë?"</item>
+        <item quantity="one">Jeni i sigurt se doni ta hiqni këtë artist?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">"Jeni i sigurt se doni t'i hiqni këto dosje?"</item>
+        <item quantity="one">Jeni i sigurt se doni ta hiqni këtë dosje?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">"Jeni i sigurt se doni t'i hiqni këto këngë?"</item>
+        <item quantity="one">Jeni i sigurt se doni ta hiqni këtë këngë?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">"Jeni i sigurt se doni t'i hiqni këto Video?"</item>
+        <item quantity="one">Jeni i sigurt se doni ta hiqni këtë Video?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Skedarët vijues do të hiqen përgjithmonë.</item>
+        <item quantity="one">Skedari vijues do të hiqet përgjithmonë.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Artikujt vijues do të hiqen përgjithmonë.</item>
+        <item quantity="one">Artikulli vijues do të hiqet përgjithmonë.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">skedarë</item>
+        <item quantity="one">skedar</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d dosje të përzgjedhura</item>
+        <item quantity="one">%1$d dosje e përzgjedhur</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">dosje</item>
+        <item quantity="one">dosje</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d orë</item>
+        <item quantity="one">%1$d orë</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d artikuj</item>
+        <item quantity="one">%1$d element</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d Elemente të Kopjuar.</item>
+        <item quantity="one">%1$d Element i Kopjuar.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d Element të Lëvizur.</item>
+        <item quantity="one">%1$d Element i Lëvizur.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d min</item>
+        <item quantity="one">%1$d min</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d skedarë do të kyçen në Dosjen tuaj Personale dhe do mund të qasen vetëm nga ju.</item>
+        <item quantity="one">%1$d skedar do të kyçet në Dosjen tuaj Personale dhe do mund të qaset vetëm nga ju.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d njoftime të reja</item>
+        <item quantity="one">%d njoftim i ri</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">Këngët u hoqën nga Parapëlqimet e Mia.</item>
+        <item quantity="one">Kënga u hoq nga Parapëlqimet e Mia.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">Këngët u hoqën nga Lista e luajtjes.</item>
+        <item quantity="one">Kënga u hoq nga Lista e luajtjes.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d këngë të përzgjedhura</item>
+        <item quantity="one">%1$d këngë e përzgjedhur</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Shtoni tek Lista e Luajtjes (%1$d video)</item>
+        <item quantity="one">Shtoni tek Lista e Luajtjes (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Shtoni %1$d Video Tek Lista e luajtjes</item>
+        <item quantity="one">Shtoni %1$d Video Tek Lista e luajtjes</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d video të zgjedhura</item>
+        <item quantity="one">%1$d video e zgjedhur</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d këngë</item>
+        <item quantity="one">%1$d këngë</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d këngë</item>
+        <item quantity="one">%1$d Këngë</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s bajt)</item>
+        <item quantity="one">%1$s (%2$s bajt)</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d sec</item>
+        <item quantity="one">%1$d sec</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">BASHKËNDANI %1$d SKEDARË</item>
+        <item quantity="one">BASHKËNDANI %1$d SKEDAR</item>
+    </plurals>
+    <plurals name="share_notification_complete_info">
+        <item quantity="other">%1$d skedarë janë transferuar</item>
+        <item quantity="one">%1$d skedar është transferuar</item>
+    </plurals>
+    <plurals name="share_notification_transmission_progress">
+        <item quantity="other">Po transferohen %1$d skedarë…</item>
+        <item quantity="one">Po transferohet %1$d skedar…</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d këngë të përzgjedhura</item>
+        <item quantity="one">%1$d këngë e përzgjedhur</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d skedarë u kyçën me sukses. Ju mund të qaseni nga Drawer Menu → Dosja Personale.</item>
+        <item quantity="one">%1$d skedar u kyç me sukses. Ju mund të qaseni nga Drawer Menu → Dosja Personale.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d Skedarët u shtuan suksesshëm. Mund të vendosni PIN-in që të mbroni privatësinë tuaj.</item>
+        <item quantity="one">%1$d Skedari u shtua suksesshëm. Mund të vendosni PIN-in që të mbroni privatësinë tuaj.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d skedarë u kyçën me sukses në Dosjen tuaj Personale.</item>
+        <item quantity="one">%1$d skedar u kyç me sukses në Dosjen tuaj Personale.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d skedarë u rimorën me sukses nga Dosja juaj Personale.</item>
+        <item quantity="one">%1$d skedar u rimor me sukses nga Dosja juaj Personale.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Do shkyçni %1$d video?</item>
+        <item quantity="one">Do shkyçni %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">video</item>
+        <item quantity="one">video</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Videot do dërgohen për Publikun.</item>
+        <item quantity="one">Videoja do dërgohet për Publikun.</item>
+    </plurals>
+</resources>

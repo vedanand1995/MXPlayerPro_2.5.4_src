@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@color/black_a40"
+    android:clipChildren="true"
+    android:clipToPadding="true"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="@id/view_top_weight"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toTopOf="@id/view_top"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_weight="1.0" />
+    <View
+        android:id="@id/view_top"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp124"
+        android:layout_marginBottom="@dimen/dp8"
+        app:layout_constraintBottom_toTopOf="@id/ll_center"
+        app:layout_constraintTop_toBottomOf="@id/view_top_weight"
+        app:layout_constraintVertical_chainStyle="packed" />
+    <View
+        android:id="@id/view_bottom_weight"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layout_ad_container"
+        app:layout_constraintVertical_weight="1.0" />
+    <View
+        android:id="@id/view_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <LinearLayout
+        android:layout_gravity="center_vertical"
+        android:orientation="vertical"
+        android:id="@id/ll_center"
+        android:background="@drawable/mxskin__bg_round_corner_2__light"
+        android:paddingBottom="@dimen/dp16"
+        android:layout_width="@dimen/dp312"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:mxSkin="background">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp18"
+            android:textColor="@color/mxskin__35344c_dadde4__light"
+            android:id="@id/tv_title"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp20"
+            android:text="@string/delete_the_following_file"
+            android:lineSpacingExtra="4.0sp"
+            android:fontFamily="@font/muli_semibold"
+            android:layout_marginStart="@dimen/dp24"
+            android:layout_marginEnd="@dimen/dp24"
+            app:mxSkin="textColor" />
+        <RelativeLayout
+            android:background="@drawable/mxskin__bg_solid_f7f7f7_1c3048_4dp__light"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp72"
+            android:layout_marginTop="@dimen/dp16"
+            android:paddingStart="@dimen/dp6"
+            android:paddingEnd="@dimen/dp10"
+            android:layout_marginStart="@dimen/dp24"
+            android:layout_marginEnd="@dimen/dp24"
+            app:mxSkin="background">
+            <androidx.cardview.widget.CardView
+                android:id="@id/cv_file_cover"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/dp4"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="@dimen/dp2"
+                app:cardElevation="0.0dip">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@id/iv_file_cover"
+                    android:layout_width="@dimen/dp44"
+                    android:layout_height="@dimen/dp44"
+                    android:scaleType="centerCrop" />
+            </androidx.cardview.widget.CardView>
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@id/iv_pile"
+                android:layout_width="@dimen/dp44"
+                android:layout_height="@dimen/dp4"
+                android:src="@drawable/ic_local_cover_pile"
+                android:layout_above="@id/cv_file_cover"
+                android:layout_alignStart="@id/cv_file_cover" />
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@id/iv_folder"
+                android:visibility="gone"
+                android:layout_width="@dimen/dp52"
+                android:layout_height="@dimen/dp52"
+                android:src="@drawable/mxskin__ic_delete_folders__light"
+                android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="@dimen/sp12"
+                android:textColor="@color/mxskin__35344c_dadde4__light"
+                android:id="@id/tv_file_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="2"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/dp60"
+                android:layout_toEndOf="@id/cv_file_cover"
+                android:layout_alignParentStart="true"
+                app:mxSkin="textColor" />
+        </RelativeLayout>
+        <LinearLayout
+            android:gravity="center"
+            android:id="@id/layout_delete"
+            android:background="@drawable/bg_red_border_2dp"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp36"
+            android:layout_marginTop="@dimen/dp16"
+            android:layout_marginStart="@dimen/dp24"
+            android:layout_marginEnd="@dimen/dp24">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="@dimen/dp20"
+                android:layout_height="@dimen/dp20"
+                android:src="@drawable/ic_more_delete"
+                android:tint="@color/tag_red" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textColor="@color/tag_red"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/delete_permanently"
+                android:fontFamily="@font/muli_semibold"
+                android:layout_marginStart="@dimen/dp4" />
+        </LinearLayout>
+        <LinearLayout
+            android:gravity="center"
+            android:id="@id/layout_sync_to_cloud"
+            android:background="@drawable/bg_blue_border_2dp"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp36"
+            android:layout_marginTop="@dimen/dp8"
+            android:layout_marginStart="@dimen/dp24"
+            android:layout_marginEnd="@dimen/dp24">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="@dimen/dp20"
+                android:layout_height="@dimen/dp20"
+                android:src="@drawable/ic_local_m_cloud"
+                android:tint="@color/tag_blue" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textColor="@color/tag_blue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/save_to_cloud_and_delete"
+                android:fontFamily="@font/muli_semibold"
+                android:layout_marginStart="@dimen/dp4" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="center_horizontal"
+            android:id="@id/iv_tip_triangle"
+            android:visibility="gone"
+            android:layout_width="@dimen/dp17"
+            android:layout_height="@dimen/dp8"
+            android:layout_marginTop="@dimen/dp8"
+            android:src="@drawable/mxskin__ic_trangle_up__light"
+            app:mxSkin="src" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp10"
+            android:textColor="@color/mxskin__96a2ba_85929c__light"
+            android:gravity="center"
+            android:id="@id/tv_free_up_tip"
+            android:background="@drawable/mxskin__bg_solid_eef5ff_1c3048_2dp__light"
+            android:paddingTop="@dimen/dp4"
+            android:paddingBottom="@dimen/dp4"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/sp4"
+            android:layout_marginStart="@dimen/dp24"
+            android:layout_marginEnd="@dimen/dp24"
+            app:mxSkin="background|textColor" />
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:id="@id/layout_ad_container"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp8"
+        android:minHeight="@dimen/dp124"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="@dimen/dp20"
+        android:layout_marginEnd="@dimen/dp20"
+        app:layout_constraintBottom_toTopOf="@id/view_bottom_weight"
+        app:layout_constraintTop_toBottomOf="@id/ll_center"
+        app:layout_constraintVertical_chainStyle="packed" />
+</androidx.constraintlayout.widget.ConstraintLayout>

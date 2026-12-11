@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@drawable/btn_round_blue"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingEnd="@dimen/dp4"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="@dimen/sp12"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@id/tv_switch_to_new_player_portrait"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp30"
+        android:text="@string/switch_to_new_player"
+        android:includeFontPadding="false"
+        android:layout_marginStart="@dimen/dp16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/MxText.font_muli" />
+    <ImageView
+        android:id="@id/iv_close"
+        android:padding="@dimen/dp8"
+        android:layout_width="@dimen/dp32"
+        android:layout_height="@dimen/dp32"
+        android:src="@drawable/ic_close_popwindow"
+        android:layout_marginStart="@dimen/dp8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_switch_to_new_player_portrait"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

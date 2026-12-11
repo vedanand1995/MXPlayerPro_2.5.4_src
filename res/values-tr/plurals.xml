@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d parça eklendi</item>
+        <item quantity="one">%1$d parça eklendi</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d albüm seçildi</item>
+        <item quantity="one">%1$d albüm seçildi</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d sanatçı seçildi</item>
+        <item quantity="one">%1$d sanatçı seçildi</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Aynı ada sahip dosyalar zaten var. Aşağıdaki dosyalar yeni dosyalar ile değiştirilecek.</item>
+        <item quantity="one">Aynı ada sahip bir dosya zaten var. Aşağıdaki dosya yeni dosya ile değiştirilecek.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Bu öğeleri silmek istediğinize emin misiniz?</item>
+        <item quantity="one">Silmek istediğinize emin misiniz?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d gün</item>
+        <item quantity="one">%1$d gün</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d dosya</item>
+        <item quantity="one">%1$d dosya</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d klasör</item>
+        <item quantity="one">%1$d klasör</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d saat</item>
+        <item quantity="one">%1$d saat</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d öğe seçildi</item>
+        <item quantity="one">%1$d öğe seçildi</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d öğe</item>
+        <item quantity="one">%1$d öğe</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d medya</item>
+        <item quantity="one">%1$d medya</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d dakika</item>
+        <item quantity="one">%1$d dakika</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">Bu albümleri silmek istediğinizden emin misiniz?</item>
+        <item quantity="one">Bu albümü silmek istediğinizden emin misiniz?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">Bu sanatçıları silmek istediğinizden emin misiniz?</item>
+        <item quantity="one">Bu sanatçıyı silmek istediğinizden emin misiniz?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">Bu klasörleri silmek istediğinizden emin misiniz?</item>
+        <item quantity="one">Bu klasörü silmek istediğinizden emin misiniz?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">Bu şarkıları silmek istediğinizden emin misiniz?</item>
+        <item quantity="one">Bu şarkıyı silmek istediğinizden emin misiniz?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Bu Videoları kaldırmak istediğinizden emin misiniz?</item>
+        <item quantity="one">Bu Videoyu kaldırmak istediğinizden emin misiniz?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Aşağıdaki dosyalar kalıcı olarak silinecek.</item>
+        <item quantity="one">Aşağıdaki dosya kalıcı olarak silinecek.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Aşağıdaki öğeler kalıcı olarak silinecek.</item>
+        <item quantity="one">Aşağıdaki öğe kalıcı olarak silinecek.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">dosya</item>
+        <item quantity="one">dosya</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d klasör seçildi</item>
+        <item quantity="one">%1$d klasör seçildi</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">klasör</item>
+        <item quantity="one">klasör</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d sa</item>
+        <item quantity="one">%1$d sa</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d öğe</item>
+        <item quantity="one">%1$d öğe</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d Öğe Kopyalandı.</item>
+        <item quantity="one">%1$d Öğe Kopyalandı.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d Öğe Taşındı.</item>
+        <item quantity="one">%1$d Öğe Taşındı.</item>
+    </plurals>
+    <plurals name="media_manager_large_music_tips">
+        <item quantity="other">"50 Mb'ın üzerindeki %1$d müzik dosyası temizlenebilir"</item>
+        <item quantity="one">"50 Mb'ın üzerindeki %1$d müzik dosyası temizlenebilir"</item>
+    </plurals>
+    <plurals name="media_manager_large_video_tips">
+        <item quantity="other">"50 Mb'tan büyük %1$d video temizlenebilir"</item>
+        <item quantity="one">"50 Mb'tan büyük %1$d video temizlenebilir"</item>
+    </plurals>
+    <plurals name="media_manager_watched_video_tips">
+        <item quantity="other">%1$d izlenen video temizlenebilir</item>
+        <item quantity="one">%1$d izlenen video temizlenebilir</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d dk</item>
+        <item quantity="one">%1$d dk</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d Dosya Özel Klasörünüze kilitlenecek ve bunlara yalnızca siz erişebileceksiniz.</item>
+        <item quantity="one">%1$d Dosya Özel Klasörünüze kilitlenecek ve yalnızca sizin tarafınızdan erişilebilir olacaktır.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d yeni bildirim</item>
+        <item quantity="one">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">"Şarkılar Favorilerim'den silindi."</item>
+        <item quantity="one">"Şarkı Favorilerim'den silindi."</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">Şarkılar Çalma listesinden silindi.</item>
+        <item quantity="one">Şarkı Çalma listesinden silindi.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d Şarkı Seçildi</item>
+        <item quantity="one">%1$d Şarkı Seçildi</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Oynatma Listesine Ekle (%1$d video)</item>
+        <item quantity="one">Oynatma Listesine Ekle (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">%1$d Videoyu Oynatma Listesine Ekle</item>
+        <item quantity="one">%1$d Videoyu Oynatma Listesine Ekle</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d video seçildi</item>
+        <item quantity="one">%1$d video seçildi</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d şarkı</item>
+        <item quantity="one">%1$d şarkı</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d Şarkı</item>
+        <item quantity="one">%1$d Şarkı</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s bayt)</item>
+        <item quantity="one">%1$s (%2$s bayt)</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">Bu şarkıları kaldırmak istediğinizden emin misiniz?</item>
+        <item quantity="one">Bu şarkıyı kaldırmak istediğinizden emin misiniz?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d sn</item>
+        <item quantity="one">%1$d sn</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">%1$d DOSYAYI PAYLAŞ</item>
+        <item quantity="one">%1$d DOSYAYI PAYLAŞ</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d şarkı seçildi</item>
+        <item quantity="one">%1$d şarkı seçildi</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">"%1$d Dosya başarıyla kilitlendi. Çekmece Menüsü → Özel Klasör'den erişebilirsiniz."</item>
+        <item quantity="one">"%1$d Dosya başarıyla kilitlendi. Çekmece Menüsü → Özel Klasör'den erişebilirsiniz."</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d Dosya başarıyla eklendi. Gizliliğinizi korumak için PIN ayarlayabilirsiniz.</item>
+        <item quantity="one">%1$d Dosya başarıyla eklendi. Gizliliğinizi korumak için PIN ayarlayabilirsiniz.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d Dosya Özel Klasörünüze başarıyla kilitlendi.</item>
+        <item quantity="one">%1$d Dosya Özel Klasörünüze başarıyla kilitlendi.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d Dosya Özel Klasörünüzden başarıyla kurtarıldı.</item>
+        <item quantity="one">%1$d Dosya Özel Klasörünüzden başarıyla kurtarıldı.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$d videonun kilidi açılsın mı?</item>
+        <item quantity="one">%1$d videonun kilidi açılsın mı?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">video</item>
+        <item quantity="one">video</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Videolar Herkese Açık olarak taşınacak.</item>
+        <item quantity="one">Video Herkese Açık olarak taşınacak.</item>
+    </plurals>
+</resources>

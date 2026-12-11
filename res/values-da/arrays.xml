@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>Spor</item>
+        <item>Afspilningslister</item>
+        <item>Albums</item>
+        <item>Kunstnere</item>
+        <item>Mapper</item>
+    </string-array>
+</resources>

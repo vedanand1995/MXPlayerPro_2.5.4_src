@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@drawable/mxskin__bg_round_corner_2__light"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/_35344c"
+        android:id="@id/tv_content"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp24"
+        android:layout_marginTop="@dimen/dp20"
+        android:layout_marginRight="@dimen/dp24"
+        android:lineSpacingExtra="4.0sp"
+        android:fontFamily="@font/font_muli"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:gravity="right"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp16">
+        <TextView
+            android:textSize="@dimen/dp16"
+            android:textStyle="normal"
+            android:textColor="@color/_96a2ba"
+            android:gravity="center_horizontal"
+            android:id="@id/tv_cancel"
+            android:padding="@dimen/dp10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cancel_small"
+            android:lineSpacingExtra="4.0sp"
+            android:fontFamily="@font/font_muli_extrabold" />
+        <TextView
+            android:textSize="@dimen/dp16"
+            android:textStyle="normal"
+            android:textColor="@color/_3c8cf0"
+            android:gravity="center_horizontal"
+            android:id="@id/tv_ok"
+            android:padding="@dimen/dp10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp12"
+            android:text="@string/okay_small"
+            android:lineSpacingExtra="4.0sp"
+            android:fontFamily="@font/font_muli_extrabold" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <View
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp16" />
+</LinearLayout>

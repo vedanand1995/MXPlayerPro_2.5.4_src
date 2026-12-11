@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:paddingLeft="@dimen/dp24"
+    android:paddingRight="@dimen/dp24"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <EditText
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@id/h_ratio"
+        android:background="@drawable/bg_round_corner_2dp_gray"
+        android:layout_width="@dimen/dp160"
+        android:layout_height="@dimen/dp30"
+        android:singleLine="true"
+        android:inputType="numberDecimal"
+        android:imeOptions="actionDone"
+        android:fontFamily="@font/font_muli"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/textView19" />
+    <View
+        android:id="@id/place_holder"
+        android:layout_width="@dimen/dp34"
+        android:layout_height="10.0dip"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:textSize="@dimen/sp18"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:id="@id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp16"
+        android:text="@string/screen_ratio"
+        android:lineSpacingExtra="8.0sp"
+        android:fontFamily="@font/font_muli"
+        app:layout_constraintStart_toEndOf="@id/place_holder"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:gravity="center_vertical"
+        android:id="@id/textView19"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp30"
+        android:layout_marginTop="@dimen/dp34"
+        android:text="@string/horizontal_ratio"
+        android:fontFamily="@font/font_muli"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textView3" />
+    <TextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:gravity="center_vertical"
+        android:id="@id/textView20"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp30"
+        android:layout_marginTop="@dimen/dp8"
+        android:text="@string/vertical_ratio"
+        android:fontFamily="@font/font_muli"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textView19" />
+    <EditText
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@id/v_ratio"
+        android:background="@drawable/bg_round_corner_2dp_gray"
+        android:layout_width="@dimen/dp160"
+        android:layout_height="@dimen/dp30"
+        android:singleLine="true"
+        android:inputType="numberDecimal"
+        android:imeOptions="actionDone"
+        android:fontFamily="@font/font_muli"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/textView20" />
+    <TextView
+        android:textSize="14.0sp"
+        android:textStyle="normal"
+        android:textColor="?colorAccent"
+        android:gravity="center"
+        android:id="@id/ratio_ok"
+        android:layout_width="@dimen/dp63"
+        android:layout_height="@dimen/dp30"
+        android:layout_marginTop="@dimen/dp26"
+        android:text="@string/okay"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/v_ratio" />
+</androidx.constraintlayout.widget.ConstraintLayout>

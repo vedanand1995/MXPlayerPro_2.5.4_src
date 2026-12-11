@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_gravity="bottom"
+    android:id="@id/container_current"
+    android:background="@color/mxskin__smb_dialog_bg_color__light"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/dp64"
+    android:minHeight="@dimen/dp64"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/arrow"
+        android:layout_width="@dimen/dp16"
+        android:layout_height="@dimen/dp16"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_centerVertical="true"
+        app:mxSkin="src"
+        app:srcCompat="@drawable/mxskin__ic_cast_up__light" />
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_toLeftOf="@id/right_image"
+        android:layout_toRightOf="@id/arrow"
+        android:layout_centerVertical="true">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__cast_expand_video_name__light"
+            android:ellipsize="end"
+            android:id="@id/title_view"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:fontFamily="@font/font_muli_semibold"
+            app:mxSkin="textColor" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp12"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__move_dialog_content__light"
+            android:ellipsize="end"
+            android:id="@id/subtitle_view"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:fontFamily="@font/font_muli"
+            app:mxSkin="textColor" />
+    </LinearLayout>
+    <View
+        android:id="@id/open_expand"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_toLeftOf="@id/right_image" />
+    <FrameLayout
+        android:id="@id/right_image"
+        android:background="@color/cast_local_default_color"
+        android:layout_width="112.0dip"
+        android:layout_height="fill_parent"
+        android:layout_alignParentEnd="true">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/icon_view"
+            android:layout_width="112.0dip"
+            android:layout_height="fill_parent"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cast_logo_bg" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="center"
+            android:id="@id/shadow"
+            android:background="@color/shadow"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="center"
+            android:id="@id/iv_casting"
+            android:visibility="gone"
+            android:layout_width="@dimen/dp28"
+            android:layout_height="@dimen/dp28"
+            app:srcCompat="@drawable/cast_video_loading" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="center"
+            android:id="@id/play_pause"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </FrameLayout>
+    <ProgressBar
+        android:id="@id/progressBar"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp3"
+        android:progressDrawable="@drawable/progressbar"
+        android:layout_alignParentBottom="true"
+        style="?android:progressBarStyleHorizontal" />
+</RelativeLayout>

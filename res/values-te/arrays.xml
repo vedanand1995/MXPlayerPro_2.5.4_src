@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>ట్రాక్‌లు</item>
+        <item>ప్లేజాబితాలు</item>
+        <item>ఆల్బమ్‌లు</item>
+        <item>కళాకారులు</item>
+        <item>ఫోల్డర్లు</item>
+    </string-array>
+</resources>

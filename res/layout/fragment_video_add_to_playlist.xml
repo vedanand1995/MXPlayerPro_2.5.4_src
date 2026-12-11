@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:background="@drawable/mxskin__bg_local_music_more__light"
+    android:paddingBottom="@dimen/dp12"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__gaana_detail_song_name_text_color__light"
+        android:id="@id/tv_playlist"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginTop="@dimen/dp20"
+        android:layout_marginBottom="@dimen/dp16"
+        android:text="@string/add_to_playlist"
+        android:fontFamily="@font/font_muli"
+        app:mxSkin="textColor" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/list"
+        android:fadingEdge="none"
+        android:clipToPadding="false"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp360"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginRight="@dimen/dp16"
+        android:layout_below="@id/tv_playlist"
+        android:overScrollMode="never" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp16"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__search_drawable_color__light"
+        android:gravity="center"
+        android:id="@id/tv_empty"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp360"
+        android:text="@string/no_playlist_found"
+        android:layout_below="@id/tv_playlist"
+        android:fontFamily="@font/font_muli_semibold"
+        app:mxSkin="textColor" />
+</RelativeLayout>

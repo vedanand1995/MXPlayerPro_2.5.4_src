@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>트랙</item>
+        <item>재생목록</item>
+        <item>앨범</item>
+        <item>아티스트</item>
+        <item>폴더</item>
+    </string-array>
+</resources>

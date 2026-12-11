@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.AppCompat" parent="@style/Base.V22.Theme.AppCompat" />
+    <style name="Base.Theme.AppCompat.Light" parent="@style/Base.V22.Theme.AppCompat.Light" />
+    <style name="MXGlobalNavigationTextDefault" parent="@style/MXProfileItemTextDefault">
+        <item name="android:drawableTint">@color/mxskin__navigation_text_color__light</item>
+    </style>
+    <style name="MXOptionsMenuTextDark">
+        <item name="android:textColor">@color/mxskin__navigation_text_color__dark</item>
+        <item name="android:drawableTint">@color/mxskin__navigation_text_color__dark</item>
+    </style>
+    <style name="MXOptionsMenuTextDefault">
+        <item name="android:textColor">@color/mxskin__navigation_text_color__light</item>
+        <item name="android:drawableTint">@color/mxskin__navigation_text_color__light</item>
+    </style>
+    <style name="TunerRow.Spinner" parent="@style/TunerRow">
+        <item name="android:layout_gravity">center|left</item>
+    </style>
+    <style name="Base.V22.Theme.AppCompat" parent="@style/Base.V21.Theme.AppCompat">
+        <item name="actionModeShareDrawable">?android:actionModeShareDrawable</item>
+        <item name="editTextBackground">?android:editTextBackground</item>
+    </style>
+    <style name="Base.V22.Theme.AppCompat.Light" parent="@style/Base.V21.Theme.AppCompat.Light">
+        <item name="actionModeShareDrawable">?android:actionModeShareDrawable</item>
+        <item name="editTextBackground">?android:editTextBackground</item>
+    </style>
+</resources>

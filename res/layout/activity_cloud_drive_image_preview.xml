@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:fitsSystemWindows="true"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.mxtech.videoplayer.mxtransfer.ui.view.photoview.PhotoView
+        android:id="@id/iv_photo"
+        android:background="#ff000000"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.Toolbar
+        android:theme="?actionBarTheme"
+        android:gravity="center_vertical"
+        android:id="@id/toolbar"
+        android:background="#ff000000"
+        android:layout_width="fill_parent"
+        android:layout_height="?actionBarSize"
+        app:contentInsetStartWithNavigation="0.0dip"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navigationIcon="@drawable/ic_back"
+        style="?actionModeStyle">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp18"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__theme_toolbar_primary_color__dark"
+            android:ellipsize="end"
+            android:id="@id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/drive_cloud_drive"
+            android:maxLines="1"
+            android:includeFontPadding="false"
+            android:layout_marginStart="@dimen/dp10"
+            android:layout_marginEnd="@dimen/dp50"
+            app:fontFamily="@font/font_muli_semibold" />
+    </androidx.appcompat.widget.Toolbar>
+    <com.mxtech.cast.controller.view.AutoRotateView
+        android:layout_gravity="center"
+        android:id="@id/loading_indicator"
+        android:layout_width="@dimen/dp40"
+        android:layout_height="@dimen/dp40"
+        android:src="@drawable/icon_display_loading"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d spår tillagda</item>
+        <item quantity="one">%1$d spår tillagda</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Det finns redan filer med samma namn. Följande filer kommer att ersättas av de nya filerna.</item>
+        <item quantity="one">Det finns redan en fil med samma namn. Följande fil kommer att ersättas av den nya filen.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Är du säker på att du vill radera dessa objekt?</item>
+        <item quantity="one">Är du säker på att du vill radera</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dagar</item>
+        <item quantity="one">%1$d dag</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d filer</item>
+        <item quantity="one">%1$d fil</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d mappar</item>
+        <item quantity="one">%1$d mapp</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d timmar</item>
+        <item quantity="one">%1$d timme</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d markerade objekt</item>
+        <item quantity="one">%1$d markerat objekt</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d objekt</item>
+        <item quantity="one">%1$d objekt</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d mediafiler</item>
+        <item quantity="one">%1$d mediafil</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minuter</item>
+        <item quantity="one">%1$d minut</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d videor</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Är du säker på att du vill ta bort dessa videos?</item>
+        <item quantity="one">Är du säker på att du vill ta bort denna video?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Följande filer kommer att tas bort permanent.</item>
+        <item quantity="one">Följande fil kommer att tas bort permanent.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">De följande objekten kommer att tas bort permanent.</item>
+        <item quantity="one">Följande objekt kommer att tas bort permanent.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">filer</item>
+        <item quantity="one">fil</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">mappar</item>
+        <item quantity="one">mapp</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d timmar</item>
+        <item quantity="one">%1$d timme</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d objekt</item>
+        <item quantity="one">%1$d objekt</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d objekt kopierade.</item>
+        <item quantity="one">%1$d objekt kopierat.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d objekt flyttade.</item>
+        <item quantity="one">%1$d objekt flyttat.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d minuter</item>
+        <item quantity="one">%1$d minut</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d filer kommer att låsas i din privata mapp och endast vara tillgänglig för dig.</item>
+        <item quantity="one">%1$d fil kommer att låsas i din privata mapp och endast vara tillgänglig för dig.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nya aviseringar</item>
+        <item quantity="one">%d ny avisering</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Lägg till spellistan (%1$d videos)</item>
+        <item quantity="one">Lägg till spellistan (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Lägg till %1$d videor i spellistan</item>
+        <item quantity="one">Lägg till %1$d video i spellistan</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d videos valda</item>
+        <item quantity="one">%1$d video vald</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d sekunder</item>
+        <item quantity="one">%1$d sekund</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d filer låstes. Du kan komma åt den från Sidomenyn → Privat mapp.</item>
+        <item quantity="one">%1$d fil låstes. Du kan komma åt den från Sidomenyn → Privat mapp.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d filer låstes i din privata mapp.</item>
+        <item quantity="one">%1$d fil låstes i din privata mapp.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d filer återställdes från din privata mapp.</item>
+        <item quantity="one">%1$d fil återställdes från din privata mapp.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Lås upp %1$d videor?</item>
+        <item quantity="one">Lås upp %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">videor</item>
+        <item quantity="one">video</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d videos</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Videor kommer att flyttas till Offentlig.</item>
+        <item quantity="one">Videon kommer att flyttas till Offentlig.</item>
+    </plurals>
+</resources>

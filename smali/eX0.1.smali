@@ -1,0 +1,5 @@
+.class public final LeX0;
+.super Lh11;
+
+# interfaces
+.implements LX21;

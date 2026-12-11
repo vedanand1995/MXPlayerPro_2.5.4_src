@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/parent_container"
+    android:background="#cc000000"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.mxtech.music.view.GaanaGuideRing
+        android:id="@id/disk_view_bg"
+        android:layout_width="@dimen/dp200"
+        android:layout_height="@dimen/dp200"
+        android:layout_marginTop="@dimen/dp100"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.mxtech.music.view.DiskView
+        android:id="@id/disk_view"
+        android:layout_width="@dimen/dp100"
+        android:layout_height="@dimen/dp100"
+        app:layout_constraintBottom_toBottomOf="@id/disk_view_bg"
+        app:layout_constraintLeft_toLeftOf="@id/disk_view_bg"
+        app:layout_constraintRight_toRightOf="@id/disk_view_bg"
+        app:layout_constraintTop_toTopOf="@id/disk_view_bg" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/music_disk_bg"
+        android:layout_width="@dimen/dp105"
+        android:layout_height="@dimen/dp105"
+        android:src="@drawable/disk_container_ring"
+        app:layout_constraintBottom_toBottomOf="@id/disk_view_bg"
+        app:layout_constraintLeft_toLeftOf="@id/disk_view_bg"
+        app:layout_constraintRight_toRightOf="@id/disk_view_bg"
+        app:layout_constraintTop_toTopOf="@id/disk_view_bg" />
+    <View
+        android:id="@id/lyrics_container"
+        android:background="@drawable/bg_guide_lyrics_title"
+        android:layout_width="@dimen/dp100"
+        android:layout_height="@dimen/dp20"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginTop="@dimen/dp460"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/lyrics_img"
+        android:layout_width="@dimen/dp24"
+        android:layout_height="@dimen/dp24"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginTop="@dimen/dp460"
+        android:src="@drawable/ic_lyrics"
+        android:scaleType="centerCrop"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp13"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:id="@id/lyrics_tv1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/lyrics"
+        android:lineSpacingMultiplier="1.16"
+        android:fontFamily="@font/muli_semibold"
+        android:layout_marginStart="@dimen/dp8"
+        android:letterSpacing="0.16"
+        app:layout_constraintBottom_toBottomOf="@id/lyrics_img"
+        app:layout_constraintLeft_toRightOf="@id/lyrics_img"
+        app:layout_constraintTop_toTopOf="@id/lyrics_img" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/tap_guide_container"
+        android:background="@drawable/bg_guide_lyrics_tap"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toTopOf="@id/lyrics_img"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/disk_view_bg"
+        app:layout_constraintVertical_bias="0.222"
+        app:layout_constraintWidth_percent="0.8">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="0.0dip"
+            android:layout_height="0.0dip"
+            android:src="@drawable/lyrics_guide_tap"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintDimensionRatio="168:207"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            android:ellipsize="end"
+            android:id="@id/lyrics_tap_tv"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp20"
+            android:layout_marginTop="@dimen/dp14"
+            android:layout_marginRight="@dimen/dp20"
+            android:text="@string/lyrics_tap_guide"
+            android:maxLines="1"
+            android:fontFamily="@font/font_muli"
+            android:letterSpacing="0.02"
+            app:layout_constraintBottom_toTopOf="@id/action_tv"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            android:id="@id/action_tv"
+            android:paddingLeft="@dimen/dp8"
+            android:paddingTop="@dimen/dp4"
+            android:paddingRight="@dimen/dp8"
+            android:paddingBottom="@dimen/dp4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp6"
+            android:layout_marginRight="@dimen/dp12"
+            android:layout_marginBottom="@dimen/dp8"
+            android:text="@string/got_it"
+            android:textAllCaps="true"
+            android:fontFamily="@font/font_muli_semibold"
+            android:letterSpacing="0.02"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/lyrics_tap_tv" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/arrow_middle"
+        android:layout_width="0.0dip"
+        android:layout_height="@dimen/dp55"
+        android:layout_marginBottom="@dimen/dp4"
+        android:src="@drawable/arrow_middle"
+        app:layout_constraintBottom_toTopOf="@id/tap_guide_container"
+        app:layout_constraintDimensionRatio="72:165"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:layout_marginTop="@dimen/dp6"
+        android:layout_marginBottom="@dimen/dp13"
+        android:src="@drawable/arrow_left"
+        app:layout_constraintBottom_toTopOf="@id/lyrics_container"
+        app:layout_constraintDimensionRatio="156:294"
+        app:layout_constraintRight_toRightOf="@id/lyrics_container"
+        app:layout_constraintTop_toBottomOf="@id/tap_guide_container" />
+</androidx.constraintlayout.widget.ConstraintLayout>

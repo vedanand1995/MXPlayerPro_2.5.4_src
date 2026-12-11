@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:paddingLeft="@dimen/dp24"
+    android:paddingRight="@dimen/dp24"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="@id/place_holder"
+        android:layout_width="@dimen/dp34"
+        android:layout_height="10.0dip"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:textSize="@dimen/sp18"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:id="@id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp16"
+        android:text="@string/lock_target"
+        android:lineSpacingExtra="8.0sp"
+        android:fontFamily="@font/font_muli_bold"
+        app:layout_constraintStart_toEndOf="@id/place_holder"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatCheckBox
+        android:textSize="@dimen/sp14"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@id/cb_input"
+        android:paddingLeft="@dimen/dp6"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp42"
+        android:layout_marginTop="@dimen/dp16"
+        android:text="@string/input"
+        android:fontFamily="@font/font_muli"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textView3" />
+    <androidx.appcompat.widget.AppCompatCheckBox
+        android:textSize="@dimen/sp14"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@id/cb_rotation"
+        android:paddingLeft="@dimen/dp6"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp42"
+        android:text="@string/screen_rotation"
+        android:fontFamily="@font/font_muli"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cb_input" />
+    <TextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="?colorAccent"
+        android:gravity="center"
+        android:id="@id/tv_ok"
+        android:layout_width="@dimen/dp80"
+        android:layout_height="@dimen/dp30"
+        android:layout_marginTop="@dimen/dp8"
+        android:text="@string/okay"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cb_rotation" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d டிராக்குகள் சேர்க்கப்பட்டன</item>
+        <item quantity="one">%1$d டிராக் சேர்க்கப்பட்டது</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d ஆல்பங்கள் தேர்ந்தெடுக்கப்பட்டன</item>
+        <item quantity="one">%1$d ஆல்பம் தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d கலைஞர்கள் தேர்ந்தெடுக்கப்பட்டனர்</item>
+        <item quantity="one">%1$d கலைஞர் தேர்ந்தெடுக்கப்பட்டார்</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">அதே பெயர்களில் ஏற்கனவே கோப்புகள் உள்ளன. இந்த கோப்புகள் புதிய கோப்புகளால் மாற்றப்படும்.</item>
+        <item quantity="one">அதே பெயரில் ஏற்கனவே ஒரு கோப்பு உள்ளது. இந்த கோப்பு புதிய கோப்பால் மாற்றப்படும்.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">இந்த உருப்படிகளை நிச்சயமாக நீக்க விரும்புகிறீர்களா?</item>
+        <item quantity="one">இதை உறுதியாக நீக்க வேண்டுமா</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d நாட்கள்</item>
+        <item quantity="one">%1$d நாள்</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d கோப்புகள்</item>
+        <item quantity="one">%1$d கோப்பு</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d கோப்புறைகள்</item>
+        <item quantity="one">%1$d கோப்புறை</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d மணி நேரங்கள்</item>
+        <item quantity="one">%1$d மணி நேரம்</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d உருப்படிகள் தேர்ந்தெடுக்கப்பட்டன</item>
+        <item quantity="one">%1$d உருப்படி தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d பொருட்கள்</item>
+        <item quantity="one">%1$d பொருள்</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d மீடியாக்கள்</item>
+        <item quantity="one">%1$d மீடியா</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d நிமிடங்கள்</item>
+        <item quantity="one">%1$d நிமிடம்</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d வீடியோக்கள்</item>
+        <item quantity="one">%1$d வீடியோ</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">இந்த ஆல்பங்களை உறுதியாக நீக்க வேண்டுமா?</item>
+        <item quantity="one">இந்த ஆல்பத்தை உறுதியாக நீக்க வேண்டுமா?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">இந்த கலைஞரை நீக்க விரும்புகிறீர்களா?</item>
+        <item quantity="one">இந்த இடுகையை நீக்க விரும்புகிறீர்களா?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">இந்த கோப்புறையை நீக்க விரும்புகிறீர்களா?</item>
+        <item quantity="one">இந்த பாடலை நீக்க விரும்புகிறீர்களா?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">இந்த பாடலை நீக்க விரும்புகிறீர்களா?</item>
+        <item quantity="one">இந்த பாடல்களை நீக்க விரும்புகிறீர்களா?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">இந்த வீடியோக்களை உறுதியாக நீக்க வேண்டுமா?</item>
+        <item quantity="one">இந்த வீடியோவை உறுதியாக நீக்க வேண்டுமா?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">பின்வரும் கோப்புகள் நிரந்தரமாக நீக்கப்படும்.</item>
+        <item quantity="one">பின்வரும் கோப்பு நிரந்தரமாக நீக்கப்படும்.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">பின்வரும் பொருட்கள் நிரந்தரமாக நீக்கப்படும்.</item>
+        <item quantity="one">பின்வரும் பொருள் நிரந்தரமாக நீக்கப்படும்.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">கோப்புகள்</item>
+        <item quantity="one">கோப்பு</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d கோப்புறைகள் தேர்ந்தெடுக்கப்பட்டன</item>
+        <item quantity="one">%1$d கோப்புறை தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">கோப்புறைகள்</item>
+        <item quantity="one">கோப்புறை</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d ம.நே.</item>
+        <item quantity="one">%1$d ம.நே.</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d பொருட்கள்</item>
+        <item quantity="one">%1$d பொருள்</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d பொருட்கள் நகலெடுக்கப்பட்டது.</item>
+        <item quantity="one">%1$d பொருள் நகலெடுக்கப்பட்டது.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d பொருட்கள் நகர்த்தப்பட்டது.</item>
+        <item quantity="one">%1$d பொருள் நகர்த்தப்பட்டது.</item>
+    </plurals>
+    <plurals name="media_manager_large_music_tips">
+        <item quantity="other">50MB க்கு மேலான %1$d இசைக் கோப்புகளை சுத்தம் செய்யலாம்</item>
+        <item quantity="one">50MB க்கு மேலான %1$d இசைக் கோப்பை சுத்தம் செய்யலாம்</item>
+    </plurals>
+    <plurals name="media_manager_large_video_tips">
+        <item quantity="other">50MB க்கு மேல் உள்ள %1$d வீடியோக்களை சுத்தம் செய்யலாம்</item>
+        <item quantity="one">50MB க்கு மேல் உள்ள %1$d வீடியோவை சுத்தம் செய்யலாம்</item>
+    </plurals>
+    <plurals name="media_manager_watched_video_tips">
+        <item quantity="other">%1$d பார்த்த வீடியோக்களை சுத்தம் செய்யலாம்</item>
+        <item quantity="one">%1$d பார்த்த வீடியோவை சுத்தம் செய்யலாம்</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d நிமிடங்கள்</item>
+        <item quantity="one">%1$d நிமி.</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d கோப்புகள் உங்கள் தனிப்பட்ட கோப்புறையில் பூட்டப்பட்டு அதை நீங்கள் மட்டுமே அணுகலாம்.</item>
+        <item quantity="one">%1$d கோப்பு உங்கள் தனிப்பட்ட கோப்புறையில் பூட்டப்பட்டு அதை நீங்கள் மட்டுமே அணுகலாம்.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d புதிய அறிவிப்புகள்</item>
+        <item quantity="one">%d புதிய அறிவிப்பு</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">எனக்கு பிடித்தவைகளிலிருந்து பாடல்கள் நீக்கப்பட்டன.</item>
+        <item quantity="one">எனக்கு பிடித்தவைகளிலிருந்து பாடல் நீக்கப்பட்டது.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">பிளேலிஸ்ட்டில் இருந்து நீக்கப்பட்ட பாடல்கள்.</item>
+        <item quantity="one">பிளேலிஸ்ட்டில் இருந்து பாடல் நீக்கப்பட்டது.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d பாடல்கள் தேர்ந்தெடுக்கப்பட்டன</item>
+        <item quantity="one">%1$d பாடல் தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">ப்ளேலிஸ்ட்டில் சேர் (%1$d வீடியோக்கள்)</item>
+        <item quantity="one">ப்ளேலிஸ்ட்டில் சேர் (%1$d வீடியோ)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">%1$d வீடியோக்களை ப்ளேலிஸ்ட்டில் சேர்</item>
+        <item quantity="one">%1$d வீடியோவை ப்ளேலிஸ்ட்டில் சேர்</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d வீடியோக்கள் தேர்ந்தெடுக்கப்பட்டது</item>
+        <item quantity="one">%1$d வீடியோ தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d பாடல்கள்</item>
+        <item quantity="one">%1$d பாடல்</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d பாடல்கள்</item>
+        <item quantity="one">%1$d பாடல்</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d வீடியோக்கள்</item>
+        <item quantity="one">%1$d வீடியோ</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s பைட்டுகள்)</item>
+        <item quantity="one">%1$s (%2$s பைட்டுகள்)</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">இந்தப் பாடல்களை நிச்சயமாக அகற்ற விரும்புகிறீர்களா?</item>
+        <item quantity="one">இந்தப் பாடலை நிச்சயமாக அகற்ற விரும்புகிறீர்களா?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d வினாடிகள்</item>
+        <item quantity="one">%1$d வினாடி</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">%1$d கோப்புகளைப் பகிரவும்</item>
+        <item quantity="one">%1$d கோப்பைப் பகிரவும்</item>
+    </plurals>
+    <plurals name="share_file_btn_text">
+        <item quantity="other">கோப்புகளைப் பகிரவும் (%1$d)</item>
+        <item quantity="one">கோப்பைப் பகிரவும்(%1$d)</item>
+    </plurals>
+    <plurals name="share_notification_complete_info">
+        <item quantity="other">%1$d கோப்புகள் மாற்றப்பட்டன</item>
+        <item quantity="one">%1$d கோப்பு மாற்றப்பட்டது</item>
+    </plurals>
+    <plurals name="share_notification_transmission_progress">
+        <item quantity="other">%1$d கோப்புகள் மாற்றப்படுகின்றன…</item>
+        <item quantity="one">%1$d கோப்பு மாற்றப்படுகிறது…</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d பாடல்கள் தேர்ந்தெடுக்கப்பட்டன</item>
+        <item quantity="one">%1$d பாடல் தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d கோப்புகள் பூட்டப்பட்டன. அதை டிராவர் மெனு → தனிப்பட்ட கோப்புறையிலிருந்து அணுகலாம்.</item>
+        <item quantity="one">%1$d கோப்பு பூட்டப்பட்டது. அதை டிராவர் மெனு → தனிப்பட்ட கோப்புறையிலிருந்து அணுகலாம்.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1 $ d கோப்புகள் வெற்றிகரமாக சேர்க்கப்பட்டன. உங்கள் தனியுரிமையைப் பாதுகாக்க நீங்கள் முள் அமைக்கலாம்.</item>
+        <item quantity="one">%1 $ d கோப்பு வெற்றிகரமாக சேர்க்கப்பட்டது. உங்கள் தனியுரிமையைப் பாதுகாக்க நீங்கள் முள் அமைக்கலாம்.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d கோப்புகள் உங்கள் தனிப்பட்ட கோப்புறையில் பூட்டப்பட்டன.</item>
+        <item quantity="one">%1$d கோப்பு உங்கள் தனிப்பட்ட கோப்புறையில் பூட்டப்பட்டது.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d கோப்புகள் உங்கள் தனிப்பட்ட கோப்புறையிலிருந்து மீட்கப்பட்டன.</item>
+        <item quantity="one">%1$d கோப்பு உங்கள் தனிப்பட்ட கோப்புறையிலிருந்து மீட்கப்பட்டது.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$d வீடியோக்களைத் திறக்கவா?</item>
+        <item quantity="one">%1$d வீடியோவை திறக்கவா?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">வீடியோக்கள்</item>
+        <item quantity="one">வீடியோ</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d வீடியோக்கள்</item>
+        <item quantity="one">%1$d வீடியோ</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">வீடியோக்கள் பொதுப்பார்வைக்கு மாற்றப்பட்டது.</item>
+        <item quantity="one">வீடியோ பொதுப்பார்வைக்கு மாற்றப்பட்டது.</item>
+    </plurals>
+</resources>

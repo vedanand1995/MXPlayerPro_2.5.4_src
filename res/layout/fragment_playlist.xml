@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:paddingTop="@dimen/dp8"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:id="@id/ll_title"
+        android:paddingRight="@dimen/dp16"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp8">
+        <com.mxtech.videoplaylist.view.LocalMusicSearchView
+            android:id="@id/search_view"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp36"
+            android:layout_marginLeft="@dimen/dp16"
+            android:layout_marginRight="@dimen/dp8"
+            android:layout_weight="1.0" />
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/cl_create_new_playlist"
+            android:background="@drawable/mxskin__bg_btn_shuffle__light"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp36"
+            app:mxSkin="background">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@id/icon"
+                android:layout_width="@dimen/dp18"
+                android:layout_height="@dimen/dp18"
+                android:layout_marginLeft="@dimen/dp8"
+                android:layout_marginRight="@dimen/dp4"
+                android:src="@drawable/ic_create_playlist"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintHorizontal_chainStyle="packed"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@id/title"
+                app:layout_constraintTop_toTopOf="parent" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="@dimen/sp14"
+                android:textStyle="normal"
+                android:textColor="@color/dark_sky_blue"
+                android:id="@id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp4"
+                android:layout_marginRight="@dimen/dp12"
+                android:text="@string/new_playlist"
+                android:fontFamily="@font/font_muli_semibold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toRightOf="@id/icon"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/recycler_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:fillViewport="true"
+        android:layout_above="@id/action_mode_lower"
+        android:layout_below="@id/ll_title"
+        android:overScrollMode="never" />
+    <com.mxtech.videoplayer.fastscroll.FastScroller
+        android:orientation="vertical"
+        android:id="@id/fastscroll"
+        android:visibility="invisible"
+        android:layout_width="@dimen/fastscroll__handle_clickable_width"
+        android:layout_height="fill_parent"
+        android:layout_above="@id/action_mode_lower"
+        android:layout_below="@id/ll_title"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true" />
+    <LinearLayout
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:id="@id/action_mode_lower"
+        android:background="@color/mxskin__ffffff_1c2939__light"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:mxSkin="background">
+        <View
+            android:background="@color/mxskin__divider__light"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp1"
+            app:mxSkin="background" />
+        <com.mxtech.videoplaylist.view.PlaylistActionModeLowerView
+            android:layout_gravity="center"
+            android:id="@id/action_mode_lower_content"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent" />
+    </LinearLayout>
+</RelativeLayout>

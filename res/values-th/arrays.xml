@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>แทร็ก</item>
+        <item>บัญชีการเล่น</item>
+        <item>อัลบั้ม</item>
+        <item>ศิลปิน</item>
+        <item>โฟลเดอร์</item>
+    </string-array>
+</resources>

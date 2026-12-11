@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="count_days">
+        <item quantity="other">%1$d дзён</item>
+        <item quantity="one">%1$d дзень</item>
+        <item quantity="few">%1$d дні</item>
+        <item quantity="many">%1$d дзён</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d файлаў</item>
+        <item quantity="one">%1$d файл</item>
+        <item quantity="few">%1$d файлы</item>
+        <item quantity="many">%1$d файлаў</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d папак</item>
+        <item quantity="one">%1$d папка</item>
+        <item quantity="few">%1$d папкі</item>
+        <item quantity="many">%1$d папак</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d гадзін</item>
+        <item quantity="one">%1$d гадзіна</item>
+        <item quantity="few">%1$d гадзіны</item>
+        <item quantity="many">%1$d гадзін</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d элементаў</item>
+        <item quantity="one">%1$d элемент</item>
+        <item quantity="few">%1$d элементы</item>
+        <item quantity="many">%1$d элементаў</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d медыяфайлаў</item>
+        <item quantity="one">%1$d медыяфайл</item>
+        <item quantity="few">%1$d медыяфайлы</item>
+        <item quantity="many">%1$d медыяфайлаў</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d хвілін</item>
+        <item quantity="one">%1$d хвіліна</item>
+        <item quantity="few">%1$d хвіліны</item>
+        <item quantity="many">%1$d хвілін</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d відэа</item>
+        <item quantity="one">%1$d відэа</item>
+        <item quantity="few">%1$d відэа</item>
+        <item quantity="many">%1$d відэа</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">файлаў</item>
+        <item quantity="one">файл</item>
+        <item quantity="few">файлы</item>
+        <item quantity="many">файлаў</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">папак</item>
+        <item quantity="one">папка</item>
+        <item quantity="few">папкі</item>
+        <item quantity="many">папак</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d файлаў будзе заблакіравана ў вашай прыватнай папцы і будуць даступныя толькі вам.</item>
+        <item quantity="one">%1$d файл будзе заблакіраваны ў вашай прыватнай папцы і будзе даступны толькі вам.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d новага апавяшчэння</item>
+        <item quantity="one">%d новае апавяшчэнне</item>
+        <item quantity="few">%d новыя апавяшчэнні</item>
+        <item quantity="many">%d новых апавяшчэнняў</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Дадаць у плэйліст (%1$d відэа)</item>
+        <item quantity="one">Дадаць у плэйліст (%1$d відэа)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Дадаць %1$d відэа ў плэйліст</item>
+        <item quantity="one">Дадаць %1$d відэа ў плэйліст</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d файлаў паспяхова заблакіравана. Вы можаце атрымаць доступ з панэлі меню → Прыватная папка.</item>
+        <item quantity="one">%1$d файл паспяхова заблакіраваны. Вы можаце атрымаць доступ з панэлі меню → Прыватная папка.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d файлаў паспяхова дададзена. Вы можаце задаць PIN-код для абароны вашай прыватнасці.</item>
+        <item quantity="one">%1$d файл паспяхова дададзены. Вы можаце задаць PIN-код для абароны вашай прыватнасці.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d файлаў паспяхова заблакіравана ў вашай прыватнай папцы.</item>
+        <item quantity="one">%1$d файл паспяхова заблакіраваны ў вашай прыватнай папцы.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d файлаў паспяхова адноўлена з вашай прыватнай папкі.</item>
+        <item quantity="one">%1$d файл паспяхова адноўлены з вашай прыватнай папкі.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Разблакаваць %1$d відэа?</item>
+        <item quantity="one">Разблакаваць %1$d відэа?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">відэа</item>
+        <item quantity="one">відэа</item>
+        <item quantity="few">відэа</item>
+        <item quantity="many">відэа</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Відэа будуць перамешчаны ў агульнадаступнае.</item>
+        <item quantity="one">Відэа будзе перамешчана ў агульнадаступнае.</item>
+    </plurals>
+</resources>

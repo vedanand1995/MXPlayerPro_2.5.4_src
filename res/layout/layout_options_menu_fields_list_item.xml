@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/menu_fields_item_view"
+    android:background="?android:selectableItemBackground"
+    android:focusable="true"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:minWidth="@dimen/dp_80"
+    android:minHeight="@dimen/dp_40"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.mxtech.videoplayer.optionsmenu.view.OptionsMenuCheckBox
+        android:textSize="@dimen/sp_10"
+        android:gravity="center_vertical"
+        android:id="@id/tv_checkbox"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:text="@string/thumbnail"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="?optionsMenuTextAppearance" />
+</androidx.constraintlayout.widget.ConstraintLayout>

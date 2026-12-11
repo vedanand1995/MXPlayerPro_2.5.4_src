@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+    android:duration="200"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <alpha
+        android:fromAlpha="0.2"
+        android:toAlpha="1.0" />
+    <scale
+        android:interpolator="@android:anim/linear_interpolator"
+        android:pivotX="50.0%"
+        android:pivotY="50.0%"
+        android:fromXScale="300.0%"
+        android:toXScale="100.0%"
+        android:fromYScale="300.0%"
+        android:toYScale="100.0%"
+        xmlns:android="http://schemas.android.com/apk/res/android" />
+</set>

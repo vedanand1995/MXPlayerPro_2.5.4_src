@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:id="@id/legal_layout_container"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.mxtech.widget.MXImmersiveToolbar
+        android:theme="?actionBarTheme"
+        android:id="@id/toolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="?actionBarSize"
+        android:minHeight="?actionBarSize"
+        app:mxBackground="@drawable/mxskin__theme_toolbar_bg__light"
+        app:mxCropType="right|top"
+        app:popupTheme="?actionBarPopupTheme"
+        style="?actionBarStyle">
+        <TextView
+            android:textSize="18.0sp"
+            android:textStyle="normal"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:id="@id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:maxLines="1"
+            android:fontFamily="@font/font_muli_bold" />
+    </com.mxtech.widget.MXImmersiveToolbar>
+    <RelativeLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@id/compliance_report"
+        android:background="?selectableItemBackground"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp_56">
+        <TextView
+            android:text="@string/profile_legal_compliance"
+            style="?mxProfileItemText" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@id/privacy_policy"
+        android:background="?selectableItemBackground"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp_56">
+        <TextView
+            android:text="@string/privacy_policy"
+            style="?mxProfileItemText" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@id/terms_of_service"
+        android:background="?selectableItemBackground"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp_56">
+        <TextView
+            android:text="@string/profile_legal_terms_service"
+            style="?mxProfileItemText" />
+    </RelativeLayout>
+</LinearLayout>

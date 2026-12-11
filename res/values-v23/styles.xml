@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AuroraLightTheme" parent="@style/AuroraLightThemeBase">
+        <item name="android:colorBackground">@color/mxskin__aurora_background__light</item>
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@style/activityAnimation</item>
+        <item name="android:fontFamily">@font/font_muli</item>
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="AudioEqualizerPresetCheckedTextView">@style/AudioEqualizerPresetCheckedTextViewBaseLight</item>
+        <item name="actionBarSize">@dimen/dp56_un_sw</item>
+        <item name="actionBarStyle">@style/ActionBarAuroraLightStyle</item>
+        <item name="actionBarTheme">@style/AuroraActionBarTheme</item>
+        <item name="actionModeBackground">@color/mxskin__aurora_background__light</item>
+        <item name="actionModeCloseDrawable">@drawable/mxskin__ic_aurora_close__light</item>
+        <item name="actionModeStyle">@style/AuroraLightActionModeStyle.DarkActionBar</item>
+        <item name="colorAccent">#ff3e82f7</item>
+        <item name="colorPrimary">#ff3c8cf0</item>
+        <item name="colorPrimaryDark">#ff3c8cf0</item>
+        <item name="equalizerDb">@style/equalizerDbLight</item>
+        <item name="equalizerDisableMaskColor">@color/mxskin__equalizer_disable_mask_color__light</item>
+        <item name="equalizerHz">@style/equalizerHzLight</item>
+        <item name="equalizerPercentText">@style/equalizerPercentTextLight</item>
+        <item name="equalizerSubtitle">@style/equalizerSubtitleLight</item>
+        <item name="equalizerSwitch">@style/equalizerSwitchLight</item>
+        <item name="equalizerTitle">@style/equalizerTitleLight</item>
+        <item name="globalNavigationArrow">@style/MXGlobalNavigationArrowDefault</item>
+        <item name="globalNavigationHeadLogo">@drawable/mxskin__ic_global_navigation_logo__light</item>
+        <item name="globalNavigationTextAppearance">@style/MXGlobalNavigationTextDefault</item>
+        <item name="mxBottomSheetStyle">@style/TransparentBottomSheetDialogThemeLight</item>
+        <item name="mxPlayListBackground">@color/mxskin__aurora_background__light</item>
+        <item name="mxPlayListDrawableTint">@color/mxskin__aurora_color_primary__light</item>
+        <item name="mxPlayListPadding">@dimen/dp0</item>
+        <item name="mxProfileItemText">@style/MXProfileItemTextLight</item>
+        <item name="mxToolbarBg">@color/mxskin__aurora_background__light</item>
+        <item name="mxToolbarDrawableTint">@color/mxskin__aurora_color_primary__light</item>
+        <item name="whatsAppGuideIndicatorColor">@color/whats_app_guide_indicator_light</item>
+        <item name="whatsAppGuideTitleColor">@color/whats_app_guide_title_light</item>
+        <item name="whatsAppGuideTitleUnSelectColor">@color/whats_app_guide_title_un_select_light</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowActionModeOverlay">true</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="AuroraThemeBlack" parent="@style/AuroraBlackThemeBase">
+        <item name="android:colorBackground">#ff111111</item>
+        <item name="android:textColorPrimary">@color/feedback_btn_color_black</item>
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@style/activityAnimation</item>
+        <item name="android:textColorTertiary">#ff999999</item>
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="actionBarSize">@dimen/dp56_un_sw</item>
+        <item name="actionBarStyle">@style/ActionBarAuroraBlackStyle</item>
+        <item name="actionBarTheme">@style/AuroraActionBarThemeBlack</item>
+        <item name="actionMenuTextColor">@color/white</item>
+        <item name="actionModeBackground">@android:color/black</item>
+        <item name="actionModeCloseDrawable">@drawable/mxskin__ic_aurora_close__dark</item>
+        <item name="actionModeStyle">@style/AuroraBlackActionModeStyle.DarkActionBar</item>
+        <item name="alertDialogTheme">@style/AlertDialogThemeBlack</item>
+        <item name="bottomSheetDialogTheme">@style/BlackBottomSheetDialogTheme</item>
+        <item name="colorAccent">@android:color/white</item>
+        <item name="equalizerDisableMaskColor">#cc222222</item>
+        <item name="floatingButtonStyle">@style/ListFloatingButton.OnlineDark</item>
+        <item name="globalNavigationArrow">@style/MXGlobalNavigationArrowDark</item>
+        <item name="globalNavigationHeadBackgroud">?colorPrimary</item>
+        <item name="globalNavigationHeadLogo">@drawable/mxskin__ic_global_navigation_logo__dark</item>
+        <item name="globalNavigationTextAppearance">@style/MXGlobalNavigationTextDark</item>
+        <item name="gridBoxBackgroundColor">#ff333333</item>
+        <item name="gridItemBackground">@drawable/bg_item_black</item>
+        <item name="gridSecondaryTextColor">#ff999999</item>
+        <item name="listStatusBackground">#ff222222</item>
+        <item name="listStatusIcon">#ff999999</item>
+        <item name="mediaManagerSelectedColor">@color/white</item>
+        <item name="mediaManagerUnSelectedColor">@color/color_white_70</item>
+        <item name="mxBottomSheetStyle">@style/TransparentBottomSheetDialogThemeBlack</item>
+        <item name="mxFeedBackButton">@style/FeedBackButtonBlack</item>
+        <item name="mxHideDialogMsgBg">#ff191919</item>
+        <item name="mxMusicCheckBoxTint">@drawable/check_box_button_black</item>
+        <item name="mxMusicRadioButtonTint">@color/menu_checkbox_color_black</item>
+        <item name="mxMusicSearchEditText">@style/MXMusicSearchEditTextColorBlack</item>
+        <item name="mxPlayListBackground">@android:color/black</item>
+        <item name="mxPlayListDrawableTint">@android:color/black</item>
+        <item name="mxPlayListPadding">@dimen/dp0</item>
+        <item name="mxProfileItemText">@style/MXProfileItemTextDark</item>
+        <item name="mxRateDialogBgColor">@style/MXRateDialogBgColorBlack</item>
+        <item name="mxRateDialogContent">@style/MXRateDialogContentColorBlack</item>
+        <item name="mxRateDialogNotNowColor">@style/MXRateDialogNotNowColorDark</item>
+        <item name="mxToolbarBg">@android:color/black</item>
+        <item name="mxToolbarDrawableTint">@android:color/black</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowActionModeOverlay">true</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="AuroraThemeDark" parent="@style/AuroraDarkThemeBase">
+        <item name="android:colorBackground">#ff1c2939</item>
+        <item name="android:windowBackground">@color/mxskin__aurora_background__dark</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@style/activityAnimation</item>
+        <item name="android:textColorTertiary">#ff85929c</item>
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:navigationBarColor">@color/mxskin__aurora_background__dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="actionBarSize">@dimen/dp56_un_sw</item>
+        <item name="actionBarStyle">@style/ActionBarAuroraDarkStyle</item>
+        <item name="actionBarTheme">@style/AuroraActionBarThemeDark</item>
+        <item name="actionMenuTextColor">@color/white</item>
+        <item name="actionModeBackground">@color/mxskin__aurora_background__dark</item>
+        <item name="actionModeCloseDrawable">@drawable/mxskin__ic_aurora_close__dark</item>
+        <item name="actionModeStyle">@style/AuroraDarkActionModeStyle.DarkActionBar</item>
+        <item name="alertDialogTheme">@style/AlertDialogThemeDark</item>
+        <item name="bottomSheetDialogTheme">@style/DarkBottomSheetDialogTheme</item>
+        <item name="colorAccent">@color/mxskin__aurora_background__dark</item>
+        <item name="colorPrimary">@color/mxskin__aurora_background__dark</item>
+        <item name="colorPrimaryDark">@color/mxskin__aurora_background__dark</item>
+        <item name="dialogBackgroundColor">@color/darknavy2_background</item>
+        <item name="floatingButtonStyle">@style/ListFloatingButton.OnlineDark</item>
+        <item name="globalNavigationArrow">@style/MXGlobalNavigationArrowDark</item>
+        <item name="globalNavigationHeadLogo">@drawable/mxskin__ic_global_navigation_logo__dark</item>
+        <item name="globalNavigationTextAppearance">@style/MXGlobalNavigationTextDark</item>
+        <item name="mxBottomSheetStyle">@style/TransparentBottomSheetDialogThemeDark</item>
+        <item name="mxNavigationBarColor">@color/mxskin__aurora_background__dark</item>
+        <item name="mxPlayListBackground">@color/mxskin__aurora_background__dark</item>
+        <item name="mxPlayListDrawableTint">@color/mxskin__aurora_color_primary__dark</item>
+        <item name="mxPlayListPadding">@dimen/dp0</item>
+        <item name="mxProfileItemText">@style/MXProfileItemTextDark</item>
+        <item name="mxToolbarBg">@color/mxskin__aurora_background__dark</item>
+        <item name="mxToolbarDrawableTint">@color/mxskin__aurora_color_primary__dark</item>
+        <item name="whatsAppGuideIndicatorColor">@color/whats_app_guide_indicator_dark</item>
+        <item name="whatsAppGuideTitleColor">@color/whats_app_guide_title_dark</item>
+        <item name="whatsAppGuideTitleUnSelectColor">@color/whats_app_guide_title_un_select_dark</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowActionModeOverlay">true</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Base.TextAppearance.AppCompat.Widget.ActionBar.Menu" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Menu" />
+    <style name="Base.TextAppearance.AppCompat.Widget.Button.Inverse" parent="@android:style/TextAppearance.Material.Widget.Button.Inverse" />
+    <style name="Base.Theme.AppCompat" parent="@style/Base.V23.Theme.AppCompat" />
+    <style name="Base.Theme.AppCompat.Light" parent="@style/Base.V23.Theme.AppCompat.Light" />
+    <style name="Base.Widget.AppCompat.ActionButton.Overflow" parent="@android:style/Widget.Material.ActionButton.Overflow" />
+    <style name="Base.Widget.AppCompat.Button.Borderless.Colored" parent="@android:style/Widget.Material.Button.Borderless.Colored" />
+    <style name="Base.Widget.AppCompat.Button.Colored" parent="@android:style/Widget.Material.Button.Colored">
+        <item name="android:textAppearance">@style/TextAppearance.AppCompat.Widget.Button.Colored</item>
+    </style>
+    <style name="Base.Widget.AppCompat.EditText" parent="@android:style/Widget.Material.EditText">
+        <item name="android:breakStrategy">simple</item>
+        <item name="android:hyphenationFrequency">none</item>
+    </style>
+    <style name="Base.Widget.AppCompat.RatingBar.Indicator" parent="@android:style/Widget.Material.RatingBar.Indicator" />
+    <style name="Base.Widget.AppCompat.RatingBar.Small" parent="@android:style/Widget.Material.RatingBar.Small" />
+    <style name="Base.Widget.AppCompat.Spinner.Underlined" parent="@android:style/Widget.Material.Spinner.Underlined" />
+    <style name="Base.Widget.AppCompat.TextView" parent="@android:style/Widget.Material.TextView">
+        <item name="android:breakStrategy">high_quality</item>
+        <item name="android:hyphenationFrequency">none</item>
+    </style>
+    <style name="CardView" parent="@style/Base.CardView">
+        <item name="cardBackgroundColor">?android:colorBackgroundFloating</item>
+    </style>
+    <style name="CastControllerDialog" parent="@style/Theme.AppCompat.Dialog">
+        <item name="android:windowBackground">@color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="OnlinePreferenceAuroraThemeLight" parent="@style/Light">
+        <item name="android:textColorPrimary">@color/mxskin__aurora_color_primary__light</item>
+        <item name="android:homeAsUpIndicator">@drawable/ic_back</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="actionBarTheme">@style/AuroraActionBarTheme</item>
+        <item name="alertDialogTheme">@style/WhiteAlertDialogTheme</item>
+        <item name="colorAccent">@color/mxskin__aurora_color_primary__light</item>
+        <item name="colorControlNormal">@color/mxskin__aurora_color_primary__light</item>
+        <item name="colorPrimary">@color/mxskin__aurora_background__light</item>
+        <item name="colorPrimaryDark">@color/mxskin__aurora_background__light</item>
+        <item name="mxAuroraTheme">light</item>
+        <item name="toolbarStyle">@style/ActionBarAuroraLightStyle</item>
+    </style>
+    <style name="White2Theme" parent="@style/PreferenceThemeLight">
+        <item name="android:textColorPrimary">@color/_35344c</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorAccent">@color/_35344c</item>
+        <item name="colorPrimary">#ffffffff</item>
+        <item name="colorPrimaryDark">#ffffffff</item>
+        <item name="whatsAppGuideTitleColor">@color/theme_color_white_navigator_selected</item>
+        <item name="whatsAppGuideTitleUnSelectColor">@color/theme_color_white_navigator_unselected</item>
+        <item name="whatsAppMenuDelete">@drawable/ic_action_delete__dark</item>
+        <item name="whatsAppMenuDisclaimer">@drawable/ic_menu_disclaimer_dark</item>
+        <item name="whatsAppMenuRefresh">@drawable/ic_action_media_scan_dark</item>
+        <item name="whatsAppOpenButton">@drawable/btn_open_whats_app_bg</item>
+        <item name="whatsAppSeeMoreButton">@drawable/whats_app_download_more_btn_bg</item>
+    </style>
+    <style name="Widget.MaterialComponents.PopupMenu.ContextMenu" parent="@style/Base.Widget.MaterialComponents.PopupMenu.ContextMenu">
+        <item name="android:popupBackground">?popupMenuBackground</item>
+        <item name="android:popupElevation">8.0dip</item>
+    </style>
+    <style name="Widget.MaterialComponents.PopupMenu.ListPopupWindow" parent="@style/Base.Widget.MaterialComponents.PopupMenu.ListPopupWindow">
+        <item name="android:popupBackground">?popupMenuBackground</item>
+        <item name="android:popupElevation">8.0dip</item>
+    </style>
+    <style name="Base.V23.Theme.AppCompat" parent="@style/Base.V22.Theme.AppCompat">
+        <item name="actionBarItemBackground">?android:actionBarItemBackground</item>
+        <item name="actionMenuTextAppearance">?android:actionMenuTextAppearance</item>
+        <item name="actionMenuTextColor">?android:actionMenuTextColor</item>
+        <item name="actionOverflowButtonStyle">?android:actionOverflowButtonStyle</item>
+        <item name="controlBackground">@drawable/abc_control_background_material</item>
+        <item name="ratingBarStyleIndicator">?android:ratingBarStyleIndicator</item>
+        <item name="ratingBarStyleSmall">?android:ratingBarStyleSmall</item>
+    </style>
+    <style name="Base.V23.Theme.AppCompat.Light" parent="@style/Base.V22.Theme.AppCompat.Light">
+        <item name="actionBarItemBackground">?android:actionBarItemBackground</item>
+        <item name="actionMenuTextAppearance">?android:actionMenuTextAppearance</item>
+        <item name="actionMenuTextColor">?android:actionMenuTextColor</item>
+        <item name="actionOverflowButtonStyle">?android:actionOverflowButtonStyle</item>
+        <item name="controlBackground">@drawable/abc_control_background_material</item>
+        <item name="ratingBarStyleIndicator">?android:ratingBarStyleIndicator</item>
+        <item name="ratingBarStyleSmall">?android:ratingBarStyleSmall</item>
+    </style>
+</resources>

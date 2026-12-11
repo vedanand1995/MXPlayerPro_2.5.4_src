@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Bu at bilen öň hem faýllar bar. Bu faýllar täzesi bilen çalşylar.</item>
+        <item quantity="one">Bu at bilen öň hem faýl bar. Bu faýl täzesi bilen çalşylar.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d gün</item>
+        <item quantity="one">%1$d gün</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d faýllar</item>
+        <item quantity="one">%1$d faýl</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d bukja</item>
+        <item quantity="one">%1$d bukja</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d sagat</item>
+        <item quantity="one">%1$d sagat</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d element</item>
+        <item quantity="one">%1$d element</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d media</item>
+        <item quantity="one">%1$d media</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minut</item>
+        <item quantity="one">%1$d minut</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d wideo</item>
+        <item quantity="one">%1$d wideo</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Aşakdaky faýllar hemişelik ýok ediler.</item>
+        <item quantity="one">Aşakdaky faýl hemişelik ýok ediler.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Aşakdaky faýllar hemişelik ýok ediler.</item>
+        <item quantity="one">Aşakdaky faýl hemişelik ýok ediler.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">faýllar</item>
+        <item quantity="one">faýl</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">bukja</item>
+        <item quantity="one">bukja</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d elementler</item>
+        <item quantity="one">%1$d element</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d element nusgalandy.</item>
+        <item quantity="one">%1$d element nusgalandy.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d element göçürildi.</item>
+        <item quantity="one">%1$d element göçürildi.</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d faýllar siziň Şahsy bukjaňyzda gulplandy we diňe size elýeterli ýagdaýda boldy.</item>
+        <item quantity="one">%1$d faýl siziň Şahsy bukjaňyzda gulplandy we diňe size elýeterli ýagdaýda boldy.</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">Siz bu aýdymlary ýok etmek isleýärsiňizmi?</item>
+        <item quantity="one">Siz bu aýdymy ýok etmek isleýärsiňizmi?</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d faýllar üstünlikli gulplandy. Siz olara gapdaldan çykýan Menýu → Şahsy bukja bölümi arkaly elýeterli bolup bilersiňiz.</item>
+        <item quantity="one">%1$d faýl üstünlikli gulplandy. Siz olara gapdaldan çykýan Menýu → Şahsy bukja bölümi arkaly elýeterli bolup bilersiňiz.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d faýllar üstünlikli siziň Şahsy bukjaňyzda gulplandy.</item>
+        <item quantity="one">%1$d faýl üstünlikli siziň Şahsy bukjaňyzda gulplandy.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d faýllar siziň Şahsy bukjaňyzdan üstünlikli dikeldi.</item>
+        <item quantity="one">%1$d faýl siziň Şahsy bukjaňyzdan üstünlikli dikeldi.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$d wideolary gulpdan açmalymy?</item>
+        <item quantity="one">%1$d wideony gulpdan açmalymy?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">wideo</item>
+        <item quantity="one">wideo</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Wideolar Umumy elýeterli bölege geçirildi.</item>
+        <item quantity="one">Wideo Umumy elýeterli bölege geçirildi.</item>
+    </plurals>
+</resources>

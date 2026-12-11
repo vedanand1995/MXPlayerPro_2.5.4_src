@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d spor indsat</item>
+        <item quantity="one">%1$d spor indsat</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d albums valgt</item>
+        <item quantity="one">%1$d album valgt</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d kunstnere valgt</item>
+        <item quantity="one">%1$d kunstner valgt</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Der findes allerede filer med identiske navne. Følgende filer vil blive erstattet af nye.</item>
+        <item quantity="one">Der findes allerede en fil med et identisk navn. Den følgende fil vil blive erstattet af den nye.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Sikker på, at disse elementer skal slettes?</item>
+        <item quantity="one">Sikker på, at dette element skal slettes?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dage</item>
+        <item quantity="one">%1$d dag</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d filer</item>
+        <item quantity="one">%1$d fil</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d mapper</item>
+        <item quantity="one">%1$d mappe</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d timer</item>
+        <item quantity="one">%1$d time</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d emner valgt</item>
+        <item quantity="one">%1$d emne valgt</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d emner</item>
+        <item quantity="one">%1$d emne</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d mediefiler</item>
+        <item quantity="one">%1$d mediefil</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minutter</item>
+        <item quantity="one">%1$d minut</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d videoer</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">Sikker på, at disse albums skal slettes?</item>
+        <item quantity="one">Sikker på, at dette album skal slettes?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">Sikker på, at disse kunstnere skal slettes?</item>
+        <item quantity="one">Sikker på, at denne kunstner skal slettes?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">Sikker på, at disse mapper skal slettes?</item>
+        <item quantity="one">Sikker på, at denne mappe skal slettes?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">Sikker på, at disse numre skal slettes?</item>
+        <item quantity="one">Sikker på, at dette nummer skal slettes?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Sikker på, at du vil fjerne disse videoer?</item>
+        <item quantity="one">Sikker på, at du vil fjerne denne video?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Følgende filer vil blive slettet permanent.</item>
+        <item quantity="one">Følgende fil vil blive slettet permanent.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Følgende emner vil blive slettet permanent.</item>
+        <item quantity="one">Følgende emne vil blive slettet permanent.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">filer</item>
+        <item quantity="one">fil</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d mapper valgt</item>
+        <item quantity="one">%1$d mappe valgt</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">mapper</item>
+        <item quantity="one">mappe</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d timer</item>
+        <item quantity="one">%1$d time</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d element</item>
+        <item quantity="one">%1$d element</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d elementer kopieret.</item>
+        <item quantity="one">%1$d element kopieret.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d elementer flyttet.</item>
+        <item quantity="one">%1$d element flyttet.</item>
+    </plurals>
+    <plurals name="media_manager_large_music_tips">
+        <item quantity="other">%1$d musikfiler over 50MB kan ryddes</item>
+        <item quantity="one">%1$d musikfil over 50MB kan ryddes</item>
+    </plurals>
+    <plurals name="media_manager_large_video_tips">
+        <item quantity="other">%1$d videoer over 50MB kan ryddes</item>
+        <item quantity="one">%1$d video over 50MB kan ryddes</item>
+    </plurals>
+    <plurals name="media_manager_watched_video_tips">
+        <item quantity="other">%1$d kiggede videoer kan ryddes</item>
+        <item quantity="one">%1$d kigget video kan ryddes</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d min</item>
+        <item quantity="one">%1$d min</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d filer blive låst i din Private Mappe og er kun tilgængelig for dig.</item>
+        <item quantity="one">%1$d fil blive låst i din Private Mappe og er kun tilgængelig for dig.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nye notifikationer</item>
+        <item quantity="one">%d ny notifikation</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">Numre er slettet fra Mine favoritter.</item>
+        <item quantity="one">Nummer er slettet fra Mine favoritter.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">Numre slettet fra afspilningsliste.</item>
+        <item quantity="one">Nummer slettet fra afspilningsliste.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d numre valgt</item>
+        <item quantity="one">%1$d nummer valgt</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Føj til afspilningsliste (%1$d videoer)</item>
+        <item quantity="one">Føj til afspilningsliste (%1$d videoer)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Føj %1$d video til afspilningsliste</item>
+        <item quantity="one">Føj %1$d video til afspilningsliste</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d videoer valgt</item>
+        <item quantity="one">%1$d video valgt</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d numre</item>
+        <item quantity="one">%1$d nummer</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d numre</item>
+        <item quantity="one">%1$d nummer</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d videoer</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s bytes)</item>
+        <item quantity="one">%1$s (%2$s bytes)</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">Sikker på, at disse numre skal fjernes?</item>
+        <item quantity="one">Sikker på, at dette nummer skal fjernes?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d sek</item>
+        <item quantity="one">%1$d sek</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">DEL %1$d FILER</item>
+        <item quantity="one">DEL %1$d FIL</item>
+    </plurals>
+    <plurals name="share_notification_complete_info">
+        <item quantity="other">%1$d filer overført</item>
+        <item quantity="one">%1$d fil overført</item>
+    </plurals>
+    <plurals name="share_notification_transmission_progress">
+        <item quantity="other">%1$d filer overføres…</item>
+        <item quantity="one">%1$d fil overføres…</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d numre valgt</item>
+        <item quantity="one">%1$d nummer valgt</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d filer blev låst. Du kan tilgå dem via Skuffe-menu → Private Mappe.</item>
+        <item quantity="one">%1$d fil blev låst. Du kan tilgå den via Skuffe-menu → Private Mappe.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d filer tilføjet. Der kan opsættes en PIN-kode som adgangsbeskyttelse.</item>
+        <item quantity="one">%1$d-fil tilføjet. Der kan opsættes en PIN-kode som adgangsbeskyttelse.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d filer blev låst i din Private Mappe.</item>
+        <item quantity="one">%1$d fil blev låst i din Private Mappe.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d filer blev gendannet fra din Private Mappe.</item>
+        <item quantity="one">%1$d fil blev gendannet fra din Private Mappe.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Oplås %1$d videoer?</item>
+        <item quantity="one">Oplås %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">videoer</item>
+        <item quantity="one">video</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d videoer</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Videoer flyttes til Offentlig.</item>
+        <item quantity="one">Videoen flyttes til Offentlig.</item>
+    </plurals>
+</resources>

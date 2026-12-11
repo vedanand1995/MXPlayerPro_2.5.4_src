@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:background="@drawable/mxskin__bg_add_video_playlist__light"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/cl_title"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/close_img"
+            android:layout_width="@dimen/dp24"
+            android:layout_height="@dimen/dp24"
+            android:layout_marginLeft="@dimen/dp16"
+            android:src="@drawable/mxskin__ic_close__light"
+            app:layout_constraintBottom_toBottomOf="@id/title"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/title"
+            app:layout_constraintTop_toTopOf="@id/title"
+            app:mxSkin="tint"
+            app:tint="@color/mxskin__gaana_detail_song_name_text_color__light" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__gaana_detail_song_name_text_color__light"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:id="@id/title"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp20"
+            android:layout_marginTop="@dimen/dp12"
+            android:layout_marginRight="@dimen/dp20"
+            android:singleLine="true"
+            android:fontFamily="@font/font_muli_semibold"
+            app:layout_constraintLeft_toRightOf="@id/close_img"
+            app:layout_constraintRight_toLeftOf="@id/ok_img"
+            app:layout_constraintTop_toTopOf="parent"
+            app:mxSkin="textColor" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/ok_img"
+            android:layout_width="@dimen/dp24"
+            android:layout_height="@dimen/dp24"
+            android:layout_marginRight="@dimen/dp16"
+            android:src="@drawable/mxskin__ic_ok__light"
+            app:layout_constraintBottom_toBottomOf="@id/title"
+            app:layout_constraintLeft_toRightOf="@id/title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/title"
+            app:mxSkin="src" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.mxtech.videoplaylist.view.LocalMusicSearchView
+        android:id="@id/search_view"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp_36"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginTop="@dimen/dp24"
+        android:layout_marginRight="@dimen/dp16"
+        android:layout_below="@id/cl_title" />
+    <View
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/search_view" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rv_content"
+        android:descendantFocusability="blocksDescendants"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_below="@id/search_view" />
+    <com.mxtech.videoplayer.fastscroll.FastScroller
+        android:orientation="vertical"
+        android:id="@id/fastscroll"
+        android:visibility="invisible"
+        android:layout_width="@dimen/fastscroll__handle_clickable_width"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_below="@id/search_view"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

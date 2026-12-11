@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:paddingLeft="?dialogPreferredPadding"
+    android:paddingRight="?dialogPreferredPadding"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:layout_marginTop="8.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.mxtech.widget.ListView2
+        android:id="@android:id/list"
+        android:background="@color/gray_background"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0px"
+        android:layout_marginTop="16.0dip"
+        android:listSelector="?listChoiceBackgroundIndicator"
+        android:layout_weight="1.0" />
+    <LinearLayout
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12.0dip">
+        <Button
+            android:id="@id/search_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="4.0dip"
+            android:text="@string/search_title"
+            style="?buttonBarButtonStyle" />
+        <Button
+            android:id="@id/new_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="4.0dip"
+            android:text="@string/new_title"
+            style="?buttonBarButtonStyle" />
+    </LinearLayout>
+    <TextView
+        android:textColor="@color/red_alert"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/warning"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/TextAppearance.AppCompat.Small" />
+</LinearLayout>

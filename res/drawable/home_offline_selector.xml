@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_pressed="true">
+        <shape
+            android:shape="rectangle">
+            <stroke
+                android:width="@dimen/dp1_un_sw"
+                android:color="@color/home_offline_btn_color_pressed" />
+            <solid
+                android:color="@color/home_offline_btn_color_pressed" />
+            <corners
+                android:radius="@dimen/dp2_un_sw" />
+        </shape>
+    </item>
+    <item>
+        <shape
+            android:shape="rectangle">
+            <stroke
+                android:width="@dimen/dp1_un_sw"
+                android:color="@color/home_offline_btn_color" />
+            <solid
+                android:color="@color/home_offline_btn_color" />
+            <corners
+                android:radius="@dimen/dp2_un_sw" />
+        </shape>
+    </item>
+</selector>

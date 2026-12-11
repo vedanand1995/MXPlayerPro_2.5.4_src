@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">اس نام سے پہلے ہی فائلیں موجود ہیں. مندرجہ ذیل فائلوں کی جگہ نئی فائلیں آ جائیں گی.</item>
+        <item quantity="one">اس نام سے پہلے ہی ایک فائل موجود ہے. مندرجہ ذیل فائل کی جگہ نئی فائل آ جائے گی.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d دن</item>
+        <item quantity="one">%1$d دن</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d فائلیں</item>
+        <item quantity="one">%1$d فائل</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d فولڈر</item>
+        <item quantity="one">%1$d فولڈر</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$dگھنٹے</item>
+        <item quantity="one">%1$d گھنٹہ</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d عناصر</item>
+        <item quantity="one">%1$d عنصر</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d میڈیا</item>
+        <item quantity="one">%1$d میڈیا</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d منٹ</item>
+        <item quantity="one">%1$d منٹ</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d ویڈیوز</item>
+        <item quantity="one">%1$d ویڈیو</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">مندرجہ ذیل فائلوں کو مستقل طور پر خارج کر دیا جائے گا</item>
+        <item quantity="one">مندرجہ ذیل فائل کو مستقل طور پر خارج کر دیا جائے گا</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">مندرجہ ذیل اشیاء کو مستقل طور پر خارج کر دیا جائے گا</item>
+        <item quantity="one">مندرجہ ذیل فائل کو مستقل طور پر خارج کر دیا جائے گا</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">فائلیں</item>
+        <item quantity="one">فائل</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">فولڈر</item>
+        <item quantity="one">فولڈر</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d نئی اطلاعات</item>
+        <item quantity="one">%d نئی اطلاع</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">ویڈیوز</item>
+        <item quantity="one">ویڈیو</item>
+    </plurals>
+</resources>

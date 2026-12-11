@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/layout_container"
+    android:paddingTop="@dimen/dp12"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView
+        android:orientation="vertical"
+        android:id="@id/recycler_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_above="@id/tv_done"
+        android:overScrollMode="never" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp16"
+        android:textColor="@color/mxskin__96a2ba_85929c__light"
+        android:id="@id/tv_cancel"
+        android:background="?android:selectableItemBackground"
+        android:padding="@dimen/dp10"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp4"
+        android:layout_marginRight="@dimen/dp16"
+        android:text="@string/cancel_small"
+        android:layout_toLeftOf="@id/tv_done"
+        android:layout_above="@id/place_holder"
+        android:lineSpacingExtra="4.0sp"
+        android:fontFamily="@font/font_muli_semibold"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp16"
+        android:textColor="@color/_3c8cf0"
+        android:id="@id/tv_done"
+        android:background="?android:selectableItemBackground"
+        android:padding="@dimen/dp10"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp4"
+        android:layout_marginRight="@dimen/dp12"
+        android:text="@string/video_edit_done"
+        android:layout_above="@id/place_holder"
+        android:lineSpacingExtra="4.0sp"
+        android:fontFamily="@font/font_muli_extrabold"
+        android:layout_alignParentEnd="true" />
+    <View
+        android:id="@id/place_holder"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp8"
+        android:layout_alignParentBottom="true" />
+</RelativeLayout>

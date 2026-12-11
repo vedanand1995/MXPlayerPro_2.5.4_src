@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<level-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:drawable="@drawable/ic_zoom_stretch_more"
+        android:maxLevel="0" />
+    <item
+        android:drawable="@drawable/ic_zoom_inside_more"
+        android:maxLevel="1" />
+    <item
+        android:drawable="@drawable/ic_zoom_original_more"
+        android:maxLevel="2" />
+    <item
+        android:drawable="@drawable/ic_crop_more"
+        android:maxLevel="3" />
+    <item
+        android:drawable="@drawable/ic_zoom_custom"
+        android:maxLevel="4" />
+</level-list>

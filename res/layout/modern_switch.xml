@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_gravity="center"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView
+        android:id="@id/deactivated_track"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/mxskin__modern_switch_track_deactivated__light"
+        app:mxSkin="src" />
+    <ImageView
+        android:id="@id/activated_track"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/mxskin__modern_switch_track_activated__light"
+        app:mxSkin="src" />
+    <FrameLayout
+        android:layout_gravity="center_vertical"
+        android:id="@id/thumb_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp3">
+        <ImageView
+            android:layout_gravity="center_vertical"
+            android:id="@id/deactivated_thumb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/mxskin__modern_switch_thumb_deactivated__light"
+            app:mxSkin="src" />
+        <ImageView
+            android:layout_gravity="center_vertical"
+            android:id="@id/activated_thumb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/mxskin__modern_switch_thumb_activated__light"
+            app:mxSkin="src" />
+    </FrameLayout>
+</FrameLayout>

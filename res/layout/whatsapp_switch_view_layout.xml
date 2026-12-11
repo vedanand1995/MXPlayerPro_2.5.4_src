@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <View
+        android:id="@id/bg"
+        android:background="@drawable/bg_whatsapp_switch_view"
+        android:clickable="false"
+        android:layout_width="@dimen/dp60"
+        android:layout_height="@dimen/dp30" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/track"
+        android:clickable="false"
+        android:layout_width="@dimen/dp24"
+        android:layout_height="@dimen/dp24"
+        android:layout_margin="@dimen/dp3"
+        android:src="@drawable/whatsapp_switch_view_track"
+        android:alpha="1.0" />
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/thumbLeft"
+            android:layout_width="@dimen/dp24"
+            android:layout_height="@dimen/dp24"
+            android:layout_margin="@dimen/dp3"
+            android:src="@drawable/ic_saver_wa" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/thumbRight"
+            android:layout_width="@dimen/dp24"
+            android:layout_height="@dimen/dp24"
+            android:layout_margin="@dimen/dp3"
+            android:src="@drawable/ic_saver_wab" />
+    </LinearLayout>
+</merge>

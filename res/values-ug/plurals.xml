@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d مۇزىكا قىستۇرۇلدى</item>
+        <item quantity="one">%1$d مۇزىكا قىستۇرۇلدى</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$dدانە پىلاستىنكا تاللاندى</item>
+        <item quantity="one">%1$dدانە پىلاستىنكا تاللاندى</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d نەپەر سەنئەتكارلار تاللاندى</item>
+        <item quantity="one">%1$d نەپەر سەنئەتكار تاللاندى</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">ئىسمى ئوخشاش ھۆججەت ساقلانغان.ھۆججەت ئىسمىنى ئۆزگەرتىپ بېقىڭ.</item>
+        <item quantity="one">ئوخشاش ئىسىمدىكى ھۆججەت مەۋجۇت. تۆۋەندىكى ھۆججەتلەر يېڭى ھۆججەتلەر بىلەن ئالماشتۇرۇلىدۇ.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">بۇ تۈرلەرنى راستىنلا ئۆچۈرمەكچىمۇ؟</item>
+        <item quantity="one">راستىنلا ئۆچۈرمەكچىمۇ؟</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d كۈن</item>
+        <item quantity="one">‏ %1$d كۈن</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d ھۆججەت</item>
+        <item quantity="one">‏ %1$d ھۆججەتلەر</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$dدانە ھۆججەت قىسقۇچ</item>
+        <item quantity="one">‏ %1$d ھۆججەت قىسقۇچ</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$dسائەت</item>
+        <item quantity="one">‏ %1$d سائەت</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">‏ %1$d دانە تۈر تاللاندى</item>
+        <item quantity="one">‏ %1$d دانە تۈر تاللاندى %1$d</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d قۇر</item>
+        <item quantity="one">‏ %1$d تۈرلەر</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$dدانە ئۈن ــ سىن بار</item>
+        <item quantity="one">‏ %1$d مېدىيا ھۆججىتى</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d مىنۇت بۇرۇن</item>
+        <item quantity="one">‏ %1$d مىنۇت</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d دانە سىن</item>
+        <item quantity="one">‏ %1$d دانە سىن</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">بۇ ئالبوملارنى ئۆچۈرمەكچىمۇ؟</item>
+        <item quantity="one">بۇ ئالبۇمنى ئۆچۈرمەكچىمۇ؟</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">سىز بۇ سەنئەتكارلارنى يۇيۇۋېتىشنى جەزملەشتۈرەلەمسىز؟</item>
+        <item quantity="one">بۇ سەنئەتكارنى يۇيۇۋېتىشنى جەزملەشتۈرەلەمسىز؟</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">بۇ ھۆججەت قىسقۇچلارنى ئۆچۈرۈشنى جەزملەشتۈرەمسىز؟</item>
+        <item quantity="one">بۇ ھۆججەت قىسقۇچنى ئۆچۈرۈشنى جەزملەشتۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">ناخشىنى ئۆچۈرۈشنى جەزملەشتۈرەمسىز؟</item>
+        <item quantity="one">ناخشىنى ئۆچۈرۈشنى جەزملەشتۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">بۇ سىنلارنى چىقىرىۋەتمەكچىمۇ؟</item>
+        <item quantity="one">بۇ سىننى چىقىرىۋەتمەكچىمۇ؟</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">تۆۋەندىكى ھۆججەتلەر مەڭگۈلۈك ئۆچۈرۈلىدۇ.</item>
+        <item quantity="one">تۆۋەندىكى ھۆججەتلەر مەڭگۈلۈك ئۆچۈرۈلىدۇ.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">تۆۋەندىكى تۈرلەر مەڭگۈلۈك ئۆچۈرۈلىدۇ.</item>
+        <item quantity="one">تۆۋەندىكى تۈرلەر مەڭگۈلۈك ئۆچۈرۈلىدۇ.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">ھۆججەت</item>
+        <item quantity="one">ھۆججەت</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d دانە ھۆججەت قىسقۇچلار تاللاندى</item>
+        <item quantity="one">%1$d دانە ھۆججەت قىسقۇچ تاللاندى</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">قىسقۇچ</item>
+        <item quantity="one">ھۆججەت قىسقۇچ</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d سائەت</item>
+        <item quantity="one">%1$d سائەت</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d دانە تۈر</item>
+        <item quantity="one">‏ %1$d تۈر</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">‏%1$d دانە تۈر كۆچۈرۈلدى</item>
+        <item quantity="one">% 1 $ d دانە تۈر كۆچۈرۈلدى</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d تۈر يۆتكەلدى.</item>
+        <item quantity="one">‏%1$dدانە تۈر يۆتكەلدى.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d مىنۇت</item>
+        <item quantity="one">%1$d مىنۇت</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d ھۆججەتلەر شەخسىي ھۆججەت قىسقۇچىڭىزغا قۇلۇپلىنىدۇ ، پەقەت سىزلا زىيارەت قىلالايسىز</item>
+        <item quantity="one">‏ %1$d ھۆججەت شەخسىي ھۆججەت قىسقۇچىڭىزغا قۇلۇپلىنىدۇ ، پەقەت سىزلا زىيارەت قىلالايدۇ</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">ناخشىلار يىغىپ ساقلىغۇچتىن ئۆچۈرۈلدى.</item>
+        <item quantity="one">ناخشا يىغىپ ساقلىغۇچتىن ئۆچۈرۈلدى.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">بۇ ناخشىلار قويۇش تىزىملىكىدىن ئۆچۈرۈلدى.</item>
+        <item quantity="one">بۇ ناخشا قويۇش تىزىملىكىدىن ئۆچۈرۈلدى.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d‏ ناخشا تاللاندى</item>
+        <item quantity="one">%1$d‏ ناخشا تاللاندى</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">قويۇش تىزىملىكىگە قوشۇش (%1$dدانە سىن )</item>
+        <item quantity="one">قويۇش تىزىملىكىگە قوشۇش (%1$dدانە سىن )</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">قويۇش تىزىملىكىگە %1$dدانە سىن قوشۇش</item>
+        <item quantity="one">%1$dدانە سىننى قويۇش تىزىملىكىگە قوشۇش</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d دانە سىن تاللاندى</item>
+        <item quantity="one">%1$d دانە سىن تاللاندى</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d ناخشا</item>
+        <item quantity="one">%1$d ناخشا</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">‏ %1$d ناخشا</item>
+        <item quantity="one">%1$d ناخشا</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d سېكۇنت</item>
+        <item quantity="one">%1$d سېكۇنت</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d ناخشا تاللاندى</item>
+        <item quantity="one">%1$d ناخشا تاللاندى</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">‏ %1$d ھۆججەتلەر مۇۋەپپەقىيەتلىك قۇلۇپلاندى ، سىز تارتما تىزىملىك —> شەخسىي ھۆججەت قىسقۇچتىن زىيارەت قىلالايسىز.</item>
+        <item quantity="one">%1$d ھۆججەتلەر مۇۋەپپەقىيەتلىك قۇلۇپلاندى ، سىز تارتما تىزىملىكى —> شەخسىي ھۆججەت قىسقۇچتىن زىيارەت قىلالايسىز.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">‏‏ %1$d دانە ھۆججەت قوشۇلدى. مەخپىي PIN نومۇرى بەلگىلىسىڭىز بولىدۇ.</item>
+        <item quantity="one">‏‏ %1$d دانە ھۆججەت قوشۇلدى. مەخپىي PIN نومۇرى بەلگىلىسىڭىز بولىدۇ.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">‏ %1$d ھۆججەت شەخسىي ھۆججەت قىسقۇچىڭىزغا مۇۋەپپەقىيەتلىك قۇلۇپلاندى.</item>
+        <item quantity="one">‏ %1$d ھۆججەت شەخسىي ھۆججەت قىسقۇچىڭىزغا مۇۋەپپەقىيەتلىك قۇلۇپلاندى.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">‏ %1$d ھۆججەت شەخسىي ھۆججەت قىسقۇچىڭىزغا مۇۋەپپەقىيەتلىك قۇلۇپلاندى.</item>
+        <item quantity="one">‏ %1$d ھۆججەت شەخسىي ھۆججەت قىسقۇچىڭىزغا مۇۋەپپەقىيەتلىك قۇلۇپلاندى.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">‏ %1$d دانە سىننى قولۇپتىن يېشەمسىز؟</item>
+        <item quantity="one">‏ %1$d دانە سىننى قولۇپتىن يېشەمسىز؟</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">سىنلار</item>
+        <item quantity="one">سىن</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d دانە سىن</item>
+        <item quantity="one">%1$d دانە سىن</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">بۇ سىن ئاشكارە ھۆججەت قىسقۇچقا يۆتكىلىدۇ.</item>
+        <item quantity="one">بۇ سىن ئاشكارە ھۆججەت قىسقۇچقا يۆتكىلىدۇ.</item>
+    </plurals>
+</resources>

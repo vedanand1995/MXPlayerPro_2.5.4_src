@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d bide txertatuta</item>
+        <item quantity="one">%1$d bidea txertatuta</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Jadanik badaude izen bera duten agiriak. Hurrengo agiriak berriekin ordeztuko dira.</item>
+        <item quantity="one">Jadanik badago izen bera duen agiri bat. Hurrengo agiria berriarekin ordeztuko da.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d egun</item>
+        <item quantity="one">%1$d egun</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d agiri</item>
+        <item quantity="one">%1$d agiri</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d agiritegi</item>
+        <item quantity="one">%1$d agiritegi</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ordu</item>
+        <item quantity="one">%1$d ordu</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d gai</item>
+        <item quantity="one">%1$d gai</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d multimedia</item>
+        <item quantity="one">%1$d multimedia</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minutu</item>
+        <item quantity="one">%1$d minutu</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d bideo</item>
+        <item quantity="one">%1$d bideo</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Zihur zaude bideo hauek kendu nahi dituzula?</item>
+        <item quantity="one">Zihur zaude bideo hau kentzea nahi duzula?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Hurrengo agiriak betirako ezabatuko dira.</item>
+        <item quantity="one">Hurrengo agiria betirako ezabatuko da.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Hurrengo gaiak betirako ezabatuko dira.</item>
+        <item quantity="one">Hurrengo gaia betirako ezabatuko da.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">agiri</item>
+        <item quantity="one">agiri</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">agiritegi</item>
+        <item quantity="one">agiritegi</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d ordu</item>
+        <item quantity="one">%1$d ordu</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d gai</item>
+        <item quantity="one">%1$d gai</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d gai kopiatuta.</item>
+        <item quantity="one">%1$d gai kopiatuta.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d gai mugituta.</item>
+        <item quantity="one">%1$d gai mugituta.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d min</item>
+        <item quantity="one">%1$d min</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d Agiriak zure Agiritegi Pribatuan blokeatuko dira eta zuk bakarrik izango duzu sarbidea bertara.</item>
+        <item quantity="one">%1$d Agiria zure Agiritegi Pribatuan blokeatuko da eta zuk bakarrik izango duzu sarbidea bertara.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d jakinarazpen berri</item>
+        <item quantity="one">%d jakinarazpen berri</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Gehitu irakur-zerrendara (%1$d bideo)</item>
+        <item quantity="one">Gehitu irakur-zerrendara (%1$d bideo)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Gehitu %1$d bideo irakur-zerrendara</item>
+        <item quantity="one">Gehitu %1$d bideo irakur-zerrendara</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d bideo hautaturik</item>
+        <item quantity="one">%1$d bideo hautaturik</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d seg</item>
+        <item quantity="one">%1$d seg</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d Agiriak ongi blokeatu dira. Bertara sartu zaitezke Kutxatila Menua → Agiritegi Pribatua.</item>
+        <item quantity="one">%1$d Agiria ongi blokeatu da. Bertara sartu zaitezke Kutxatila Menua → Agiritegi Pribatua.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d Agiriak ongi blokeatu dira zure Agiritegi Pribatuan.</item>
+        <item quantity="one">%1$d Agiria ongi blokeatu da zure Agiritegi Pribatuan.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d Agiriak ongi berreskuratu dira zure Agiritegi Pribatuatik.</item>
+        <item quantity="one">%1$d Agiria ongi berreskuratu da zure Agiritegi Pribatuatik.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Desblokeatu %1$d bideoak?</item>
+        <item quantity="one">Desblokeatu %1$d bideoa?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">bideo</item>
+        <item quantity="one">bideo</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d bideo</item>
+        <item quantity="one">%1$d bideo</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Bideoak Publikora mugituko dira.</item>
+        <item quantity="one">Bideoa Publikora mugituko da.</item>
+    </plurals>
+</resources>

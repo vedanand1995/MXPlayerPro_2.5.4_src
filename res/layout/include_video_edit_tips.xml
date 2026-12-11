@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@color/video_edit_frame_shadow_color"
+    android:paddingBottom="@dimen/dp93"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@id/video_edit_tips_bg"
+        android:background="@drawable/bg_video_edit_tips"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp12"
+        android:layout_marginStart="@dimen/dp16"
+        android:layout_marginEnd="@dimen/dp16"
+        app:layout_constraintBottom_toTopOf="@id/edit_tips_left"
+        app:layout_constraintStart_toStartOf="parent">
+        <TextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/video_edit_tips_color"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp12"
+            android:layout_marginBottom="@dimen/dp12"
+            android:text="@string/video_edit_tips_text"
+            android:layout_weight="1.0"
+            android:lineSpacingExtra="@dimen/sp4"
+            android:fontFamily="@font/font_muli"
+            android:layout_marginStart="@dimen/dp16" />
+        <TextView
+            android:textSize="@dimen/sp16"
+            android:textStyle="normal"
+            android:textColor="@color/video_edit_select_time_color"
+            android:gravity="center"
+            android:layout_width="@dimen/dp64"
+            android:layout_height="wrap_content"
+            android:text="@string/video_edit_got_it"
+            android:lineSpacingExtra="@dimen/sp4"
+            android:fontFamily="@font/font_muli_extrabold"
+            android:layout_marginStart="@dimen/dp12"
+            android:layout_marginEnd="@dimen/dp12" />
+    </LinearLayout>
+    <ImageView
+        android:id="@id/edit_tips_left"
+        android:layout_width="@dimen/dp12"
+        android:layout_height="@dimen/dp48"
+        android:src="@drawable/editor_slide_left"
+        android:layout_marginStart="@dimen/dp24"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+    <ImageView
+        android:id="@id/edit_tips_right"
+        android:layout_width="@dimen/dp12"
+        android:layout_height="@dimen/dp48"
+        android:src="@drawable/editor_slide_right"
+        android:layout_marginEnd="@dimen/dp24"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

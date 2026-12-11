@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Tukaj že obstajajo datoteke z enakimi imeni. Sledeče datoteke bodo prepisane z novejšimi.</item>
+        <item quantity="one">Tukaj že obstaja datoteka z enakim imenom. Sledeča datoteka bo nadomeščena z novejšo.</item>
+        <item quantity="two">Tukaj že obstajata datoteki z enakimi imeni. Sledeči datoteki bosta prepisani z novejšima.</item>
+        <item quantity="few">Tukaj že obstaja nekaj datotek z enakimi imeni. Slednje datoteke bodo nadomeščene z novejšimi.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dni</item>
+        <item quantity="one">%1$d dan</item>
+        <item quantity="two">%1$d dni</item>
+        <item quantity="few">%1$d dni</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d datoteke</item>
+        <item quantity="one">%1$d datoteke</item>
+        <item quantity="two">%1$d datoteke</item>
+        <item quantity="few">%1$d datoteke</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d map</item>
+        <item quantity="one">%1$d mapo</item>
+        <item quantity="two">%1$d mapo</item>
+        <item quantity="few">%1$d mapo</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ur</item>
+        <item quantity="one">%1$d ur</item>
+        <item quantity="two">%1$d ur</item>
+        <item quantity="few">%1$d ur</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d element</item>
+        <item quantity="one">%1$d element</item>
+        <item quantity="two">%1$d element</item>
+        <item quantity="few">%1$d element</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d medijev</item>
+        <item quantity="one">%1$d medijev</item>
+        <item quantity="two">%1$d medijev</item>
+        <item quantity="few">%1$d medijev</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minut</item>
+        <item quantity="one">%1$d minut</item>
+        <item quantity="two">%1$d minut</item>
+        <item quantity="few">%1$d minute</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+        <item quantity="two">%1$d video</item>
+        <item quantity="few">%1$d video</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Naslednji elementi bodo trajno izbrisani.</item>
+        <item quantity="one">Naslednji element bo trajno izbrisan.</item>
+        <item quantity="two">Naslednja elementa bosta trajno izbrisana.</item>
+        <item quantity="few">Naslednji elementi bodo trajno izbrisani.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Naslednji elementi bodo trajno izbrisani.</item>
+        <item quantity="one">Naslednji element bo trajno izbrisan.</item>
+        <item quantity="two">Naslednja elementa bosta trajno izbrisana.</item>
+        <item quantity="few">Naslednji elementi bodo trajno izbrisani.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">Datoteke</item>
+        <item quantity="one">Datoteka</item>
+        <item quantity="two">Datoteki</item>
+        <item quantity="few">Datoteke</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">Mape</item>
+        <item quantity="one">Mapa</item>
+        <item quantity="two">Mapi</item>
+        <item quantity="few">Mape</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d novih obvestil</item>
+        <item quantity="one">%d novo obvestilo</item>
+        <item quantity="two">%d novi obvestili</item>
+        <item quantity="few">%d nova obvestila</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Odkleni %1$d videoposnetke?</item>
+        <item quantity="one">Odkleni %1$d videoposnetek?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">videi</item>
+        <item quantity="one">video</item>
+        <item quantity="two">videa</item>
+        <item quantity="few">videi</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Videoposnetki bodo premaknjeni v Javno.</item>
+        <item quantity="one">Videoposnetek bo premaknjen v Javno.</item>
+    </plurals>
+</resources>

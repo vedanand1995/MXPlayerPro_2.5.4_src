@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d (na) track ang siningit</item>
+        <item quantity="one">%1$d track ang siningit</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Mayroon nang mga file na may parehong pangalan. Ang mga sumusunod na file ay mapapalitan na ng mga bagong file.</item>
+        <item quantity="one">Mayroon nang file na may parehong pangalan. Ang susunod na file ay mapapalitan nitong bagong file.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d mga araw</item>
+        <item quantity="one">%1$d araw</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d mga file</item>
+        <item quantity="one">%1$d file</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d mga folder</item>
+        <item quantity="one">%1$d folder</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d mga oras</item>
+        <item quantity="one">%1$d oras</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d mga aytem</item>
+        <item quantity="one">%1$d aytem</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d mga media</item>
+        <item quantity="one">%1$d media</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d mga minuto</item>
+        <item quantity="one">%1$d minuto</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d mga bidyo</item>
+        <item quantity="one">%1$d bidyo</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Sigurado po ba kayong buburahin niyo po ang mga Video na ito?</item>
+        <item quantity="one">Sigurado po ba kayong buburahin niyo po ang Video na ito?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Ang sumusunod na mga file ay permanenteng mabubura.</item>
+        <item quantity="one">Ang susunod na file ay permanenteng mabubura.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Ang sumusunod na mga item ay permanenteng mabubura.</item>
+        <item quantity="one">Ang sumusunod na item ay permanenteng mabubura.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">mga file</item>
+        <item quantity="one">file</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">mga folder</item>
+        <item quantity="one">folder</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d (na) oras</item>
+        <item quantity="one">%1$d oras</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d (na) item</item>
+        <item quantity="one">%1$d item</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d (na) Item ang Kinopya.</item>
+        <item quantity="one">%1$d Item ang Kinopya.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d (na) Item ang Nilipat.</item>
+        <item quantity="one">%1$d Item ang Nilipat.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d (na) min</item>
+        <item quantity="one">%1$d min</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">Ila-lock po ang %1$d (na) file sa inyong Pribadong Folder at kayo lang po ang makaka-access nito.</item>
+        <item quantity="one">Ila-lock po ang %1$d file sa inyong Pribadong Folder at kayo lang po ang makaka-access nito.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d na bagong notification</item>
+        <item quantity="one">%d bagong notification</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Idagdag sa Playlist (%1$d (na) video)</item>
+        <item quantity="one">Idagdag sa Playlist (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Idagdag ang %1$d (na) Video sa Playlist</item>
+        <item quantity="one">Idagdag ang %1$d Video sa Playlist</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d (na) video ang napili</item>
+        <item quantity="one">%1$d video ang napili</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d (na) seg</item>
+        <item quantity="one">%1$d seg</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">Na-lock na po ang %1$d (na) file. Maa-access niyo po ito sa Drawer Menu → Pribadong Folder.</item>
+        <item quantity="one">Na-lock na po ang %1$d file. Maa-access niyo po ito sa Drawer Menu → Pribadong Folder.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">Na-lock na po ang %1$d (na) file sa inyong Pribadong Folder.</item>
+        <item quantity="one">Na-lock na po ang %1$d file sa inyong Pribadong Folder.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">Narekober po ang %1$d (na) file mula sa inyong Pribadong Folder.</item>
+        <item quantity="one">Narekober po ang %1$d file mula sa inyong Pribadong Folder.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">I-unlock ang %1$d (na) video?</item>
+        <item quantity="one">I-unlock ang %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">mga bidyo</item>
+        <item quantity="one">bidyo</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d (na) video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Ililipat po sa Publiko ang mga video.</item>
+        <item quantity="one">Ililipat po sa Publiko ang video.</item>
+    </plurals>
+</resources>

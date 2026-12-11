@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:id="@id/player_controls"
+    android:layout_width="116.0dip"
+    android:layout_height="42.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/player_controls_view"
+        android:layout_width="116.0dip"
+        android:layout_height="fill_parent">
+        <ImageView
+            android:id="@id/servicePlayPrev"
+            android:background="@drawable/bg_list_press_dark"
+            android:layout_width="32.0dip"
+            android:layout_height="32.0dip"
+            android:layout_marginTop="-4.0dip"
+            android:layout_marginBottom="6.0dip"
+            android:src="@drawable/ic_skip_previous_popwindow"
+            android:contentDescription="@string/previous_video" />
+        <ImageView
+            android:id="@id/servicePlayPause"
+            android:background="@drawable/bg_list_press_dark"
+            android:layout_width="32.0dip"
+            android:layout_height="32.0dip"
+            android:layout_marginLeft="10.0dip"
+            android:layout_marginTop="-4.0dip"
+            android:layout_marginRight="10.0dip"
+            android:layout_marginBottom="6.0dip"
+            android:src="@drawable/ic_pause_popwindow"
+            android:adjustViewBounds="false"
+            android:contentDescription="@string/pause_play_video" />
+        <ImageView
+            android:id="@id/servicePlayNext"
+            android:background="@drawable/bg_list_press_dark"
+            android:layout_width="32.0dip"
+            android:layout_height="32.0dip"
+            android:layout_marginTop="-4.0dip"
+            android:layout_marginBottom="6.0dip"
+            android:src="@drawable/ic_skip_next_popwindow"
+            android:contentDescription="@string/next_video" />
+    </LinearLayout>
+</LinearLayout>

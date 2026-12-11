@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Det er allerede filer med samme navn. De nye filene vil erstatte de gamle.</item>
+        <item quantity="one">Det er allerede en fil med samme navn. Den nye filen vil erstatte den gamle.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Er du sikker på at du ville slette disse gjenstandene?</item>
+        <item quantity="one">Er du sikker på at du vil slette</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dager</item>
+        <item quantity="one">%1$d dag</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d filer</item>
+        <item quantity="one">%1$d fil</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d mapper</item>
+        <item quantity="one">%1$d mappe</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d timer</item>
+        <item quantity="one">%1$d time</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d gjenstander selektert</item>
+        <item quantity="one">%1$d gjenstand selektert</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d elementer</item>
+        <item quantity="one">%1$d element</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d media</item>
+        <item quantity="one">%1$d media</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minutt</item>
+        <item quantity="one">%1$d minutt</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d videoer</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Følgende filer vil bli permanent slettet.</item>
+        <item quantity="one">Følgende fil vil bli permanent slettet.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Følgende punkter vil bli permanent slettet.</item>
+        <item quantity="one">Følgende punkt vil bli permanent slettet.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">filer</item>
+        <item quantity="one">fil</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">mapper</item>
+        <item quantity="one">mappe</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">videoer</item>
+        <item quantity="one">video</item>
+    </plurals>
+</resources>

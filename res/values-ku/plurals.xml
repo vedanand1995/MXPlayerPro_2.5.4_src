@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">فایلێک هەیە بەهەمان ناو، کە لەوانەیە ئەم فایلانە بگۆڕێن لەگەڵ نوێیەکاندا</item>
+        <item quantity="one">فایلێک هەیە بەهەمان ناو، کە لەوانەیە ئەم فایلانە بگۆڕێن لەگەڵ نوێیەکاندا.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d ڕۆژ</item>
+        <item quantity="one">%1$d ڕۆژ</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d فایل</item>
+        <item quantity="one">%1$d فایل</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d فۆڵدەر</item>
+        <item quantity="one">%1$d فۆڵدەر</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d کاتژمێر</item>
+        <item quantity="one">%1$d کاتژمێر</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d فایل</item>
+        <item quantity="one">%1$d فایل</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d میدیا</item>
+        <item quantity="one">%1$d میدیا</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d خولەک</item>
+        <item quantity="one">%1$d خولەک</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d ڤیدیۆ</item>
+        <item quantity="one">%1$d ڤیدیۆ</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">ئەم فایلە بەتەواوەتی ئەسڕێتەوە.</item>
+        <item quantity="one">ئەم فایلە بەتەواوەتی ئەسڕێتەوە.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">ئەم فایلە بەتەواوەتی ئەسڕێتەوە.</item>
+        <item quantity="one">ئەم فایلە بەتەواوەتی ئەسڕێتەوە.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">فایل</item>
+        <item quantity="one">فایل</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">فۆڵدەر</item>
+        <item quantity="one">فۆڵدەر</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d کاتژمێر</item>
+        <item quantity="one">%1$d کاتژمێر</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d دانە</item>
+        <item quantity="one">%1$d دانە</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d دانە کۆپیکران.</item>
+        <item quantity="one">%1$d دانە کۆپیکرا.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d دانە گوازرانەوە.</item>
+        <item quantity="one">%1$d دانە گوازرایەوە.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d خولەک</item>
+        <item quantity="one">%1$d خولەک</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d چرکە</item>
+        <item quantity="one">%1$d چرکە</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">ڤیدیۆ</item>
+        <item quantity="one">ڤیدیۆ</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d ڤیدیۆ</item>
+        <item quantity="one">%1$d ڤیدیۆ</item>
+    </plurals>
+</resources>

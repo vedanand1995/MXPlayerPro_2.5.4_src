@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mxtech.widget.VerticalSeekBarImpl
+    android:id="@id/seek_bar"
+    android:layout_width="0.0dip"
+    android:layout_height="0.0dip"
+    android:splitTrack="false"
+    app:dot_color="@color/color_accent_light"
+    app:dot_size="@dimen/dp4"
+    app:seekBarRotation="CW270"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" />

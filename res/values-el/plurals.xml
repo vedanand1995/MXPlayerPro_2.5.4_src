@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d κομμάτια προστέθηκαν στην ουρά</item>
+        <item quantity="one">Ένα κομμάτι προστέθηκε στην ουρά</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Υπάρχουν ήδη αρχεία με τα ίδια ονόματα. Τα ακόλουθα αρχεία θα αντικατασταθούν από τα νέα.</item>
+        <item quantity="one">Υπάρχει ήδη αρχείο με το ίδιο όνομα. Το ακόλουθο αρχείο θα αντικατασταθεί από το νέο.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d ημέρες</item>
+        <item quantity="one">%1$d ημέρα</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d αρχεία</item>
+        <item quantity="one">%1$d αρχείο</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d φάκελοι</item>
+        <item quantity="one">%1$d φάκελος</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ώρες</item>
+        <item quantity="one">%1$d ώρα</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d στοιχεία</item>
+        <item quantity="one">%1$d στοιχείο</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d μέσα</item>
+        <item quantity="one">%1$d μέσο</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d λεπτά</item>
+        <item quantity="one">%1$d λεπτό</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d βίντεο</item>
+        <item quantity="one">%1$d βίντεο</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Θέλετε, πράγματι, να αφαιρέσετε αυτά τα βίντεο;</item>
+        <item quantity="one">Θέλετε, πράγματι, να αφαιρέσετε αυτό το βίντεο;</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Τα παρακάτω αρχεία θα διαγραφούν μόνιμα.</item>
+        <item quantity="one">Το παρακάτω αρχείο θα διαγραφεί οριστικά</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Τα παρακάτω αντικείμενα θα διαγραφούν μόνιμα.</item>
+        <item quantity="one">Το παρακάτω στοιχείο θα διαγραφεί οριστικά</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">αρχεία</item>
+        <item quantity="one">αρχείο</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">φάκελοι</item>
+        <item quantity="one">φάκελος</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d ώρες</item>
+        <item quantity="one">%1$d ώρα</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d στοιχεία</item>
+        <item quantity="one">%1$d στοιχείο</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d στοιχεία αντιγράφηκαν</item>
+        <item quantity="one">Ένα στοιχείο αντιγράφηκε</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d στοιχεία μετακινήθηκαν</item>
+        <item quantity="one">Ένα στοιχείο μετακινήθηκε</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d λεπτά</item>
+        <item quantity="one">%1$d λεπτό</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">"Αυτά τα αρχεία θα μεταφερθούν στον Ιδιωτικό σας φάκελο 
+και μόνο εσείς θα μπορείτε να τα δείτε"</item>
+        <item quantity="one">"Αυτό το αρχείο θα μεταφερθεί στον Ιδιωτικό σας φάκελο 
+και μόνο εσείς θα μπορείτε να το δείτε"</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d νέες ειδοποιήσεις</item>
+        <item quantity="one">%d νέα ειδοποίηση</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Προσθήκη στη λίστα (%1$d βίντεο)</item>
+        <item quantity="one">Προσθήκη στη λίστα (ένα βίντεο)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Προσθήκη %1$d βίντεο στη λίστα</item>
+        <item quantity="one">Προσθήκη ενός βίντεο στη λίστα</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">Έχετε επιλέξει %1$d βίντεο</item>
+        <item quantity="one">Έχετε επιλέξει ένα βίντεο</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d δευτερόλεπτα</item>
+        <item quantity="one">%1$d δευτερόλεπτο</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">"Τα αρχεία μεταφέρθηκαν στον Ιδιωτικό σας φάκελο. 
+Αν θέλετε να τα δείτε, 
+μεταβείτε στο Μενού > Ιδιωτικός φάκελος."</item>
+        <item quantity="one">"Το αρχείο μεταφέρθηκε στον Ιδιωτικό σας φάκελο. 
+Αν θέλετε να το δείτε, 
+μεταβείτε στο Μενού > Ιδιωτικός φάκελος."</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">Τα αρχεία μεταφέρθηκαν στον Ιδιωτικό σας φάκελο</item>
+        <item quantity="one">Το αρχείο μεταφέρθηκε στον Ιδιωτικό σας φάκελο</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">Τα βίντεο μεταφέρθηκαν στον φάκελο που ανήκαν αρχικά</item>
+        <item quantity="one">Το βίντεο μεταφέρθηκε στον φάκελο που ανήκε αρχικά</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Θέλετε να επαναφέρετε αυτά τα βίντεο στον αρχικό τους φάκελο;</item>
+        <item quantity="one">Θέλετε να επαναφέρετε αυτό το βίντεο στον αρχικό του φάκελο;</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">βίντεο</item>
+        <item quantity="one">βίντεο</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d βίντεο</item>
+        <item quantity="one">%1$d βίντεο</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Τα βίντεο θα μεταφερθούν πίσω στον φάκελο που ανήκαν αρχικά</item>
+        <item quantity="one">Το βίντεο θα μεταφερθεί στον φάκελο που ανήκε αρχικά</item>
+    </plurals>
+</resources>

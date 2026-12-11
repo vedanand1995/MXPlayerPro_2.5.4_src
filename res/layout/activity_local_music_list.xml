@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@id/app_bar_layout"
+        android:background="?mxToolbarBg"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:elevation="0.0dip"
+        app:layout_constraintTop_toTopOf="parent">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@id/toolbar"
+            android:paddingLeft="0.0dip"
+            android:paddingRight="0.0dip"
+            android:paddingBottom="0.0dip"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp56_un_sw"
+            android:contentInsetStart="0.0dip"
+            android:contentInsetLeft="0.0dip"
+            app:contentInsetLeft="0.0dip"
+            app:contentInsetStart="0.0dip">
+            <include
+                layout="@layout/local_music_toolbar_view" />
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <FrameLayout
+        android:id="@id/indicator_container"
+        android:background="?mxToolbarBg"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/app_bar_layout">
+        <net.lucode.hackware.magicindicator.MagicIndicator
+            android:id="@id/magic_indicator"
+            android:background="@drawable/mxskin__bg_local_music_tab__light"
+            android:paddingLeft="@dimen/dp4"
+            android:paddingRight="@dimen/dp4"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp38"
+            app:mxSkin="background" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/cl_action_mode"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp38"
+        app:layout_constraintTop_toBottomOf="@id/indicator_container">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/iv_back"
+            android:layout_width="@dimen/dp24"
+            android:layout_height="@dimen/dp24"
+            android:layout_marginLeft="@dimen/dp16"
+            android:layout_marginTop="@dimen/dp12"
+            android:layout_marginBottom="@dimen/dp12"
+            android:src="@drawable/mxskin__ic_close__light"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/tv_title"
+            app:layout_constraintTop_toTopOf="parent"
+            app:mxSkin="tint"
+            app:tint="@color/mxskin__gaana_detail_song_name_text_color__light" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp18"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__gaana_detail_song_name_text_color__light"
+            android:ellipsize="end"
+            android:gravity="left"
+            android:id="@id/tv_title"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp20"
+            android:layout_marginRight="@dimen/dp20"
+            android:text="@string/select_song_to_add"
+            android:singleLine="true"
+            android:fontFamily="@font/font_muli_semibold"
+            android:letterSpacing="0.02"
+            app:layout_constraintBottom_toBottomOf="@id/iv_back"
+            app:layout_constraintLeft_toRightOf="@id/iv_back"
+            app:layout_constraintRight_toLeftOf="@id/cb_all"
+            app:layout_constraintTop_toTopOf="@id/iv_back"
+            app:mxSkin="textColor" />
+        <CheckBox
+            android:id="@id/cb_all"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp16"
+            android:button="@drawable/mxskin__check_box_black__light"
+            app:layout_constraintBottom_toBottomOf="@id/iv_back"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/iv_back"
+            app:mxSkin="button" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View
+        android:layout_gravity="bottom"
+        android:background="@color/mxskin__local_music_tab_divider__light"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp1"
+        app:layout_constraintTop_toBottomOf="@id/cl_action_mode"
+        app:mxSkin="background" />
+    <com.mxtech.music.view.ScrollViewPager
+        android:id="@id/view_pager"
+        android:background="@color/mxskin__local_music_bg_color__light"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        android:layout_marginTop="@dimen/dp1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cl_action_mode"
+        app:mxSkin="background" />
+    <FrameLayout
+        android:id="@id/ad_link_container"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp16"
+        android:layout_marginEnd="@dimen/dp12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

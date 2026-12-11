@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Soubory se stejným názvem již existují. Následující soubory budou nahrazeny novými.</item>
+        <item quantity="one">Soubor se stejným názvem již existuje. Následující soubor bude nahrazen novým.</item>
+        <item quantity="few">Soubory se stejným názvem již existují. Následující soubory budou nahrazeny novými.</item>
+        <item quantity="many">Soubory se stejným názvem již existují. Následující soubory budou nahrazeny novými.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dnů</item>
+        <item quantity="one">%1$d den</item>
+        <item quantity="few">%1$d dny</item>
+        <item quantity="many">%1$d dnů</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d souborů</item>
+        <item quantity="one">%1$d soubor</item>
+        <item quantity="few">%1$d soubory</item>
+        <item quantity="many">%1$d souborů</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d složek</item>
+        <item quantity="one">%1$d složka</item>
+        <item quantity="few">%1$d složky</item>
+        <item quantity="many">%1$d složek</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d hodin</item>
+        <item quantity="one">%1$d hodina</item>
+        <item quantity="few">%1$d hodiny</item>
+        <item quantity="many">%1$d hodin</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d položek vybráno</item>
+        <item quantity="one">%1$d položka vybrána</item>
+        <item quantity="few">%1$d položek vybráno</item>
+        <item quantity="many">%1$d položek vybráno</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d položek</item>
+        <item quantity="one">%1$d položka</item>
+        <item quantity="few">%1$d položky</item>
+        <item quantity="many">%1$d položek</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d médií</item>
+        <item quantity="one">%1$d médium</item>
+        <item quantity="few">%1$d média</item>
+        <item quantity="many">%1$d médií</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minut</item>
+        <item quantity="one">%1$d minuta</item>
+        <item quantity="few">%1$d minuty</item>
+        <item quantity="many">%1$d minut</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d videí</item>
+        <item quantity="one">%1$d video</item>
+        <item quantity="few">%1$d videa</item>
+        <item quantity="many">%1$d videí</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Určitě chcete tato videa odstranit?</item>
+        <item quantity="one">Určitě chcete to video odstranit?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Následující soubory budou trvale odstraněny.</item>
+        <item quantity="one">Následující soubor bude trvale odstraněn.</item>
+        <item quantity="few">Následující soubory budou trvale odstraněny.</item>
+        <item quantity="many">Následující soubory budou trvale odstraněny.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Následující položky budou trvale odstraněny.</item>
+        <item quantity="one">Následující položka bude trvale odstraněna.</item>
+        <item quantity="few">Následující položky budou trvale odstraněny.</item>
+        <item quantity="many">Následující položky budou trvale odstraněny.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">souborů</item>
+        <item quantity="one">soubor</item>
+        <item quantity="few">soubory</item>
+        <item quantity="many">souborů</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">složek</item>
+        <item quantity="one">složka</item>
+        <item quantity="few">složky</item>
+        <item quantity="many">složek</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d hodin</item>
+        <item quantity="one">%1$d hr</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d položek</item>
+        <item quantity="one">%1$d položka</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d položek zkopírováno.</item>
+        <item quantity="one">%1$d položka zkopírována.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d \"položky přesunuty\".</item>
+        <item quantity="one">%1$d \"položka přesunuta\".</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d minut</item>
+        <item quantity="one">%1$d minuta</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d File will be locked in your Private Folder and be accessible only by you.</item>
+        <item quantity="one">%1$d File will be locked in your Private Folder and be accessible only by you.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nových oznámení</item>
+        <item quantity="one">%d nové oznámení</item>
+        <item quantity="few">%d nová oznámení</item>
+        <item quantity="many">%d nového oznámení</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Přidat do playlistu(%1$d videí)</item>
+        <item quantity="one">Přidat do playlistu(%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Přidat %1$d videí do playlistu</item>
+        <item quantity="one">Přidat %1$d video do playlistu</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d videa vybrána</item>
+        <item quantity="one">%1$d video vybráno</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d sekund</item>
+        <item quantity="one">%1$d sekunda</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d Files successfully locked. You could access from Drawer Menu → Private Folder.</item>
+        <item quantity="one">%1$d File successfully locked. You could access from Drawer Menu → Private Folder.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d Files successfully locked in your Private Folder.</item>
+        <item quantity="one">%1$d File successfully locked in your Private Folder.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d Files successfully recovered from your Private Folder.</item>
+        <item quantity="one">%1$d File successfully recovered from your Private Folder.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Unlock %1$d videos?</item>
+        <item quantity="one">Odemknout %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">videí</item>
+        <item quantity="one">video</item>
+        <item quantity="few">videa</item>
+        <item quantity="many">videí</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d videa</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Video bude přemístěno do Veřejné složky.</item>
+        <item quantity="one">Video bude přesunuto do složky Public.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,53 @@
+.class public final Landroidx/appcompat/widget/SearchView$c;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/appcompat/widget/SearchView;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic d:Landroidx/appcompat/widget/SearchView;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/appcompat/widget/SearchView;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Landroidx/appcompat/widget/SearchView$c;->d:Landroidx/appcompat/widget/SearchView;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    iget-object v0, p0, Landroidx/appcompat/widget/SearchView$c;->d:Landroidx/appcompat/widget/SearchView;
+
+    iget-object v0, v0, Landroidx/appcompat/widget/SearchView;->g0:LGo;
+
+    instance-of v1, v0, Llu0;
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, LGo;->b(Landroid/database/Cursor;)V
+
+    :cond_0
+    return-void
+.end method

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider
+    android:minWidth="@dimen/dp180"
+    android:minHeight="@dimen/dp110"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/widget_music_player_square_big_short"
+    android:previewImage="@drawable/img_music_widget_square_big"
+    android:resizeMode="none"
+    android:minResizeWidth="@dimen/dp180"
+    android:minResizeHeight="@dimen/dp110"
+    android:initialKeyguardLayout="@layout/widget_music_player_square_big_short"
+    android:widgetCategory="home_screen"
+    android:targetCellWidth="3"
+    android:targetCellHeight="2"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@color/mxskin__ffffff_161a1e__light"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_header"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp250"
+        android:src="@drawable/bg_cloud_drive_header"
+        android:scaleType="centerCrop"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.Toolbar
+        android:theme="?actionBarTheme"
+        android:gravity="center_vertical"
+        android:id="@id/toolbar"
+        android:background="#003c8cf0"
+        android:layout_width="fill_parent"
+        android:layout_height="?actionBarSize"
+        app:contentInsetStartWithNavigation="0.0dip"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navigationIcon="@drawable/ic_back"
+        style="?actionModeStyle">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp18"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            android:ellipsize="end"
+            android:id="@id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/drive_cloud_drive"
+            android:maxLines="1"
+            android:includeFontPadding="false"
+            android:layout_marginEnd="@dimen/dp50"
+            app:fontFamily="@font/font_muli_semibold" />
+    </androidx.appcompat.widget.Toolbar>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp18"
+        android:textColor="@color/mxskin__private_set_up_title_color__light"
+        android:id="@id/tv_step_title"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp24"
+        android:text="@string/drive_empty_step_title"
+        android:lineSpacingExtra="@dimen/sp4"
+        android:fontFamily="@font/font_muli_semibold"
+        android:layout_marginStart="@dimen/dp36"
+        android:layout_marginEnd="@dimen/dp36"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_header"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textColor="@color/mxskin__private_subtitle_color__light"
+        android:id="@id/tv_step_msg"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp16"
+        android:text="@string/drive_empty_step_msg"
+        android:lineSpacingExtra="@dimen/sp6"
+        android:fontFamily="@font/font_muli"
+        app:layout_constraintEnd_toEndOf="@id/tv_step_title"
+        app:layout_constraintStart_toStartOf="@id/tv_step_title"
+        app:layout_constraintTop_toBottomOf="@id/tv_step_title"
+        app:mxSkin="textColor" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/btn_add"
+        android:background="@drawable/btn_blue_solid_round_2"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp36"
+        android:layout_marginTop="@dimen/dp24"
+        android:paddingStart="@dimen/dp16"
+        android:paddingEnd="@dimen/dp16"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_step_msg">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="center_vertical"
+            android:layout_width="@dimen/dp20"
+            android:layout_height="@dimen/dp20"
+            android:src="@drawable/ic_add_cloud_drive"
+            app:tint="@color/white" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            android:layout_gravity="center_vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/drive_empty_add"
+            android:fontFamily="@font/font_muli_semibold"
+            android:layout_marginStart="@dimen/dp6" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

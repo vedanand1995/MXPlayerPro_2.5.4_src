@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/root_view"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.mxtech.videoplayer.mxtransfer.ui.view.photoview.HackyViewPager
+        android:id="@id/viewpager"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <LinearLayout
+        android:id="@id/top_bar"
+        android:background="@drawable/bg_image_preview_top_bar"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/iv_back"
+            android:padding="@dimen/dp13"
+            android:layout_width="@dimen/dp50"
+            android:layout_height="@dimen/dp50"
+            android:src="@drawable/ic_back" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/action_layout"
+        android:background="#99000000"
+        android:visibility="visible"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp68"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:mxSkin="background">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@id/action_properties"
+                android:layout_width="@dimen/dp72"
+                android:layout_height="fill_parent"
+                android:layout_marginEnd="@dimen/dp8"
+                app:layout_constraintEnd_toStartOf="@id/action_delete"
+                app:layout_constraintStart_toStartOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_gravity="center_horizontal"
+                    android:id="@id/iv_action_properties"
+                    android:layout_width="@dimen/dp24"
+                    android:layout_height="@dimen/dp24"
+                    android:layout_marginTop="@dimen/dp13"
+                    android:src="@drawable/ic_action_properties"
+                    app:tint="@color/white" />
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:textSize="@dimen/sp11"
+                    android:textStyle="normal"
+                    android:textColor="@color/white"
+                    android:layout_gravity="center_horizontal"
+                    android:id="@id/tv_action_properties"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp5"
+                    android:text="@string/properties"
+                    android:fontFamily="@font/font_muli" />
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@id/action_share"
+                android:layout_width="@dimen/dp72"
+                android:layout_height="fill_parent"
+                android:layout_marginEnd="@dimen/dp8"
+                app:layout_constraintEnd_toStartOf="@id/action_delete"
+                app:layout_constraintStart_toStartOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_gravity="center_horizontal"
+                    android:id="@id/iv_action_share"
+                    android:layout_width="@dimen/dp24"
+                    android:layout_height="@dimen/dp24"
+                    android:layout_marginTop="@dimen/dp13"
+                    android:src="@drawable/ic_more_share_offline"
+                    app:tint="@color/white" />
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:textSize="@dimen/sp11"
+                    android:textStyle="normal"
+                    android:textColor="@color/white"
+                    android:layout_gravity="center_horizontal"
+                    android:id="@id/tv_action_share"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp5"
+                    android:text="@string/file_transfer"
+                    android:fontFamily="@font/font_muli" />
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@id/action_delete"
+                android:layout_width="@dimen/dp72"
+                android:layout_height="fill_parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/action_share">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_gravity="center_horizontal"
+                    android:id="@id/iv_action_delete"
+                    android:layout_width="@dimen/dp24"
+                    android:layout_height="@dimen/dp24"
+                    android:layout_marginTop="@dimen/dp13"
+                    android:src="@drawable/ic_more_delete"
+                    app:tint="@color/white" />
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:textSize="@dimen/sp11"
+                    android:textStyle="normal"
+                    android:textColor="@color/white"
+                    android:layout_gravity="center_horizontal"
+                    android:id="@id/tv_action_delete"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp5"
+                    android:text="@string/menu_delete"
+                    android:fontFamily="@font/font_muli" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="@color/mxskin__transfer_file_item_background__light"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__qrcode_tip__light"
+        android:id="@id/tv1"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp20"
+        android:text="@string/transfer_page_quit_dialog_message"
+        android:lineSpacingExtra="4.0sp"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp20"
+        android:layout_marginEnd="@dimen/dp20"
+        app:mxSkin="textColor" />
+    <TextView
+        android:textSize="@dimen/sp16"
+        android:textColor="@color/mxskin__smb_dialog_connect__light"
+        android:id="@id/stay_tv"
+        android:padding="@dimen/dp10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp25"
+        android:layout_marginBottom="@dimen/dp16"
+        android:text="@string/transfer_page_quit_dialog_stay"
+        android:layout_below="@id/tv1"
+        android:fontFamily="@font/font_muli_extrabold"
+        android:layout_marginEnd="@dimen/dp12"
+        android:layout_alignParentEnd="true"
+        android:letterSpacing="0.04"
+        app:mxSkin="textColor" />
+    <TextView
+        android:textSize="@dimen/sp16"
+        android:textColor="@color/mxskin__smb_dialog_cancel__light"
+        android:id="@id/quit_tv"
+        android:padding="@dimen/dp10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/transfer_page_quit_dialog_quit"
+        android:layout_alignTop="@id/stay_tv"
+        android:layout_alignBottom="@id/stay_tv"
+        android:fontFamily="@font/font_muli_extrabold"
+        android:layout_marginEnd="@dimen/dp8"
+        android:layout_toStartOf="@id/stay_tv"
+        android:letterSpacing="0.04"
+        app:mxSkin="textColor" />
+</RelativeLayout>

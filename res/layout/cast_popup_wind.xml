@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    android:id="@id/clear_btn"
+    android:background="@color/mxskin__cast_add_queue_background__light"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:minWidth="@dimen/dp180"
+    android:minHeight="@dimen/dp48"
+    android:layout_centerVertical="true"
+    app:cardCornerRadius="@dimen/dp4"
+    app:cardElevation="@dimen/dp2"
+    app:cardMaxElevation="@dimen/dp2"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp15"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__cast_queue_remove_text__light"
+        android:layout_gravity="center"
+        android:id="@id/text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cast_clear_queue"
+        android:fontFamily="@font/font_muli"
+        app:mxSkin="textColor" />
+</androidx.cardview.widget.CardView>

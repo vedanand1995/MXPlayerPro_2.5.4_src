@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid
+        android:color="#133c8cf0" />
+    <corners
+        android:topLeftRadius="@dimen/dp4"
+        android:topRightRadius="0.0dip"
+        android:bottomLeftRadius="@dimen/dp4"
+        android:bottomRightRadius="0.0dip" />
+    <stroke
+        android:width="@dimen/dp1"
+        android:color="@color/options_menu_sort_layout_selected" />
+</shape>

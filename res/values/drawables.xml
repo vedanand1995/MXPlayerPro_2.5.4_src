@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="ic_action_options">@drawable/ic_view_options_menu</item>
+    <item type="drawable" name="ic_action_options_online">@drawable/ic_view_options_menu_online_white</item>
+    <item type="drawable" name="ic_action_play">@drawable/ic_play_arrow_white_24dp</item>
+    <item type="drawable" name="ic_action_refresh">@drawable/ic_refresh_white_24dp</item>
+    <item type="drawable" name="ic_action_search">@drawable/icon_24_action_search</item>
+    <item type="drawable" name="ic_action_share_file">@drawable/mx_share_menu_icon</item>
+    <item type="drawable" name="material_ic_keyboard_arrow_next_black_24dp">@drawable/material_ic_keyboard_arrow_right_black_24dp</item>
+    <item type="drawable" name="material_ic_keyboard_arrow_previous_black_24dp">@drawable/material_ic_keyboard_arrow_left_black_24dp</item>
+    <item type="drawable" name="notification_template_icon_bg">#3333b5e5</item>
+    <item type="drawable" name="notification_template_icon_low_bg">#0cffffff</item>
+</resources>

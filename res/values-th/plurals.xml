@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d แทร็กถูกใส่แล้ว</item>
+        <item quantity="one">%1$d แทร็กถูกใส่แล้ว</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d อัลบั้มถูกเลือก</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d ศิลปินถูกเลือก</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">มีไฟล์ชื่อนี้อยู่แล้ว ไฟล์เหล่านี้จะถูกแทนที่ด้วยไฟล์ใหม่</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">คุณต้องการลบรายการเหล่านี้ใช่ไหม ?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d วัน</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d ไฟล์</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d โฟลเดอร์</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ชั่วโมง</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d รายการถูกเลือก</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d รายการ</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d ไฟล์สื่อ</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d นาที</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d วิดีโอ</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">คุณต้องการลบอัลบั้มนี้ใช่หรือไม่?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">คุณแน่ใจว่าต้องการลบศิลปินเหล่านี้?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">คุณแน่ใจว่าต้องการลบโฟลเดอร์เหล่านี้?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">คุณแน่ใจว่าต้องการลบเพลงเหล่านี้?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">คุณแน่ใจหรือว่าต้องการลบวิดีโอเหล่านี้?</item>
+        <item quantity="one">คุณแน่ใจหรือว่าต้องการลบวิดีโอนี้?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">ไฟล์ต่อไปนี้จะถูกลบอย่างถาวร</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">รายการต่อไปนี้จะถูกลบอย่างถาวร</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">ไฟล์</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d โฟลเดอร์ถูกเลือก</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">โฟลเดอร์</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d ชม.</item>
+        <item quantity="one">%1$d ชม.</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d รายการ</item>
+        <item quantity="one">%1$d รายการ</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d รายการ คัดลอกแล้ว</item>
+        <item quantity="one">%1$d รายการ คัดลอกแล้ว</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d รายการ ย้ายแล้ว</item>
+        <item quantity="one">%1$d รายการ ย้ายแล้ว</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d นาที</item>
+        <item quantity="one">%1$d นาที</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d ไฟล์จะถูกล็อคไว้ในโฟลเดอร์ส่วนตัวของคุณ และเข้าถึงได้โดยคุณคนเดียว</item>
+        <item quantity="one">%1$d ไฟล์จะถูกล็อคไว้ในโฟลเดอร์ส่วนตัวของคุณ และเข้าถึงได้โดยคุณคนเดียว</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">การแจ้งเตือนใหม่ %d รายการ</item>
+        <item quantity="one">การแจ้งเตือนใหม่ %d รายการ</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">เพลงถูกลบจากรายการโปรดของฉันแล้ว</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">เพลงถูกลบจากบัญชีการเล่นแล้ว</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d เพลงถูกเลือก</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">เพิ่มในบัญชีการเล่น (%1$d วิดีโอ)</item>
+        <item quantity="one">เพิ่มในบัญชีการเล่น (%1$d วิดีโอ)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">เพิ่ม %1$d วิดีโอในบัญชีการเล่น</item>
+        <item quantity="one">เพิ่ม %1$d วิดีโอในบัญชีการเล่น</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d วิดีโอถูกเลือก</item>
+        <item quantity="one">%1$d วิดีโอถูกเลือก</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d เพลง</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d เพลง</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d วิดีโอ</item>
+        <item quantity="one">%1$d วิดิโอ</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s ไบต์)</item>
+        <item quantity="one">%1$s (%2$s ไบต์)</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">คุณแน่ใจว่าต้องการลบเพลงเหล่านี้?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d วินาที</item>
+        <item quantity="one">%1$d วินาที</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">แชร์ %1$d ไฟล์</item>
+        <item quantity="one">แชร์ %1$d ไฟล์</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d เพลงถูกเลือก</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d ไฟล์ถูกล็อคเรียบร้อย คุณสามารถเข้าถึงไฟล์เหล่านั้นได้ที่ลิ้นชักเมนู → โฟลเดอร์ส่วนตัว</item>
+        <item quantity="one">%1$d ไฟล์ถูกล็อคเรียบร้อย คุณสามารถเข้าถึงไฟล์เหล่านั้นได้ที่ลิ้นชักเมนู → โฟลเดอร์ส่วนตัว</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d ไฟล์ถูกเพิ่มสำเร็จ คุณสามารถตั้งรหัส PIN เพื่อปกป้องความเป็นส่วนตัวของคุณ</item>
+        <item quantity="one">%1$d ไฟล์ถูกเพิ่มสำเร็จ คุณสามารถตั้งรหัส PIN เพื่อปกป้องความเป็นส่วนตัวของคุณ</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d ไฟล์ถูกล็อคไว้ในโฟลเดอร์ส่วนตัวเรียบร้อย</item>
+        <item quantity="one">%1$d ไฟล์ถูกล็อคไว้ในโฟลเดอร์ส่วนตัวเรียบร้อย</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d ไฟล์ถูกกู้คืนจากโฟลเดอร์ส่วนตัวเรียบร้อย</item>
+        <item quantity="one">%1$d ไฟล์ถูกกู้คืนจากโฟลเดอร์ส่วนตัวเรียบร้อย</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">ปลดล็อค %1$d วิดีโอหรือไม่?</item>
+        <item quantity="one">ปลดล็อค %1$d วิดีโอหรือไม่?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">วิดีโอ</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d วิดีโอ</item>
+        <item quantity="one">%1$d วิดีโอ</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">วิดีโอจะถูกย้ายไปเป็นสาธารณะ</item>
+        <item quantity="one">วิดีโอจะถูกย้ายไปเป็นสาธารณะ</item>
+    </plurals>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    android:textSize="@dimen/sp13"
+    android:textStyle="normal"
+    android:id="@id/tv_delete_message"
+    android:paddingLeft="@dimen/dp26"
+    android:paddingTop="@dimen/dp20"
+    android:paddingRight="@dimen/dp24"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:fontFamily="@font/font_muli"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

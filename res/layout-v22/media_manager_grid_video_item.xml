@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/thumb"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp88"
+        android:scaleType="centerCrop"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_corner_radius="@dimen/dp4" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp10"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:layout_gravity="end|bottom|center"
+        android:id="@id/duration"
+        android:background="@drawable/bg_round_corner_2dp_black_a50"
+        android:paddingLeft="@dimen/dp4"
+        android:paddingTop="@dimen/dp2"
+        android:paddingRight="@dimen/dp4"
+        android:paddingBottom="@dimen/dp2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp4"
+        android:fontFamily="@font/font_regular"
+        android:layout_marginEnd="@dimen/dp4"
+        android:paddingHorizontal="@dimen/dp4"
+        android:paddingVertical="@dimen/dp2"
+        app:layout_constraintBottom_toBottomOf="@id/thumb"
+        app:layout_constraintEnd_toEndOf="@id/thumb" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__35344c_dadde4__light"
+        android:ellipsize="end"
+        android:id="@id/title"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp8"
+        android:maxLines="2"
+        android:minLines="2"
+        android:lineSpacingExtra="4.0sp"
+        android:fontFamily="@font/font_regular"
+        app:layout_constraintEnd_toStartOf="@id/more"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/thumb"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/more"
+        android:background="?selectableItemBackground"
+        android:paddingLeft="@dimen/dp3"
+        android:paddingRight="@dimen/dp3"
+        android:paddingBottom="@dimen/dp7"
+        android:layout_width="@dimen/dp24"
+        android:layout_height="@dimen/dp30"
+        android:src="@drawable/ic_grid_more"
+        android:paddingHorizontal="@dimen/dp3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/title"
+        app:mxSkin="tint"
+        app:tint="@color/mxskin__96a2ba_85929c__light" />
+</androidx.constraintlayout.widget.ConstraintLayout>

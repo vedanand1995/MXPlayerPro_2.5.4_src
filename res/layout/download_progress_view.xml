@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/iv_bg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/download_progress_bg_shape"
+        android:layout_centerInParent="true" />
+    <ImageView
+        android:id="@id/iv_arrow_down"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/whats_app_download_arrow"
+        android:layout_centerInParent="true" />
+    <ProgressBar
+        android:id="@id/pb_progress"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp20"
+        android:layout_height="@dimen/dp20"
+        android:progressDrawable="@drawable/download_progress_drawable"
+        android:layout_centerInParent="true"
+        style="?android:progressBarStyle" />
+    <ImageView
+        android:id="@id/iv_downloaded"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_whats_app_downloaded"
+        android:layout_centerInParent="true" />
+</RelativeLayout>

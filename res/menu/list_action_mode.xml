@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/ic_action_play"
+        android:id="@id/play"
+        android:title="@string/play_selected_items"
+        android:alphabeticShortcut="p"
+        app:showAsAction="always" />
+    <item
+        android:id="@id/play_using"
+        android:title="@string/menu_play_using"
+        app:showAsAction="never">
+        <menu>
+            <group
+                android:checkableBehavior="single">
+                <item
+                    android:id="@id/play_hw"
+                    android:title="@string/decoder_hw"
+                    android:alphabeticShortcut="w" />
+                <item
+                    android:id="@id/play_omx"
+                    android:title="@string/decoder_omx"
+                    android:alphabeticShortcut="+" />
+                <item
+                    android:id="@id/play_sw"
+                    android:title="@string/decoder_sw"
+                    android:alphabeticShortcut="s" />
+            </group>
+        </menu>
+    </item>
+    <item
+        android:id="@id/online_subtitle"
+        android:title="@string/online_subtitles"
+        app:showAsAction="never">
+        <menu>
+            <group>
+                <item
+                    android:id="@id/subtitle_search"
+                    android:title="@string/abc_searchview_description_search"
+                    android:alphabeticShortcut="u" />
+                <item
+                    android:id="@id/subtitle_rate"
+                    android:title="@string/rate" />
+                <item
+                    android:id="@id/subtitle_upload"
+                    android:title="@string/upload" />
+            </group>
+        </menu>
+    </item>
+    <item
+        android:icon="@drawable/ic_share_white_24dp"
+        android:id="@id/share"
+        android:title="@string/share"
+        android:alphabeticShortcut="e"
+        app:showAsAction="ifRoom" />
+    <item
+        android:icon="@drawable/ic_private_file_menu_icon"
+        android:id="@id/option_private_folder"
+        android:title="@string/lock_in_private_folder"
+        android:alphabeticShortcut="f"
+        app:showAsAction="ifRoom" />
+    <item
+        android:icon="@drawable/mx_save_to_cloud_more_bottom"
+        android:id="@id/option_save_to_cloud"
+        android:title="@string/save_to_cloud"
+        android:alphabeticShortcut="c"
+        app:showAsAction="ifRoom" />
+    <item
+        android:icon="@drawable/ic_share_white_24dp"
+        android:id="@id/mx_share"
+        android:title="@string/file_transfer"
+        android:alphabeticShortcut="s"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@id/hide"
+        android:title="@string/hide"
+        android:alphabeticShortcut="h"
+        app:showAsAction="never" />
+    <item
+        android:id="@id/rebuild_thumbnail"
+        android:title="@string/rebuild_thumbnail"
+        android:alphabeticShortcut="t"
+        app:showAsAction="never" />
+    <item
+        android:icon="@drawable/ic_info_white_24dp"
+        android:id="@id/property"
+        android:title="@string/menu_property"
+        android:alphabeticShortcut="r"
+        app:showAsAction="always" />
+</menu>

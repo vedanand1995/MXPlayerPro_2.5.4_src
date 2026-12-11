@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/copy_recycler_view"
+        android:nextFocusRight="@id/grid"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:listSelector="?listChoiceBackgroundIndicator"
+        android:divider="@null" />
+    <com.mxtech.videoplayer.fastscroll.FastScroller
+        android:orientation="vertical"
+        android:id="@id/fastscroll"
+        android:visibility="invisible"
+        android:layout_width="@dimen/fastscroll__handle_clickable_width"
+        android:layout_height="fill_parent"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true" />
+    <RelativeLayout
+        android:id="@id/rl_empty"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/iv_empty"
+            android:layout_width="@dimen/dp160"
+            android:layout_height="@dimen/dp160"
+            android:src="@drawable/img_empty_no_recommendation"
+            android:layout_centerInParent="true" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textColor="@color/mxskin__list_more__light"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp16"
+            android:text="@string/no_folder"
+            android:layout_below="@id/iv_empty"
+            android:layout_centerHorizontal="true"
+            android:lineSpacingExtra="6.0sp"
+            android:fontFamily="@font/font_muli"
+            app:mxSkin="textColor" />
+        <FrameLayout
+            android:id="@id/assist_view_container"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+    </RelativeLayout>
+</RelativeLayout>

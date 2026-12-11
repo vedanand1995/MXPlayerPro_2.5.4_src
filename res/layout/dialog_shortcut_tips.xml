@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:background="@drawable/mxskin__share_plugin_dialog_bg__light"
+        android:paddingTop="@dimen/dp20"
+        android:paddingBottom="@dimen/dp12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/dp24"
+        android:paddingEnd="@dimen/dp12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="background">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp18"
+            android:textColor="@color/mxskin__share_download_dialog_title_color__light"
+            android:id="@id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/shortcut_dialog_tips_title_text"
+            android:maxLines="1"
+            android:fontFamily="@font/font_muli_bold"
+            android:layout_marginEnd="@dimen/dp12"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:mxSkin="textColor" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textColor="@color/mxskin__share_download_dialog_tips_color__light"
+            android:id="@id/tv_tips_content"
+            android:layout_width="@dimen/dp232"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp18"
+            android:text="@string/shortcut_tips_content_text"
+            android:fontFamily="@font/font_muli"
+            android:layout_marginEnd="@dimen/dp12"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_title"
+            app:mxSkin="textColor" />
+        <View
+            android:id="@id/ic_action"
+            android:background="@drawable/ic_action_properties"
+            android:layout_width="@dimen/dp16"
+            android:layout_height="@dimen/dp16"
+            app:layout_constraintBottom_toBottomOf="@id/tv_learn_more"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tv_learn_more" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp12"
+            android:textColor="@color/_3c8cf0"
+            android:gravity="center"
+            android:id="@id/tv_learn_more"
+            android:padding="@dimen/dp4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp10"
+            android:text="@string/shortcut_tips_learn_more_text"
+            android:includeFontPadding="false"
+            android:fontFamily="@font/font_muli_semibold"
+            android:layout_marginEnd="@dimen/dp12"
+            app:layout_constraintStart_toEndOf="@id/ic_action"
+            app:layout_constraintTop_toBottomOf="@id/tv_tips_content" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp16"
+            android:textColor="@color/mxskin__share_download_dialog_cancel_color__light"
+            android:id="@id/tv_change"
+            android:padding="@dimen/dp10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp10"
+            android:text="@string/share_plugin_download_dialog_cancel"
+            android:fontFamily="@font/font_muli_semibold"
+            android:layout_marginStart="@dimen/dp24"
+            android:layout_marginEnd="@dimen/dp10"
+            app:layout_constraintEnd_toStartOf="@id/tv_go_to_settings"
+            app:layout_constraintTop_toBottomOf="@id/tv_learn_more"
+            app:mxSkin="textColor" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp16"
+            android:textColor="@color/_3c8cf0"
+            android:id="@id/tv_go_to_settings"
+            android:padding="@dimen/dp10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp10"
+            android:text="@string/text_settings"
+            android:fontFamily="@font/font_muli_semibold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_learn_more" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

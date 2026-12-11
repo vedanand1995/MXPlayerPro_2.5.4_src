@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="?selectableItemBackground"
+    android:descendantFocusability="blocksDescendants"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:id="@id/cv_icon"
+        android:layout_width="@dimen/dp96"
+        android:layout_height="@dimen/dp56"
+        android:layout_marginTop="@dimen/dp8"
+        android:layout_marginBottom="@dimen/dp8"
+        android:layout_marginStart="@dimen/dp16"
+        app:cardCornerRadius="@dimen/dp4"
+        app:cardElevation="0.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:id="@id/iv_icon"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:scaleType="centerCrop"
+            android:layout_centerVertical="true" />
+    </androidx.cardview.widget.CardView>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__35344c_dadde4__light"
+        android:ellipsize="end"
+        android:id="@id/tv_name"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp8"
+        android:maxLines="2"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp12"
+        android:layout_marginEnd="@dimen/dp4"
+        app:layout_constraintEnd_toStartOf="@id/iv_select"
+        app:layout_constraintStart_toEndOf="@id/cv_icon"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp10"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__96a2ba_dadde4__light"
+        android:id="@id/tv_size"
+        android:background="@drawable/mxskin__bg_round_2dp_f2f6fa_425b7c__light"
+        android:paddingTop="@dimen/dp2"
+        android:paddingBottom="@dimen/dp2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_2"
+        android:fontFamily="@font/font_muli"
+        android:paddingStart="@dimen/dp4"
+        android:paddingEnd="@dimen/dp4"
+        android:layout_marginStart="@dimen/dp12"
+        android:layout_marginEnd="@dimen/dp4"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintEnd_toStartOf="@id/iv_select"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@id/cv_icon"
+        app:layout_constraintTop_toBottomOf="@id/tv_name"
+        app:mxSkin="background|textColor" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_select"
+        android:paddingTop="@dimen/dp8"
+        android:paddingBottom="@dimen/dp8"
+        android:layout_width="@dimen/dp38"
+        android:layout_height="@dimen/dp38"
+        android:src="@drawable/mxskin__ic_private_folder_rectangle_unselected__light"
+        android:paddingEnd="@dimen/dp2"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="src" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Faili ar šādiem nosaukumiem jau pastāv. Sekojošie faili tiks aizstāti ar jauniem.</item>
+        <item quantity="zero">Fails ar šādu nosaukumu jau pastāv. Sekojošais fails tiks aizstāts ar jauno.</item>
+        <item quantity="one">Fails ar šādu nosaukumu jau pastāv. Sekojošais fails tiks aizstāts ar jauno.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dienas</item>
+        <item quantity="zero">%1$d dienas</item>
+        <item quantity="one">%1$d diena</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d faili</item>
+        <item quantity="zero">%1$d faili</item>
+        <item quantity="one">%1$d fails</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d mapes</item>
+        <item quantity="zero">%1$d mapes</item>
+        <item quantity="one">%1$d mape</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d stundas</item>
+        <item quantity="zero">%1$d stundas</item>
+        <item quantity="one">%1$d stunda</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d elementi</item>
+        <item quantity="zero">%1$d elementu</item>
+        <item quantity="one">%1$d elements</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d multivides</item>
+        <item quantity="zero">%1$d multivides</item>
+        <item quantity="one">%1$d multivide</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minūtes</item>
+        <item quantity="zero">%1$d minūtes</item>
+        <item quantity="one">%1$d minūte</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d video</item>
+        <item quantity="zero">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">faili</item>
+        <item quantity="zero">faili</item>
+        <item quantity="one">fails</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">mapes</item>
+        <item quantity="zero">mapes</item>
+        <item quantity="one">mape</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d jauni paziņojumi</item>
+        <item quantity="zero">%d jaunu paziņojumu</item>
+        <item quantity="one">%d jauns paziņojums</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">video</item>
+        <item quantity="zero">video</item>
+        <item quantity="one">video</item>
+    </plurals>
+</resources>

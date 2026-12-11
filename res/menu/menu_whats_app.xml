@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/ic_menu_disclaimer"
+        android:id="@id/menu_disclaimer"
+        android:title="@string/menu_whats_app_disclaimer_title"
+        app:showAsAction="always" />
+    <item
+        android:icon="@drawable/ic_action_media_scan"
+        android:id="@id/menu_refresh"
+        android:title="@string/refresh"
+        android:alphabeticShortcut="r"
+        app:showAsAction="always" />
+    <item
+        android:icon="@drawable/ic_delete_white_24dp"
+        android:id="@id/menu_delete"
+        android:title="@string/menu_delete"
+        app:showAsAction="always" />
+</menu>

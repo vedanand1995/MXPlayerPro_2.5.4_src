@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d ‌လမ်းကြောင်းများဖြည့်ထားသည်</item>
+        <item quantity="one">%1$d ‌လမ်းကြောင်းဖြည့်ထားသည်</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">အယ်လ်ဘမ် %1$d ကို ရွေးထားသည်</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">အနုပညာရှင် %1$d ကိုရွေးပြီး</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">အမည်တူသော ဖိုင်သည် ရှိနေနှင့်ပြီးသား ဖြစ်သည်. အောက်ဖော်ပြပါဖိုင်သည် အသစ်နှင့် လဲလှယ်သွားလိမ့်မည်.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">ဒါတွေကိုသင်ဖျက်ချင်တာသေချာသလား ?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d ရက်</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d စာဖိုင်</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d စာတွဲ</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d နာရီ</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">အမျိုးအစား %1$d ရွေးချယ်ပြီးပါပြီ</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d item</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d မီဒီယာ</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d မိနစ်</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d ဗီဒီယို</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">ဒီအယ်လ်ဘမ်ကိုဖျက်ချင်တာ သေချာရဲ့လား?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">ဒီအနုပညာရှင်ကိုဖျက်ချင်တာသေချာလား?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">ဒီဖိုလ်ဒါကိုဖျက်ချင်တာသေချာရဲ့လား?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">ဒီသီချင်းတွေကိုဖျက်ချင်တာ သေချာရဲ့လား?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Anda yakin ingin menghapus Video iniမြန်မာ</item>
+        <item quantity="one">Are you sure want to remove this Video?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">အောက်ပါအရာများကို လုံးဝဖျက်ပစ်သွားပါလိပ်မည်-</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">အောက်ပါအရာများကို လုံးဝဖျက်ပစ်သွားပါလိမ့်မည်။.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">စာဖိုင်</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">ဖိုလ်ဒါ %1$d ခုရွေးပြီး</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">စာတွဲ</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d နာရီများ</item>
+        <item quantity="one">%1$d နာရီ</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d</item>
+        <item quantity="one">https://crowdin.com/translate/mx-video-player/17694/en-my#5515694</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">””words-number.</item>
+        <item quantity="one">https://crowdin.com/translate/mx-video-player/17694/en-my#5515694</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d.</item>
+        <item quantity="one">https://crowdin.com/translate/mx-video-player/17694/en-my#5515694</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d မိနစ်များ</item>
+        <item quantity="one">%1$d မိနစ်</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d File will be locked in your Private Folder and be accessible only by you.</item>
+        <item quantity="one">%1$d File will be locked in your Private Folder and be accessible only by you.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">အကြောင်းကြားချက်အသစ် %d ခု</item>
+        <item quantity="one">အကြောင်းကြားချက်အသစ် %d ခု</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">သီချင်းတွေကို အကြိုက်ဆုံးထဲမှ ဖျက်လိုက်ပါပြီ.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">သီချင်းတွေကို အဖွင့်စာရင်းမှ ဖျက်လိုက်ပါပြီ.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">သီချင်း %1$d ပုဒ်ရွေးချယ်ပြီး</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Add to Playlist (%1$d video)</item>
+        <item quantity="one">Add to Playlist (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Add %1$d Videos To Playlist</item>
+        <item quantity="one">Add %1$d Video To Playlist</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d video selected</item>
+        <item quantity="one">%1$d video selected</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">သီချင်း %1$d</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">သီချင်း %1$d</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d ဗီဒီယိုများ</item>
+        <item quantity="one">%1$d ဗီဒီယို</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s ဘိုက်)</item>
+        <item quantity="one">%1$s (%2$s ဘိုက်)</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d စက္ကန့်များ</item>
+        <item quantity="one">%1$d စက္ကန့်</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">သီချင်း %1$d ပုဒ်ရွေးချယ်ပြီး</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d File မ်ားအားေသာ့ခက္ပီးပါၿပီ။ ယခုလုပ္ေဆာင္မႈအား Menu -> Private Folder ထဲသို႔ဝင္ေရာက္နိုင္ပါသည္။</item>
+        <item quantity="one">%1$d ဖိုင္အားေသာ့ခက္ပီးပါၿပီ။ ယခုလုပ္ေဆာင္မႈအား Menu -> Private Folder ထဲသို႔ဝင္ေရာက္နိုင္ပါသည္။</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d Files အား Private Folder ထဲတြင္ ေအာင္ျမင္စြာေသာ့ခက္ပီးပါၿပီ။</item>
+        <item quantity="one">%1$d File အား Private Folder ထဲတြင္ ေအာင္ျမင္စြာေသာ့ခက္ပီးပါၿပီ။</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d Files အား သင္၏ Private Folder ထဲမွ ေအာင္ျမင္စြာ ျပန္လည္ရယူပီးပါၿပီ။</item>
+        <item quantity="one">%1$d File အား သင္၏ Private Folder ထဲမွ ေအာင္ျမင္စြာ ျပန္လည္ရယူပီးပါၿပီ။</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">ေသာ့ခက္မႈ %1$d ရုပ္ရွင္?</item>
+        <item quantity="one">ရုပ္ရွင္ေသာ့ခက္မႈ %1$d?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">ဗီဒီယို</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d ဗီဒီယိုများ</item>
+        <item quantity="one">%1$d ဗီဒီယို</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">ရုပ္ရွင္အား အမ်ားျမင္ကြင္းသို႔ ေျပာင္းေရႊ႕ပီးပါၿပီ။</item>
+        <item quantity="one">ရုပ္ရွင္အား အမ်ားျမင္ကြင္းသို႔ ေျပာင္းေရႊ႕ပီးပါၿပီ။</item>
+    </plurals>
+</resources>

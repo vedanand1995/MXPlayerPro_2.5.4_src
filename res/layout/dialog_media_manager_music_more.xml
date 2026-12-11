@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@drawable/mxskin__bg_local_music_more__light"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@id/iv_cover"
+        android:layout_width="@dimen/dp56"
+        android:layout_height="@dimen/dp56"
+        android:layout_marginTop="@dimen/dp12"
+        android:src="@drawable/mxskin__ic_music_default__light"
+        android:scaleType="centerCrop"
+        android:layout_marginStart="@dimen/dp16"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="src"
+        app:riv_corner_radius="@dimen/dp4" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__35344c_dadde4__light"
+        android:ellipsize="end"
+        android:id="@id/tv_title"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp8"
+        android:maxLines="2"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp12"
+        android:layout_marginEnd="@dimen/dp16"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iv_cover"
+        app:layout_constraintTop_toTopOf="@id/iv_cover"
+        app:mxSkin="textColor" />
+    <View
+        android:id="@id/divider"
+        android:background="@color/mxskin__mxtube_divider_bg__light"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp1"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_marginRight="@dimen/dp16"
+        app:layout_constraintTop_toBottomOf="@id/iv_cover"
+        app:mxSkin="background" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/option_list"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginRight="@dimen/dp16"
+        app:layout_constrainedHeight="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/divider" />
+</androidx.constraintlayout.widget.ConstraintLayout>

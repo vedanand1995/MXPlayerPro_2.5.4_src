@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@color/black"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/video_cut_close"
+        android:padding="@dimen/dp6"
+        android:layout_width="@dimen/dp42"
+        android:layout_height="@dimen/dp42"
+        android:src="@drawable/mxskin__ic_close__dark"
+        android:scaleType="centerCrop"
+        android:layout_marginStart="@dimen/dp4"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:enabled="false"
+        android:textSize="@dimen/sp16"
+        android:textStyle="normal"
+        android:textColor="@color/selector_clip_video_done_text_color"
+        android:gravity="center"
+        android:id="@id/video_cut_done"
+        android:padding="@dimen/dp10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/video_edit_done_new"
+        android:includeFontPadding="false"
+        android:fontFamily="@font/font_muli_semibold"
+        android:layout_marginEnd="@dimen/dp16"
+        app:layout_constraintBottom_toBottomOf="@id/video_cut_close"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/video_cut_close" />
+    <TextView
+        android:textSize="@dimen/sp14"
+        android:textColor="@color/white"
+        android:gravity="center_vertical"
+        android:id="@id/sp_export_settings"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp48"
+        android:text="@string/video_clip_export_settings_text_new"
+        android:fontFamily="@font/font_bold"
+        app:layout_constraintBottom_toBottomOf="@id/video_cut_close"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/video_cut_close" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_arrow"
+        android:layout_width="@dimen/dp16"
+        android:layout_height="@dimen/dp16"
+        android:src="@drawable/ic_edit_arrow_down"
+        android:layout_marginStart="@dimen/dp1"
+        app:layout_constraintBottom_toBottomOf="@id/sp_export_settings"
+        app:layout_constraintStart_toEndOf="@id/sp_export_settings"
+        app:layout_constraintTop_toTopOf="@id/sp_export_settings" />
+    <View
+        android:id="@id/view_settings"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        app:constraint_referenced_ids="video_cut_done,sp_export_settings"
+        app:layout_constraintBottom_toBottomOf="@id/sp_export_settings"
+        app:layout_constraintEnd_toEndOf="@id/iv_arrow"
+        app:layout_constraintStart_toStartOf="@id/sp_export_settings"
+        app:layout_constraintTop_toTopOf="@id/sp_export_settings" />
+    <androidx.constraintlayout.widget.Group
+        android:id="@id/gp_settings"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="iv_arrow,sp_export_settings,view_settings" />
+    <com.mxtech.edit.view.VideoEditPlayerView
+        android:id="@id/view_video_edit_player"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="@dimen/dp45"
+        android:layout_marginBottom="@dimen/dp8"
+        android:layout_marginStart="@dimen/dp24"
+        android:layout_marginEnd="@dimen/dp24"
+        app:layout_constrainedHeight="true"
+        app:layout_constraintBottom_toTopOf="@id/view_control_bg"
+        app:layout_constraintTop_toTopOf="parent" />
+    <View
+        android:id="@id/view_control_bg"
+        android:background="@drawable/bg_video_edit_control"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp174"
+        app:layout_constraintBottom_toBottomOf="parent" />
+    <com.mxtech.edit.view.VideoEditSelectView
+        android:id="@id/view_video_edit_select"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp8"
+        app:layout_constraintTop_toTopOf="@id/view_control_bg" />
+    <com.mxtech.edit.view.VideoCoverChooseView
+        android:id="@id/view_video_cover_choose"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp23"
+        app:layout_constraintTop_toTopOf="@id/view_control_bg" />
+    <com.mxtech.edit.view.ClipVideoGenerateView
+        android:id="@id/view_clip_video_generate"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <RadioGroup
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@id/radio_group"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp68"
+        android:checkedButton="@id/bt_trim"
+        app:layout_constraintBottom_toBottomOf="parent">
+        <androidx.appcompat.widget.AppCompatRadioButton
+            android:textSize="@dimen/sp11"
+            android:textColor="@color/selector_color_edit_video_control"
+            android:gravity="center"
+            android:id="@id/bt_cover"
+            android:paddingTop="@dimen/dp14"
+            android:paddingBottom="@dimen/dp9"
+            android:layout_width="@dimen/dp68"
+            android:layout_height="@dimen/dp68"
+            android:button="@null"
+            android:text="@string/video_edit_control_cover_text"
+            android:drawableTop="@drawable/icon_edit_video_control_cover"
+            android:fontFamily="@font/font_muli"
+            android:layout_marginEnd="@dimen/dp8"
+            app:drawableTint="@color/selector_color_edit_video_control" />
+        <androidx.appcompat.widget.AppCompatRadioButton
+            android:textSize="@dimen/sp11"
+            android:textColor="@color/selector_color_edit_video_control"
+            android:gravity="center"
+            android:id="@id/bt_trim"
+            android:paddingTop="@dimen/dp14"
+            android:paddingBottom="@dimen/dp9"
+            android:layout_width="@dimen/dp68"
+            android:layout_height="@dimen/dp68"
+            android:button="@null"
+            android:text="@string/video_edit_control_trim_text"
+            android:drawableTop="@drawable/icon_edit_video_control_trim"
+            android:fontFamily="@font/font_muli"
+            app:drawableTint="@color/selector_color_edit_video_control" />
+        <androidx.appcompat.widget.AppCompatRadioButton
+            android:textSize="@dimen/sp11"
+            android:textColor="@color/selector_color_edit_video_control"
+            android:gravity="center"
+            android:id="@id/bt_adjust"
+            android:paddingTop="@dimen/dp14"
+            android:paddingBottom="@dimen/dp9"
+            android:visibility="gone"
+            android:layout_width="@dimen/dp68"
+            android:layout_height="@dimen/dp68"
+            android:button="@null"
+            android:text="@string/video_edit_control_cover_text"
+            android:drawableTop="@drawable/icon_edit_video_control_adjust"
+            android:fontFamily="@font/font_muli"
+            app:drawableTint="@color/selector_color_edit_video_control" />
+    </RadioGroup>
+    <View
+        android:id="@id/view_setting_mask"
+        android:background="@color/black_a80"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/view_settings" />
+    <com.mxtech.edit.view.VideoEditTipsView
+        android:id="@id/view_video_edit_tips"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

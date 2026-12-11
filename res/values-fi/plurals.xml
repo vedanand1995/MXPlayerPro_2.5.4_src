@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d raidat lisätty</item>
+        <item quantity="one">%1$d raita lisätty</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d albumia on valittu</item>
+        <item quantity="one">%1$d albumi on valittu</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d esittäjää on valittu</item>
+        <item quantity="one">%1$d esittäjä on valittu</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Samannimisiä tiedostoja on jo olemassa. Vanhat tiedostot korvataan uusilla.</item>
+        <item quantity="one">Samanniminen tiedosto on jo olemassa. Vanha tiedosto korvataan uudella.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Haluatko varmasti poistaa nämä kohteet?</item>
+        <item quantity="one">Haluatko varmasti poistaa kohteen?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d päivää</item>
+        <item quantity="one">%1$d päivä</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d tiedostoa</item>
+        <item quantity="one">%1$d tiedosto</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d kansiota</item>
+        <item quantity="one">%1$d kansio</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d tuntia</item>
+        <item quantity="one">%1$d tunti</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d kohdetta valittu</item>
+        <item quantity="one">%1$d kohde valittu</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d kohdetta</item>
+        <item quantity="one">%1$d kohde</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d mediatiedostoa</item>
+        <item quantity="one">%1$d mediatiedosto</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minuuttia</item>
+        <item quantity="one">%1$d minuutti</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d videota</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">Haluatko varmasti poistaa nämä albumit?</item>
+        <item quantity="one">Haluatko varmasti poistaa tämän albumin?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">Haluatko varmasti poistaa nämä esittäjät?</item>
+        <item quantity="one">Haluatko varmasti poistaa tämän esittäjän?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">Haluatko varmasti poistaa nämä kansiot?</item>
+        <item quantity="one">Haluatko varmasti poistaa tämän kansion?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">Haluatko varmasti poistaa nämä kappaleet?</item>
+        <item quantity="one">Haluatko varmasti poistaa tämän kappaleen?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Haluatko varmasti poistaa nämä videot?</item>
+        <item quantity="one">Haluatko varmasti poistaa tämän videon?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Seuraavat tiedostot poistetaan pysyvästi.</item>
+        <item quantity="one">Seuraava tiedosto poistetaan pysyvästi.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Seuraavat kohteet poistetaan pysyvästi.</item>
+        <item quantity="one">Seuraava kohde poistetaan pysyvästi.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">tiedostoa</item>
+        <item quantity="one">tiedosto</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d kansiota on valittu</item>
+        <item quantity="one">%1$d kansio on valittu</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">kansiota</item>
+        <item quantity="one">kansio</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d tuntia</item>
+        <item quantity="one">%1$d tunti</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d kohdetta</item>
+        <item quantity="one">%1$d kohde</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d kohdetta kopioitiin.</item>
+        <item quantity="one">%1$d kohde kopioitiin.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d kohdetta siirettiin.</item>
+        <item quantity="one">%1$d kohde siirrettiin.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d minuuttia</item>
+        <item quantity="one">%1$d minuutti</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d Tiedostot lukitaan yksityiseen kansioosi, johon vain sinulla on pääsyoikeus.</item>
+        <item quantity="one">%1$d Tiedosto lukitaan yksityiseen kansioosi, johon vain sinulla on pääsyoikeus.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d uutta ilmoitusta</item>
+        <item quantity="one">%d uusi ilmoitus</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">Kappaleet poistettiin suosikeista.</item>
+        <item quantity="one">Kappale poistettiin suosikeista.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">Kappaleet poistettiin soittolistalta.</item>
+        <item quantity="one">Kappale poistettiin soittolistalta.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d kappaletta on valittu</item>
+        <item quantity="one">%1$d kappale on valittu</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Lisää soittolistaan (%1$d videot)</item>
+        <item quantity="one">Lisää soittolistaan (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Lisää %1$d Videot soittolistaan</item>
+        <item quantity="one">Lisää %1$d Video soittolistaan</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d videot valittu</item>
+        <item quantity="one">%1$d video valittu</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d kappaletta</item>
+        <item quantity="one">%1$d kappale</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d kappaletta</item>
+        <item quantity="one">%1$d kappale</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d videota</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s tavua)</item>
+        <item quantity="one">%1$s (%2$s tavua)</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">Haluatko varmasti poistaa nämä kappaleet?</item>
+        <item quantity="one">Haluatko varmasti poistaa kappaleen?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d sekuntia</item>
+        <item quantity="one">%1$d sekunti</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">JAA %1$d TIEDOSTOA</item>
+        <item quantity="one">JAA %1$d TIEDOSTO</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d kappaletta on valittu</item>
+        <item quantity="one">%1$d kappale on valittu</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d tiedostoa lukittiin. Voit käyttää tiedostoja kohdasta Vetovalikko → Yksityinen kansio.</item>
+        <item quantity="one">%1$d tiedosto lukittiin. Voit käyttää tiedostoja kohdasta Vetovalikko → Yksityinen kansio.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d tiedostoa lisättiin. Voit suojata yksityisyttäsi asettamalla PIN-koodin.</item>
+        <item quantity="one">%1$d tiedosto lisättiin. Voit suojata yksityisyttäsi asettamalla PIN-koodin.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d Tiedostot lukittu onnistuneesti yksityiseen kansioosi.</item>
+        <item quantity="one">%1$d Tiedosto lukittu onnistuneesti yksityiseen kansioosi.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d Tiedostot on palautettu yksityisestä kansiostasi.</item>
+        <item quantity="one">%1$d Tiedosto on palautettu yksityisestä kansiostasi.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Avataanko %1$d videot?</item>
+        <item quantity="one">Avataanko %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">videota</item>
+        <item quantity="one">video</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d Videot</item>
+        <item quantity="one">%1$d Video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Videot julkaistaan.</item>
+        <item quantity="one">Video julkaistaan.</item>
+    </plurals>
+</resources>

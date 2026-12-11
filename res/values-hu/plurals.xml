@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Ugyanezzel a nevekkel már vannak fájlok. A következő fájlok le fogják cserélni.</item>
+        <item quantity="one">Ugyanezzel a névvel már van egy fájl. A következő fájl le fogja cserélni.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d nap</item>
+        <item quantity="one">%1$d nap</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d fájl</item>
+        <item quantity="one">%1$d fájl</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d mappa</item>
+        <item quantity="one">%1$d mappa</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d óra</item>
+        <item quantity="one">%1$d óra</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d elem</item>
+        <item quantity="one">%1$d elem</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d média</item>
+        <item quantity="one">%1$d média</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d perc</item>
+        <item quantity="one">%1$d perc</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d videó</item>
+        <item quantity="one">%1$d videó</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Biztos, hogy eltávolítod ezeket a videókat?</item>
+        <item quantity="one">Biztos, hogy eltávolítod ezt a videót?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Az alábbi fájlok véglegesen törlődnek.</item>
+        <item quantity="one">Az alábbi fájlok véglegesen törlődnek.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Az alábbi elemek véglegesen törlődnek.</item>
+        <item quantity="one">Az alábbi elemek véglegesen törlődnek.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">fájlok</item>
+        <item quantity="one">fájl</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">mappák</item>
+        <item quantity="one">mappa</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d óra</item>
+        <item quantity="one">%1$d óra</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d elem</item>
+        <item quantity="one">%1$d elem</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d elem másolva.</item>
+        <item quantity="one">%1$d elem másolva.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d elem áthelyezve.</item>
+        <item quantity="one">%1$d elem áthelyezve.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d perc</item>
+        <item quantity="one">%1$d perc</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d fájlok zárolva lesznek a Személyes mappádba, és csak te férhetsz hozzá.</item>
+        <item quantity="one">%1$d fájl zárolva lesz a Személyes mappádba, és csak te férhetsz hozzá.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d új értesítés</item>
+        <item quantity="one">%d új értesítés</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d videó kijelölve</item>
+        <item quantity="one">%1$d videó kijelölve</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d mp</item>
+        <item quantity="one">%1$d mp</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d fájl sikeresen zárolva. Elérhető itt: Menü -> Személyes mappa.</item>
+        <item quantity="one">%1$d fájl sikeresen zárolva. Elérhető itt: Menü -> Személyes mappa.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d fájl sikeresen zárolva a Személyes mappádban.</item>
+        <item quantity="one">%1$d fájl sikeresen zárolva a Személyes mappádban.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d fájl sikeresen visszaállítva a Privát Mappádban.</item>
+        <item quantity="one">%1$d fájl sikeresen visszaállítva a Privát Mappádban.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$d videó felodása?</item>
+        <item quantity="one">%1$d videó felodása?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">videók</item>
+        <item quantity="one">videó</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d videó</item>
+        <item quantity="one">%1$d videó</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">A videókat áthelyezzük a nyilvánosba.</item>
+        <item quantity="one">A videót áthelyezzük a nyilvánosba.</item>
+    </plurals>
+</resources>

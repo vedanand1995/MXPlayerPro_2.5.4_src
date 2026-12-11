@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="abc_config_actionMenuItemAllCaps">true</bool>
+    <bool name="default_hardware_acceleration">true</bool>
+    <bool name="default_navi_show_move_buttons">false</bool>
+    <bool name="default_omx_local">false</bool>
+    <bool name="default_omx_network">false</bool>
+    <bool name="default_try_hw_if_omx_fails">true</bool>
+    <bool name="default_try_omx_if_hw_fails">true</bool>
+    <bool name="default_tv_mode">false</bool>
+    <bool name="default_volume_boost">true</bool>
+    <bool name="global_searchable">false</bool>
+    <bool name="is_tablet">false</bool>
+    <bool name="mtrl_btn_textappearance_all_caps">true</bool>
+    <bool name="multidex">false</bool>
+    <bool name="show_notice">false</bool>
+    <bool name="suppress_custom_codec">false</bool>
+    <bool name="suppress_multi_language">false</bool>
+    <bool name="suppress_multi_theme">false</bool>
+    <bool name="suppress_playback_theme">false</bool>
+    <bool name="text_selectable_on_dialog">true</bool>
+</resources>

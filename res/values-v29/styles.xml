@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AuroraBlackThemeBase" parent="@style/BlackThemeBase">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="mxAuroraTheme">dark</item>
+    </style>
+    <style name="AuroraDarkThemeBase" parent="@style/BlackTheme">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="mxAuroraTheme">dark</item>
+    </style>
+    <style name="AuroraLightThemeBase" parent="@style/BlueTheme">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="mxAuroraTheme">light</item>
+    </style>
+</resources>

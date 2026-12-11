@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d 트랙을 삽입했습니다</item>
+        <item quantity="one">%1$d 트랙을 삽입했습니다</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">앨범 %1$d개 선택됨</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">아티스트 %1$d명 선택됨</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">이름이 같은 파일이 이미 있습니다. 다음 파일이 새 파일로 교체됩니다.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">정말 이 파일을 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d일</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d 파일</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d 폴더</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d시간</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d개의 비디오를 선택했습니다</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d 아이템</item>
+    </plurals>
+    <plurals name="count_letters">
+        <item quantity="other">%1$d자</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d 미디어</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d분</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d 비디오</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">정말 이 앨범을 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">정말 이 아티스트를 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">정말 이 폴더를 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">정말 이 곡을 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">정말로 이 비디오를 삭제하시겠습니까?</item>
+        <item quantity="one">정말로 이 비디오를 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">다음 파일이 완전히 삭제됩니다.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">다음 항목이 완전히 삭제됩니다.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">파일</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">폴더 %1$d개 선택됨</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">폴더</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d시간</item>
+        <item quantity="one">%1$d시간</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d개 아이템</item>
+        <item quantity="one">%1$d개 아이템</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d개 아이템 복사완료.</item>
+        <item quantity="one">%1$d개 아이템 복사완료.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d개 아이템 이동완료.</item>
+        <item quantity="one">%1$d개 아이템 이동완료.</item>
+    </plurals>
+    <plurals name="media_manager_large_music_tips">
+        <item quantity="other">50MB 이상의 음악 파일 %1$d개를 정리할 수 있습니다</item>
+        <item quantity="one">50MB 이상의 음악 파일 %1$d개를 정리할 수 있습니다</item>
+    </plurals>
+    <plurals name="media_manager_large_video_tips">
+        <item quantity="other">50MB 이상의 동영상 %1$d개를 정리할 수 있습니다</item>
+        <item quantity="one">50MB 이상의 동영상 %1$d개를 정리할 수 있습니다</item>
+    </plurals>
+    <plurals name="media_manager_watched_video_tips">
+        <item quantity="other">시청한 동영상 %1$d개를 정리할 수 있습니다</item>
+        <item quantity="one">시청한 동영상 %1$d개를 정리할 수 있습니다</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d분</item>
+        <item quantity="one">%1$d분</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d 파일들을 비밀 폴더에 자신만 접근할 수 있게 잠궜습니다.</item>
+        <item quantity="one">%1$d 파일을 비밀 폴더에 자신만 접근할 수 있게 잠궜습니다.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">새 알림 %d개</item>
+        <item quantity="one">새 알림 %d개</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">곡이 즐겨찾기에서 삭제되었습니다.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">곡이 재생목록에서 삭제되었습니다.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d곡 선택됨</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">재생목록에 추가 (%1$d 비디오)</item>
+        <item quantity="one">재생목록에 추가 (%1$d 비디오)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">%1$d 비디오를 재생목록에 추가</item>
+        <item quantity="one">%1$d 비디오를 재생목록에 추가</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d개의 비디오를 선택했습니다</item>
+        <item quantity="one">%1$d개의 비디오를 선택했습니다</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d곡</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d곡</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d개 비디오</item>
+        <item quantity="one">%1$d개 비디오</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s bytes)</item>
+        <item quantity="one">%1$s (%2$s bytes)</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">정말 이 노래를 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d 초</item>
+        <item quantity="one">%1$d 초</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">파일 %1$d개 공유</item>
+        <item quantity="one">파일 %1$d개 공유</item>
+    </plurals>
+    <plurals name="share_notification_complete_info">
+        <item quantity="other">파일 %1$d개 전송 완료</item>
+        <item quantity="one">파일 %1$d개 전송 완료</item>
+    </plurals>
+    <plurals name="share_notification_transmission_progress">
+        <item quantity="other">파일 %1$d개 전송 중…</item>
+        <item quantity="one">파일 %1$d개 전송 중…</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d곡 선택됨</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d 파일들을 성공적으로 잠궜습니다. 서랍 메뉴 → 비밀 폴더에서 파일에 접근할 수 있습니다.</item>
+        <item quantity="one">%1$d 파일을 성공적으로 잠궜습니다. 서랍 메뉴 → 비밀 폴더에서 파일에 접근할 수 있습니다.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">파일 %1$d개를 성공적으로 추가했습니다. PIN을 설정하여 개인정보를 보호할 수 있습니다.</item>
+        <item quantity="one">파일 %1$d개를 성공적으로 추가했습니다. PIN을 설정하여 개인정보를 보호할 수 있습니다.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d 파일들을 성공적으로 비밀 폴더에 잠궜습니다.</item>
+        <item quantity="one">%1$d 파일을 성공적으로 비밀 폴더에 잠궜습니다.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d 파일들을 비밀 폴더에서 복구하였습니다.</item>
+        <item quantity="one">%1$d 파일을 비밀 폴더에서 복구하였습니다.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$d 비디오를 잠금 해제하시겠어요?</item>
+        <item quantity="one">%1$d 비디오를 잠금 해제하시겠어요?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">비디오</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d개 비디오</item>
+        <item quantity="one">%1$d개 비디오</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">공유 공간으로 비디오를 이동할 것입니다.</item>
+        <item quantity="one">공유 공간으로 비디오를 이동합니다.</item>
+    </plurals>
+</resources>

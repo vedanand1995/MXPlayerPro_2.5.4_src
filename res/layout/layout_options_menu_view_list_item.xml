@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:minWidth="@dimen/dp_56"
+    android:minHeight="@dimen/dp_56"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.mxtech.videoplayer.optionsmenu.view.OptionsMenuSelectTextView
+        android:textSize="@dimen/sp10"
+        android:gravity="center_horizontal"
+        android:id="@id/tv_choice"
+        android:background="?android:selectableItemBackground"
+        android:paddingTop="@dimen/dp_8"
+        android:paddingBottom="@dimen/dp_6"
+        android:focusable="true"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:text="@string/title_folder_list"
+        android:drawableTop="@drawable/ic_options_menu_sort_title"
+        android:drawablePadding="@dimen/dp10"
+        android:lineSpacingExtra="0.0sp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        style="?optionsMenuTextAppearance" />
+</androidx.constraintlayout.widget.ConstraintLayout>

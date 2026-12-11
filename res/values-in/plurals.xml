@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d trek dimasukkan</item>
+        <item quantity="one">%1$d trek dimasukkan</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d album dipilih</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d artis dipilih</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Telah ada berkas dengan nama yang sama. Berkas berikut akan ditimpa dengan yang baru.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Apakah anda yakin untuk menghapus item ini?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d hari</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d berkas</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d folder</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d item dipilih</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d butir</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d berkas media</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d menit</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d video</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">Apakah anda yakin untuk menghapus album ini?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">Apakah anda yakin untuk menghapus artis ini?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">Apakah anda yakin untuk menhapus folder ini?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">Anda yakin ingin menhapus lagu ini?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Anda yakin ingin menghapus Video ini?</item>
+        <item quantity="one">Anda yakin ingin menghapus Video ini?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Berkas berikut akan dihapus secara permanen.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Butir berikut akan dihapus secara permanen.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">berkas</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d folder dipilih</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">folder</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d jm</item>
+        <item quantity="one">%1$d jm</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d butir</item>
+        <item quantity="one">%1$d butir</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d Butir Disalin.</item>
+        <item quantity="one">%1$d Butir Disalin.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d Butir Dipindah.</item>
+        <item quantity="one">%1$d Butir Dipindah.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d mnt</item>
+        <item quantity="one">%1$d mnt</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d Berkas akan dikunci di Folder Pribadi anda dan hanya dapat diakses oleh anda.</item>
+        <item quantity="one">%1$d Berkas akan dikunci di Folder Pribadi anda dan hanya dapat diakses oleh anda.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d notifikasi baru</item>
+        <item quantity="one">%d notifikasi baru</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">Lagu dihapus dari Favorit saya.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">Lagu dihapus dari Daftar Putar.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d Lagu Dipilih</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Tambahkan ke Daftar Putar (%1$d video)</item>
+        <item quantity="one">Tambahkan ke Daftar Putar (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Tambahkan %1$d Video Ke Daftar Putar</item>
+        <item quantity="one">Tambahkan %1$d Video Ke Daftar Putar</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d video dipilih</item>
+        <item quantity="one">%1$d video dipilih</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d Lagu</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">Apakah Anda yakin ingin menghapus lagu ini?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d dtk</item>
+        <item quantity="one">%1$d dtk</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d lagu dipilih</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d Berkas berhasil dikunci. Anda bisa mengaksesnya dari Menu Drawer → Folder Pribadi.</item>
+        <item quantity="one">%1$d Berkas berhasil dikunci. Anda bisa mengaksesnya dari Menu Drawer → Folder Pribadi.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d Berkas berhasil ditambahkan. Anda dapat mengatur PIN untuk melindungi privasi Anda.</item>
+        <item quantity="one">%1$d File successfully added. You can set PIN to protect your privacy.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d Berkas berhasil dikunci di Folder Pribadi anda.</item>
+        <item quantity="one">%1$d Berkas berhasil dikunci di Folder Pribadi anda.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d Berkas berhasil dipulihkan dari Folder Pribadi anda.</item>
+        <item quantity="one">%1$d Berkas berhasil dipulihkan dari Folder Pribadi anda.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Membuka %1$d video?</item>
+        <item quantity="one">Membuka %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">video</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Video akan dipindahkan ke Publik.</item>
+        <item quantity="one">Video akan dipindahkan ke Publik.</item>
+    </plurals>
+</resources>

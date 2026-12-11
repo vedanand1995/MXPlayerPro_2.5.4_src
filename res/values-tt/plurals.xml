@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d юл өстәлде</item>
+        <item quantity="one">%1$d юл өстәлде</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Бу исем белән файл(лар) бар инде. Түбәндәге файллар яңа(лар) белән алмаштырылачак.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d көн</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d файл</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d папка</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d сәгать</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d кисәк</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d медиа</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d минут</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d видео</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Бу видеоны бетерергәме?</item>
+        <item quantity="one">Бу видеоны бетерергәме?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Түбәндәге файллар гелгә бетереләчәк.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Түбәндәге кисәкләр гелгә бетереләчәк.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">файл</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">папка</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d сәгать</item>
+        <item quantity="one">%1$d сәг.</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d кисәк</item>
+        <item quantity="one">%1$d кисәк</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d кисәк күчереп алынды.</item>
+        <item quantity="one">%1$d кисәк күчереп алынды.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d кисәк күченде.</item>
+        <item quantity="one">%1$d кисәк күченде.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d мин</item>
+        <item quantity="one">%1$d мин.</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d файллар Шәхси Папкада бикләнәчәк һәм сезгә генә мөмкин булачак.</item>
+        <item quantity="one">%1$d файлы Шәхси Папкада бикләнәчәк һәм сезгә генә мөмкин булачак.</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Уйнату битенә өстә (%1$d видео)</item>
+        <item quantity="one">Уйнату битенә өстә (%1$d видео)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">%1$d видеосын уйнату битенә өстә</item>
+        <item quantity="one">%1$d видеосын уйнату битенә өстә</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d видео сайланды</item>
+        <item quantity="one">%1$d видео сайланды</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d секунд</item>
+        <item quantity="one">%1$d с.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d файллар Шәхси папкада уңышлы бикләнде.</item>
+        <item quantity="one">%1$d файл Шәхси папкада уңышлы бикләнде.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d файллар Шәхси папкадан уңышлы кайтарылды.</item>
+        <item quantity="one">%1$d файл Шәхси папкадан уңышлы кайтарылды.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$d видеоны киредән ачылсынмы?</item>
+        <item quantity="one">%1$d видеоны киредән ачылсынмы?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">видео</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d видео</item>
+        <item quantity="one">%1$d видео</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Видеолар Җәмәгатьтән алынды.</item>
+        <item quantity="one">Видео Җәмәгатьтән алынды.</item>
+    </plurals>
+</resources>

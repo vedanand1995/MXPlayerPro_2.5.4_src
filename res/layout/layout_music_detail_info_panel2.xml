@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mxtech.musicplaylist.view.FrameLayoutPanelContainer
+    android:id="@id/bottom_music_detail_info_panel"
+    android:background="@color/black_a50"
+    android:visibility="invisible"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_gravity="bottom"
+        android:id="@id/bottom_panel"
+        android:background="@drawable/mxskin__bottom_dialog_theme__light"
+        android:visibility="invisible"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:mxSkin="background">
+        <com.mxtech.musicplaylist.view.HookLayoutRoundAngleImageView
+            android:id="@id/thumbnail"
+            android:layout_width="@dimen/dp48"
+            android:layout_height="@dimen/dp48"
+            android:layout_marginLeft="@dimen/dp16"
+            android:scaleType="fitXY"
+            app:layout_constraintBottom_toBottomOf="@id/divider"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="@id/bottom_panel"
+            app:radius="@dimen/dp4" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__gaana_detail_song_name_text_color__light"
+            android:ellipsize="end"
+            android:id="@id/title"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp12"
+            android:layout_marginRight="@dimen/dp16"
+            android:maxLines="2"
+            android:fontFamily="@font/font_muli_semibold"
+            app:layout_constraintBottom_toTopOf="@id/subtitle"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintLeft_toRightOf="@id/thumbnail"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/bottom_panel"
+            app:layout_constraintVertical_chainStyle="packed"
+            app:mxSkin="textColor" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp12"
+            android:textColor="@color/mxskin__music_item_subtitle_color__light"
+            android:ellipsize="end"
+            android:id="@id/subtitle"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp12"
+            android:layout_marginTop="@dimen/dp4"
+            android:layout_marginRight="@dimen/dp16"
+            android:singleLine="true"
+            app:layout_constraintBottom_toBottomOf="@id/divider"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintLeft_toRightOf="@id/thumbnail"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/title"
+            app:mxSkin="textColor" />
+        <View
+            android:id="@id/divider"
+            android:background="@color/mxskin__f1f1f1_30435b__light"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp1"
+            android:layout_marginTop="@dimen/dp80"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0"
+            app:mxSkin="background" />
+        <ScrollView
+            android:id="@id/scroll_view"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true"
+            android:overScrollMode="never"
+            app:layout_constrainedHeight="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintHeight_max="@dimen/dp320"
+            app:layout_constraintTop_toBottomOf="@id/divider">
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@id/content_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content" />
+        </ScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.mxtech.musicplaylist.view.FrameLayoutPanelContainer>

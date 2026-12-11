@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">تم إدراج المسارات %1$d</item>
+        <item quantity="one">تم إدراج المسار %1$d</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d ألبوم محدد</item>
+        <item quantity="zero">%1$d ألبوم محدد</item>
+        <item quantity="one">%1$d ألبوم محدد</item>
+        <item quantity="two">%1$d ألبوم محدد</item>
+        <item quantity="few">%1$d ألبومات محددة</item>
+        <item quantity="many">%1$d ألبوم محدد</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d فنان محدد</item>
+        <item quantity="zero">%1$d فنان محدد</item>
+        <item quantity="one">%1$d فنان محدد</item>
+        <item quantity="two">%1$d فنان محدد</item>
+        <item quantity="few">%1$d فنانين محددين</item>
+        <item quantity="many">%1$d فنان محدد</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">يوجد ملف بنفس الاسم مسبقاً. سيتم استبدال الملف التالي بالملف الجديد.</item>
+        <item quantity="zero">يوجد ملف بنفس الاسم مسبقاً. سيتم استبدال الملف التالي بالملف الجديد.</item>
+        <item quantity="one">يوجد ملف بنفس الاسم مسبقاً. سيتم استبدال الملف التالي بالملف الجديد.</item>
+        <item quantity="two">يوجد ملفان بنفس الاسم مسبقاً. سيتم استبدال الملفان التاليان بالملفات الجديدة.</item>
+        <item quantity="few">يوجد ملفات بنفس الاسم مسبقاً. سيتم استبدال الملفات التالية بالملفات الجديدة.</item>
+        <item quantity="many">يوجد ملفات بنفس الاسم مسبقاً. سيتم استبدال الملفات التالية بالملفات الجديدة.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">هل أنت متأكد من أنك تريد حذف هذه العناصر؟</item>
+        <item quantity="zero">هل أنت متأكد من أنك تريد حذف هذه العناصر؟</item>
+        <item quantity="one">هل أنت متأكد من أنك تريد الحذف</item>
+        <item quantity="two">هل أنت متأكد من أنك تريد حذف هذه العناصر؟</item>
+        <item quantity="few">هل أنت متأكد من أنك تريد حذف هذه العناصر؟</item>
+        <item quantity="many">هل أنت متأكد من أنك تريد حذف هذه العناصر؟</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d يوم</item>
+        <item quantity="zero">%1$d يوم</item>
+        <item quantity="one">%1$d يوم</item>
+        <item quantity="two">يومان</item>
+        <item quantity="few">%1$d أيام</item>
+        <item quantity="many">%1$d يوم</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d ملف</item>
+        <item quantity="zero">%1$d ملف</item>
+        <item quantity="one">%1$d ملف</item>
+        <item quantity="two">ملفان</item>
+        <item quantity="few">%1$d ملفات</item>
+        <item quantity="many">%1$d ملف</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d مجلد</item>
+        <item quantity="zero">%1$d مجلد</item>
+        <item quantity="one">%1$d مجلد</item>
+        <item quantity="two">مجلدان</item>
+        <item quantity="few">%1$d مجلدات</item>
+        <item quantity="many">%1$d مجلد</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ساعة</item>
+        <item quantity="zero">%1$d ساعة</item>
+        <item quantity="one">%1$d ساعة</item>
+        <item quantity="two">ساعتان</item>
+        <item quantity="few">%1$d ساعات</item>
+        <item quantity="many">%1$d ساعة</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d عنصر محدد</item>
+        <item quantity="zero">%1$d عنصر محدد</item>
+        <item quantity="one">%1$d عنصر محدد</item>
+        <item quantity="two">%1$d عنصر محدد</item>
+        <item quantity="few">%1$d عناصر محددة</item>
+        <item quantity="many">%1$d عنصر محدد</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d عنصر</item>
+        <item quantity="zero">%1$d عنصر</item>
+        <item quantity="one">%1$d عنصر</item>
+        <item quantity="two">عنصران</item>
+        <item quantity="few">%1$d عناصر</item>
+        <item quantity="many">%1$d عنصر</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d ملف فيديو</item>
+        <item quantity="zero">%1$d ملف فيديو</item>
+        <item quantity="one">%1$d ملف فيديو</item>
+        <item quantity="two">ملفان فيديو</item>
+        <item quantity="few">%1$d ملفات فيديو</item>
+        <item quantity="many">%1$d ملف فيديو</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d دقيقة</item>
+        <item quantity="zero">%1$d دقيقة</item>
+        <item quantity="one">%1$d دقيقة</item>
+        <item quantity="two">دقيقتان</item>
+        <item quantity="few">%1$d دقائق</item>
+        <item quantity="many">%1$d دقيقة</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d فيديو</item>
+        <item quantity="zero">%1$d فيديو</item>
+        <item quantity="one">%1$d فيديو</item>
+        <item quantity="two">%1$d فيديو</item>
+        <item quantity="few">%1$d فيديوهات</item>
+        <item quantity="many">%1$d فيديو</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">هل أنت متأكد من أنك تريد حذف هذه الألبومات؟</item>
+        <item quantity="zero">هل أنت متأكد من أنك تريد حذف هذه الألبومات؟</item>
+        <item quantity="one">هل أنت متأكد من أنك تريد حذف هذا الألبوم؟</item>
+        <item quantity="two">هل أنت متأكد من أنك تريد حذف هذه الألبومات؟</item>
+        <item quantity="few">هل أنت متأكد من أنك تريد حذف هذه الألبومات؟</item>
+        <item quantity="many">هل أنت متأكد من أنك تريد حذف هذه الألبومات؟</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">هل أنت متأكد من أنك تريد حذف هؤلاء الفنانين؟</item>
+        <item quantity="zero">هل أنت متأكد من أنك تريد حذف هؤلاء الفنانين؟</item>
+        <item quantity="one">هل أنت متأكد من أنك تريد حذف هذا الفنان؟</item>
+        <item quantity="two">هل أنت متأكد من أنك تريد حذف هؤلاء الفنانين؟</item>
+        <item quantity="few">هل أنت متأكد من أنك تريد حذف هؤلاء الفنانين؟</item>
+        <item quantity="many">هل أنت متأكد من أنك تريد حذف هؤلاء الفنانين؟</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">هل أنت متأكد من أنك تريد حذف هذه المجلدات؟</item>
+        <item quantity="zero">هل أنت متأكد من أنك تريد حذف هذه المجلدات؟</item>
+        <item quantity="one">هل أنت متأكد من أنك تريد حذف هذا المجلد؟</item>
+        <item quantity="two">هل أنت متأكد من أنك تريد حذف هذه المجلدات؟</item>
+        <item quantity="few">هل أنت متأكد من أنك تريد حذف هذه المجلدات؟</item>
+        <item quantity="many">هل أنت متأكد من أنك تريد حذف هذه المجلدات؟</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">هل أنت متأكد من أنك تريد حذف هذه الأغاني؟</item>
+        <item quantity="zero">هل أنت متأكد من أنك تريد حذف هذه الأغاني؟</item>
+        <item quantity="one">هل أنت متأكد من أنك تريد حذف هذه الأغنية؟</item>
+        <item quantity="two">هل أنت متأكد من أنك تريد حذف هذه الأغاني؟</item>
+        <item quantity="few">هل أنت متأكد من أنك تريد حذف هذه الأغاني؟</item>
+        <item quantity="many">هل أنت متأكد من أنك تريد حذف هذه الأغاني؟</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">هل أنت متأكد أنك ترغب في حذف هذه الفيديوهات؟</item>
+        <item quantity="one">هل أنت متأكد أنك ترغب في حذف هذا الفيديو؟</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">سيتم حذف الملف التالي نهائياً.</item>
+        <item quantity="zero">سيتم حذف الملف التالي نهائياً.</item>
+        <item quantity="one">سيتم حذف الملف التالي نهائياً.</item>
+        <item quantity="two">سيتم حذف الملفان التاليان نهائياً.</item>
+        <item quantity="few">سيتم حذف الملفات التالية نهائياً.</item>
+        <item quantity="many">سيتم حذف الملفات التالية نهائياً.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">سيتم حذف العنصر التالي نهائياً.</item>
+        <item quantity="zero">سيتم حذف العنصر التالي نهائياً.</item>
+        <item quantity="one">سيتم حذف العنصر التالي نهائياً.</item>
+        <item quantity="two">سيتم حذف العنصران التاليان نهائياً.</item>
+        <item quantity="few">سيتم حذف العناصر التالية نهائياً.</item>
+        <item quantity="many">سيتم حذف العناصر التالية نهائياً.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">ملف</item>
+        <item quantity="zero">ملف</item>
+        <item quantity="one">ملف</item>
+        <item quantity="two">ملفان</item>
+        <item quantity="few">ملفات</item>
+        <item quantity="many">ملف</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d مجلد محدد</item>
+        <item quantity="zero">%1$d مجلد محدد</item>
+        <item quantity="one">%1$d مجلد محدد</item>
+        <item quantity="two">%1$d مجلد محدد</item>
+        <item quantity="few">%1$d مجلدات محددة</item>
+        <item quantity="many">%1$d مجلد محدد</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">مجلد</item>
+        <item quantity="zero">مجلد</item>
+        <item quantity="one">مجلد</item>
+        <item quantity="two">مجلدان</item>
+        <item quantity="few">مجلدات</item>
+        <item quantity="many">مجلد</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d س</item>
+        <item quantity="one">%1$d س</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d ملفات</item>
+        <item quantity="one">%1$d ملف</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">تم نسخ %1$d ملفات.</item>
+        <item quantity="one">تم نسخ %1$d ملف.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">تم نقل %1$d ملفات.</item>
+        <item quantity="one">تم نقل %1$d ملف.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d د</item>
+        <item quantity="one">%1$d د</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">ملفات %1$d سيتم تأمينها في المجلد الخاص ولن يتمكن من الوصول إليها إلا أنت.</item>
+        <item quantity="one">ملف %1$d سيتم تأمينه في المجلد الخاص ولن يتمكن من الوصول إليه إلا أنت.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d إشعار جديد</item>
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">تم حذف الأغاني من مفضلاتي.</item>
+        <item quantity="zero">تم حذف الأغاني من مفضلاتي.</item>
+        <item quantity="one">تم حذف الأغنية من مفضلتي.</item>
+        <item quantity="two">تم حذف الأغاني من مفضلاتي.</item>
+        <item quantity="few">تم حذف الأغاني من مفضلاتي.</item>
+        <item quantity="many">تم حذف الأغاني من مفضلاتي.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">تم حذف الأغاني من قائمة التشغيل.</item>
+        <item quantity="zero">تم حذف الأغاني من قائمة التشغيل.</item>
+        <item quantity="one">تم حذف الأغنية من قائمة التشغيل.</item>
+        <item quantity="two">تم حذف الأغاني من قائمة التشغيل.</item>
+        <item quantity="few">تم حذف الأغاني من قائمة التشغيل.</item>
+        <item quantity="many">تم حذف الأغاني من قائمة التشغيل.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d أغنية محددة</item>
+        <item quantity="zero">%1$d أغنية محددة</item>
+        <item quantity="one">%1$d أغنية محددة</item>
+        <item quantity="two">%1$d أغنية محددة</item>
+        <item quantity="few">%1$d أغاني محددة</item>
+        <item quantity="many">%1$d أغنية محددة</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">أضف إلى قائمة التشغيل (%1$d فيديوهات)</item>
+        <item quantity="one">أضف إلى قائمة التشغيل (%1$d فيديو)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">أضف %1$d فيديوهات إلى قائمة التشغيل</item>
+        <item quantity="one">أضف %1$d فيديو إلى قائمة التشغيل</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d فيديوهات محددة</item>
+        <item quantity="one">%1$d فيديو محدد</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d أغنية</item>
+        <item quantity="zero">%1$d أغنية</item>
+        <item quantity="one">%1$d أغنية</item>
+        <item quantity="two">%1$d أغنية</item>
+        <item quantity="few">%1$d أغاني</item>
+        <item quantity="many">%1$d أغنية</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d أغنية</item>
+        <item quantity="zero">%1$d أغنية</item>
+        <item quantity="one">%1$d أغنية</item>
+        <item quantity="two">%1$d أغنية</item>
+        <item quantity="few">%1$d أغاني</item>
+        <item quantity="many">%1$d أغنية</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d ث</item>
+        <item quantity="one">%1$d ث</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d أغنية محددة</item>
+        <item quantity="zero">%1$d أغنية محددة</item>
+        <item quantity="one">%1$d أغنية محددة</item>
+        <item quantity="two">%1$d أغنية محددة</item>
+        <item quantity="few">%1$d أغاني محددة</item>
+        <item quantity="many">%1$d أغنية محددة</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">تم قفل ملفات %1$d بنجاح. يمكنك الوصول إليه من خلال القائمة←المجلد الخاص.</item>
+        <item quantity="one">تم قفل ملف %1$d بنجاح. يمكنك الوصول إليه من خلال القائمة←المجلد الخاص.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d Files successfully added. You can set PIN to protect your privacy. 0080.</item>
+        <item quantity="one">%1$d.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">تم تأمين ملفات %1$d بنجاح في مجلدك الخاص.</item>
+        <item quantity="one">تم تأمين ملف %1$d بنجاح في مجلدك الخاص.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">تم استرداد ملفات %1$d من مجلدك الخاص.</item>
+        <item quantity="one">تم استرداد ملف %1$d من مجلدك الخاص.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">إلغاء قفل مقاطع %1$d؟</item>
+        <item quantity="one">إلغاء قفل مقطع %1$d؟</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">فيديو</item>
+        <item quantity="zero">فيديو</item>
+        <item quantity="one">فيديو</item>
+        <item quantity="two">فيديوهان</item>
+        <item quantity="few">فيديوهات</item>
+        <item quantity="many">فيديو</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d فيديوهات</item>
+        <item quantity="one">%1$d فيديو</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">سيتم نقل مقاطع الفيديو إلى العامة.</item>
+        <item quantity="one">سيتم نقل الفيديو إلى العامة.</item>
+    </plurals>
+</resources>

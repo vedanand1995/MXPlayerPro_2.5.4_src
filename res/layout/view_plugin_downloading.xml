@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="@dimen/dp250"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp18"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__share_download_dialog_title_color__light"
+        android:id="@id/tv_title"
+        android:layout_width="@dimen/dp232"
+        android:layout_height="wrap_content"
+        android:text="@string/share_plugin_download_dialog_downloading"
+        android:lineSpacingExtra="@dimen/sp4"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="textColor" />
+    <ProgressBar
+        android:id="@id/pb_progress"
+        android:background="@android:color/transparent"
+        android:layout_width="@dimen/dp232"
+        android:layout_height="@dimen/dp6"
+        android:layout_marginTop="@dimen/dp16"
+        android:max="100"
+        android:progress="70"
+        android:progressDrawable="@drawable/mxskin__progress_bar_share_plugin_download__light"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_title"
+        style="?android:progressBarStyleHorizontal" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__share_download_dialog_cancel_color__light"
+        android:gravity="center"
+        android:id="@id/tv_downloading_cancel"
+        android:background="?selectableItemBackground"
+        android:padding="@dimen/dp10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp16"
+        android:text="@string/share_plugin_download_dialog_cancel"
+        android:lineSpacingExtra="@dimen/sp2"
+        android:fontFamily="@font/font_muli_extrabold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/pb_progress"
+        app:mxSkin="textColor" />
+</androidx.constraintlayout.widget.ConstraintLayout>

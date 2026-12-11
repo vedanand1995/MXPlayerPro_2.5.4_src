@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp12"
+        android:textStyle="normal"
+        android:textColor="@drawable/mxskin__selector_textcolor_music_btn__light"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@id/tv_play_next"
+        android:background="@drawable/mxskin__bg_music_btn__light"
+        android:paddingLeft="@dimen/dp12"
+        android:paddingRight="@dimen/dp12"
+        android:layout_width="@dimen/dp100"
+        android:layout_height="@dimen/dp32"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginTop="@dimen/dp8"
+        android:layout_marginBottom="@dimen/dp8"
+        android:text="@string/play_next"
+        android:maxLines="1"
+        android:fontFamily="@font/font_muli_bold"
+        app:mxSkin="background|textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp12"
+        android:textStyle="normal"
+        android:textColor="@drawable/mxskin__selector_textcolor_music_btn__light"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@id/tv_play_later"
+        android:background="@drawable/mxskin__bg_music_btn__light"
+        android:paddingLeft="@dimen/dp12"
+        android:paddingRight="@dimen/dp12"
+        android:layout_width="@dimen/dp100"
+        android:layout_height="@dimen/dp32"
+        android:layout_marginLeft="@dimen/dp16"
+        android:layout_marginTop="@dimen/dp8"
+        android:text="@string/play_later"
+        android:maxLines="1"
+        android:layout_toRightOf="@id/tv_play_next"
+        android:fontFamily="@font/font_muli_bold"
+        app:mxSkin="background|textColor" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/menu_1"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp24"
+        android:layout_height="@dimen/dp24"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_marginRight="@dimen/dp16"
+        android:layout_alignParentRight="true"
+        app:mxSkin="tint"
+        app:tint="@color/mxskin__selector_color_music_icon__light" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/menu_2"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp24"
+        android:layout_height="@dimen/dp24"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_marginRight="@dimen/dp16"
+        android:layout_toLeftOf="@id/menu_1"
+        app:mxSkin="tint"
+        app:tint="@color/mxskin__selector_color_music_icon__light" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/menu_3"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp24"
+        android:layout_height="@dimen/dp24"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_marginRight="@dimen/dp16"
+        android:layout_toLeftOf="@id/menu_2"
+        app:mxSkin="tint"
+        app:tint="@color/mxskin__selector_color_music_icon__light" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/ll_select_all"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp46"
+        android:layout_below="@id/tv_play_next">
+        <CheckBox
+            android:layout_gravity="center_vertical"
+            android:id="@id/check_box"
+            android:clickable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp16"
+            android:button="?mxMusicCheckBoxTint" />
+        <TextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:layout_gravity="center_vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp8"
+            android:tint="@color/mxskin__feed_item_title_color__light"
+            android:text="@string/music_detail_select_all"
+            android:fontFamily="@font/font_muli_semibold"
+            app:mxSkin="textColor" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheckedTextView
+    android:textSize="@dimen/sp12"
+    android:textStyle="normal"
+    android:ellipsize="marquee"
+    android:gravity="center_vertical"
+    android:id="@android:id/text1"
+    android:paddingLeft="@dimen/dp8"
+    android:paddingRight="@dimen/dp8"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp32"
+    android:singleLine="true"
+    android:lineSpacingExtra="4.0sp"
+    android:fontFamily="@font/font_muli"
+    style="?equalizerSubtitle"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" />

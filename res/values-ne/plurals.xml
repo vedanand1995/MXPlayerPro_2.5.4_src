@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d ट्र्याकहरू सम्मिलित गरियो</item>
+        <item quantity="one">%1$d ट्र्याक सम्मिलित गरियो</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">यो नामको फाइलहरू पहिल्यै छन्। निम्न फाइलहरू नयाँ फाइलहरू द्वारा प्रतिस्थापन गरिनेछन्।</item>
+        <item quantity="one">यो नामको फाइल पहिल्यै छ। निम्न फाइल नयाँ फाइल द्वारा प्रतिस्थापन गरिनेछ।</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">के तपाईं यी सामग्रीहरू हटाउन चाहानुहुन्छ ?</item>
+        <item quantity="one">के तपाईं यो सामग्री हटाउन चाहानुहुन्छ ?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d दिन</item>
+        <item quantity="one">%1$d दिन</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d फाइलहरू</item>
+        <item quantity="one">%1$d फाइल</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d फोल्डरहरू</item>
+        <item quantity="one">%1$d फोल्डर</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d घण्टा</item>
+        <item quantity="one">%1$d घण्टा</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d सामग्रीहरू छनौट गरिएका</item>
+        <item quantity="one">%1$d सामग्री छनौट गरिएको</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d बस्तुहरू</item>
+        <item quantity="one">%1$d बस्तु</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d मिडिया फाइलहरू</item>
+        <item quantity="one">%1$d मिडिया फाइल</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d मिनेट</item>
+        <item quantity="one">%1$d मिनेट</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d भिडियाहरू</item>
+        <item quantity="one">%1$d भिडियो</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">के तपाईँं पक्का यि भिडियाहरू हटाउन चाहानुहुन्छ?</item>
+        <item quantity="one">के तपाईं पक्का यो भिडियो हटाउन चाहानुहुन्छ?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">निम्न फाइलहरू स्थायी रूपमा हटाइने छन्।</item>
+        <item quantity="one">निम्न फाइल स्थायी रूपमा हटाइने छ।</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">निम्न बस्तुहरू स्थायी रूपमा हटाइने छन्।</item>
+        <item quantity="one">तलको बस्तु स्थायी रूपमा हटाइनेछ।</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">फाइलहरू</item>
+        <item quantity="one">फाइल</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">फोल्डरहरू</item>
+        <item quantity="one">फोल्डर</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d घण्टा</item>
+        <item quantity="one">%1$d घण्टा</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d वस्तुहरू</item>
+        <item quantity="one">%1$d वस्तु</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d बस्तुहरू कपि भए ।</item>
+        <item quantity="one">%1$d बस्तु कपि भयो ।</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d बस्तुहरू सारियो ।</item>
+        <item quantity="one">%1$d बस्तु सारियो ।</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d मिनेट</item>
+        <item quantity="one">%1$d मिनेट</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d फाइलहरू तपाईँंको निजी फोल्डरमा लक हुनेछन् र तपाईँं मात्र पहुँच योग्य हुनेछ।</item>
+        <item quantity="one">%1$d फाइल तपाईँंको निजी फोल्डरमा लक हुनेछ र तपाईँं मात्र पहुँच योग्य हुनेछ।</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d नयाँ सूचनाहरू</item>
+        <item quantity="one">%d नयाँ सूचना</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d गीतहरू छानिए</item>
+        <item quantity="one">%1$d गीत छानियो</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">बनाउने सुचीमा थप्नुहोस् (%1$d भिडियाहरू)</item>
+        <item quantity="one">बजाउने सुचीमा थप्नुहोस् (%1$d भिडियो)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">%1$d भिडियाहरू बजाउने सुचीमा थप्नुहोस्</item>
+        <item quantity="one">%1$d भिडियो बनाउने सुचीमा थप्नुहोस्</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d भिडियाहरू छानिए</item>
+        <item quantity="one">%1$d भिडियो छानिएका छन्</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d गीतहरू</item>
+        <item quantity="one">%1$d गीत</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d गीतहरू</item>
+        <item quantity="one">%1$d गीत</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">के तपाइँ यी गीतहरू हटाउन निश्चित हुनुहुन्छ?</item>
+        <item quantity="one">के तपाइँ यो गीत हटाउन निश्चित हुनुहुन्छ?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d सेकेण्ड</item>
+        <item quantity="one">%1$d सेकेण्ड</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">%1$d फाइलहरू सेयर गर्नुहोस्</item>
+        <item quantity="one">%1$d फाइल सेयर गर्नुहोस्</item>
+    </plurals>
+    <plurals name="share_file_btn_text">
+        <item quantity="other">फाइलहरू सेयर गर्नुहोस् (%1$d)</item>
+        <item quantity="one">फाइल सेयर गर्नुहोस् (%1$d)</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d गीतहरू छानिए</item>
+        <item quantity="one">%1$d गीत छानियो</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d फाइलहरू सफलतापूर्वक लक गरियो । तपाईँं ड्रयर मेनू → निजी फोल्डरबाट पहुँच गर्न सक्नुहुनेछ।</item>
+        <item quantity="one">%1$d फाइल सफलतापूर्वक लक गरियो । तपाईँं ड्रयर मेनू → निजी फोल्डरबाट पहुँच गर्न सक्नुहुनेछ।</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d फाइलहरू सफलतापूर्वक तपाईंको निजी फोल्डरमा लक गरिएको छ ।</item>
+        <item quantity="one">%1$d फाइल सफलतापूर्वक निजी फोल्डरमा लक गरिएको छ ।</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d फाइलहरू तपाईंको निजी फोल्डरबाट सफलतापूर्वक पुन: प्राप्ति भयो।</item>
+        <item quantity="one">%1$d फाइल तपाईंको निजी फोल्डरबाट सफलतापूर्वक पुन: प्राप्ति भयो।</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$d भिडियाहरू अनलक गर्न चाहनुहुन्छ?</item>
+        <item quantity="one">%1$d भिडियो अनलक गर्न चाहानुहुन्छ?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">भिडियाहरू</item>
+        <item quantity="one">भिडियो</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d भिडियाहरू</item>
+        <item quantity="one">%1$d भिडियो</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">भिडियाहरू सार्वजनिकमा सारिनेछन्।</item>
+        <item quantity="one">भिडियो सार्वजनिकमा सारिनेछ।</item>
+    </plurals>
+</resources>

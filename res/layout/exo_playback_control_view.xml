@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:id="@id/exo_normal_control"
+    android:background="#1a000000"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:id="@id/exo_middle_control"
+        android:paddingTop="4.0dip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <ImageButton
+            android:id="@id/exo_prev"
+            android:visibility="gone"
+            style="@style/ExoMediaButton.Previous" />
+        <ImageButton
+            android:id="@id/exo_rew"
+            android:visibility="gone"
+            style="@style/ExoMediaButton.Rewind" />
+        <ImageButton
+            android:id="@id/exo_shuffle"
+            style="@style/ExoMediaButton.Shuffle" />
+        <ImageButton
+            android:id="@id/exo_repeat_toggle"
+            style="@style/ExoMediaButton" />
+        <ImageButton
+            android:id="@id/exo_play"
+            style="@style/ExoMediaButton.Play" />
+        <ImageButton
+            android:id="@id/exo_pause"
+            style="@style/ExoMediaButton.Pause" />
+        <ImageButton
+            android:id="@id/exo_ffwd"
+            android:visibility="gone"
+            style="@style/ExoMediaButton.FastForward" />
+        <ImageButton
+            android:id="@id/exo_next"
+            android:visibility="gone"
+            style="@style/ExoMediaButton.Next" />
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:id="@id/controller_bottom"
+        android:background="@drawable/tool_bar_gradient_bottom_bg"
+        android:paddingTop="4.0dip"
+        android:paddingBottom="4.0dip"
+        android:layout_width="fill_parent"
+        android:layout_height="48.0dip">
+        <TextView
+            android:textSize="11.0dip"
+            android:textStyle="bold"
+            android:textColor="#ffffffff"
+            android:layout_gravity="center_vertical"
+            android:id="@id/exo_position"
+            android:paddingLeft="8.0dip"
+            android:paddingRight="0.0dip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8.0dip"
+            android:lines="1"
+            android:includeFontPadding="false"
+            android:layout_marginStart="8.0dip" />
+        <com.google.android.exoplayer2.ui.DefaultTimeBar
+            android:layout_gravity="center_vertical"
+            android:id="@id/exo_progress"
+            android:visibility="invisible"
+            android:layout_width="0.0dip"
+            android:layout_height="26.0dip"
+            android:layout_weight="1.0"
+            app:bar_height="2.0dip"
+            app:buffered_color="#7fffffff"
+            app:played_color="#ff3c8cf0"
+            app:scrubber_enabled_size="16.0dip"
+            app:unplayed_color="#4cffffff" />
+        <TextView
+            android:textSize="11.0dip"
+            android:textStyle="bold"
+            android:textColor="#ffffffff"
+            android:layout_gravity="center_vertical"
+            android:id="@id/exo_duration"
+            android:paddingLeft="0.0dip"
+            android:paddingRight="8.0dip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lines="1"
+            android:includeFontPadding="false" />
+        <ImageView
+            android:id="@id/exo_fullscreen"
+            android:paddingLeft="8.0dip"
+            android:paddingRight="16.0dip"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:src="@drawable/ic_online_fullscreen"
+            android:scaleType="center" />
+    </LinearLayout>
+    <include
+        layout="@layout/exo_preview_layout" />
+</FrameLayout>

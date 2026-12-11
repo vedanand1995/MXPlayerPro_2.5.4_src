@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_enabled="false">
+        <layer-list>
+            <item>
+                <shape
+                    android:shape="oval"
+                    android:useLevel="true">
+                    <size
+                        android:height="@dimen/dp10"
+                        android:width="@dimen/dp10" />
+                    <solid
+                        android:color="@color/transparent" />
+                </shape>
+            </item>
+            <item
+                android:left="@dimen/dp10"
+                android:top="@dimen/dp10"
+                android:right="@dimen/dp10"
+                android:bottom="@dimen/dp10">
+                <shape
+                    android:shape="oval"
+                    android:useLevel="true">
+                    <size
+                        android:height="@dimen/dp10"
+                        android:width="@dimen/dp10" />
+                    <solid
+                        android:color="#ff3a3734" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape
+                    android:shape="oval"
+                    android:useLevel="true">
+                    <size
+                        android:height="@dimen/dp10"
+                        android:width="@dimen/dp10" />
+                    <solid
+                        android:color="@color/transparent" />
+                </shape>
+            </item>
+            <item
+                android:left="@dimen/dp10"
+                android:top="@dimen/dp10"
+                android:right="@dimen/dp10"
+                android:bottom="@dimen/dp10">
+                <shape
+                    android:shape="oval"
+                    android:useLevel="true">
+                    <size
+                        android:height="@dimen/dp10"
+                        android:width="@dimen/dp10" />
+                    <solid
+                        android:color="?colorAccent" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

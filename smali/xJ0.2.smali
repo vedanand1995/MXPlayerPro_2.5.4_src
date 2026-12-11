@@ -1,0 +1,20 @@
+.class public final LxJ0;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final a:Ljava/security/SecureRandom;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Ljava/security/SecureRandom;
+
+    invoke-direct {v0}, Ljava/security/SecureRandom;-><init>()V
+
+    sput-object v0, LxJ0;->a:Ljava/security/SecureRandom;
+
+    return-void
+.end method

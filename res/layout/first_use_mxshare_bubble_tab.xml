@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:gravity="center"
+    android:id="@id/bublble_layout"
+    android:background="@drawable/mxskin__combined_shape__light"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/mx_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="30.0dip"
+        android:layout_marginTop="4.0dip"
+        android:src="@drawable/mx_share" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="11.0sp"
+        android:textStyle="normal"
+        android:textColor="#ff505a78"
+        android:id="@id/tip_text"
+        android:layout_width="200.0dip"
+        android:layout_height="16.0dip"
+        android:layout_marginLeft="30.0dip"
+        android:text="@string/mxshare_coach_mark_message"
+        android:layout_below="@id/mx_image"
+        android:fontFamily="@font/font_muli"
+        app:mxSkin="textColor" />
+</RelativeLayout>

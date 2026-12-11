@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d rada on sisestatud</item>
+        <item quantity="one">%1$d rada on sisestatud</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d albumit valitud</item>
+        <item quantity="one">%1$d album valitud</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d artisti valitud</item>
+        <item quantity="one">%1$d artist valitud</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Samanimelised failid on juba olemas. Need failid asendatakse uutega.</item>
+        <item quantity="one">Samanimeline fail on juba olemas. See fail asendatakse uuega.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Kas olete kindel, et soovite need üksused kustutada?</item>
+        <item quantity="one">Oled kindel, et soovid selle üksuse kustutada</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d päeva</item>
+        <item quantity="one">%1$d päev</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d faili</item>
+        <item quantity="one">%1$d fail</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d kataloogi</item>
+        <item quantity="one">%1$d kataloog</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d tundi</item>
+        <item quantity="one">%1$d tund</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d elementi valitud</item>
+        <item quantity="one">%1$d element valitud</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d kirjet</item>
+        <item quantity="one">%1$d kirje</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d meediafaili</item>
+        <item quantity="one">%1$d meediafail</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minutit</item>
+        <item quantity="one">%1$d minut</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d videot</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">Kas olete kindel, et soovite need albumid kustutada?</item>
+        <item quantity="one">Olete kindel, et soovite eemaldada selle albumi?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">Kas olete kindel, et soovite need artistid kustutada?</item>
+        <item quantity="one">Olete kindel, et soovite eemaldada selle artisti?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">Kas olete kindel, et soovite need kaustad kustutada?</item>
+        <item quantity="one">Oled kindel, et soovid seda kausta kustutada?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">Oled sa kindel et soovid kustutada need lood?</item>
+        <item quantity="one">Oled kindel, et soovid kustutada selle loo?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Oled kindel, et soovid neid videoid eemaldada?</item>
+        <item quantity="one">Oled kindel, et soovid selle video eemaldada?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Järgnevad failid kustutatakse jäädavalt.</item>
+        <item quantity="one">Järgnev fail kustutatakse jäädavalt.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Järgnevad kirjed kustutatakse jäädavalt.</item>
+        <item quantity="one">Järgnev kirje kustutatakse jäädavalt.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">faili</item>
+        <item quantity="one">fail</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d kausta valitud</item>
+        <item quantity="one">%1$d kaust valitud</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">kataloogi</item>
+        <item quantity="one">kataloog</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d tundi</item>
+        <item quantity="one">%1$d tund</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d kirjet</item>
+        <item quantity="one">%1$d kirje</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d kirjet kopeeritud.</item>
+        <item quantity="one">%1$d kirje kopeeritud.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d kirjet liigutatud.</item>
+        <item quantity="one">%1$d kirje liigutatud.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d minutit</item>
+        <item quantity="one">%1$d min</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d faili lukustatakse teie privaatses kaustas ja neile pääsete juurde ainult teie.</item>
+        <item quantity="one">%1$d fail lukustatakse teie privaatses kaustas ja neile pääsete juurde ainult teie.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d uut märguannet</item>
+        <item quantity="one">%d uus märguanne</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">Lood kustutati minu lemmikutest.</item>
+        <item quantity="one">Lugu kustutati minu lemmikutest.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">Lood esitusloendist kustutatud.</item>
+        <item quantity="one">Lugu esitusloendist kustutatud.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d lugu valitud</item>
+        <item quantity="one">%1$d lugu valitud</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Lisa esitusloendisse (%1$d videot)</item>
+        <item quantity="one">Lisa esitusloendisse (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Lisage esitusloendisse %1$d videot</item>
+        <item quantity="one">Lisage esitusloendisse %1$d video</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d videod valitud</item>
+        <item quantity="one">%1$d video valitud</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d lugu</item>
+        <item quantity="one">%1$d lugu</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d lugu</item>
+        <item quantity="one">%1$d lugu</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d sekundit</item>
+        <item quantity="one">%1$d sekund</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">JAGA %1$d FAILI</item>
+        <item quantity="one">JAGA %1$d FAIL</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d lugu valitud</item>
+        <item quantity="one">%1$d lugu valitud</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d faili lukustati edukalt. Pääsete juurde Sahtli menüü → Privaatne kaust.</item>
+        <item quantity="one">%1$d fail lukustati edukalt. Pääsete juurde Sahtli menüü → Privaatne kaust.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d faili edukalt lisatud. Oma privaatsuse kaitsmiseks saate määrata PIN-koodi.</item>
+        <item quantity="one">%1$d fail edukalt lisatud. Oma privaatsuse kaitsmiseks saate määrata PIN-koodi.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d faili lukustati edukalt teie privaatsesse kausta.</item>
+        <item quantity="one">%1$d fail lukustati edukalt teie privaatsesse kausta.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d faili on teie privaatkaustast edukalt taastatud.</item>
+        <item quantity="one">%1$d fail on teie privaatkaustast edukalt taastatud.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Deplokeeri %1$d videot?</item>
+        <item quantity="one">Deplokeeri %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">videot</item>
+        <item quantity="one">video</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d videot</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Videod teisaldatakse avalikuks.</item>
+        <item quantity="one">Video teisaldatakse avalikuks.</item>
+    </plurals>
+</resources>

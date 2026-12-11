@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/dp48"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_icon"
+        android:layout_width="@dimen/dp40"
+        android:layout_height="@dimen/dp40"
+        android:layout_marginLeft="@dimen/dp16"
+        android:src="@drawable/mxskin__ic_default_folder__light"
+        android:layout_centerVertical="true" />
+    <TextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/_35344c"
+        android:ellipsize="end"
+        android:id="@id/tv_name"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp8"
+        android:layout_marginRight="@dimen/dp16"
+        android:singleLine="true"
+        android:layout_toLeftOf="@id/rb_select"
+        android:layout_toRightOf="@id/iv_icon"
+        android:layout_centerVertical="true"
+        android:lineSpacingExtra="4.0sp"
+        android:fontFamily="@font/font_muli" />
+    <RadioButton
+        android:id="@id/rb_select"
+        android:background="@drawable/radiobutton_background_selector"
+        android:clickable="false"
+        android:layout_width="@dimen/dp20"
+        android:layout_height="@dimen/dp20"
+        android:button="@null"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/dp16"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

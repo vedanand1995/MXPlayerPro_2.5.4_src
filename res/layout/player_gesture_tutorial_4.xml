@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline
+        android:orientation="horizontal"
+        android:id="@id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.36"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_gesture_tutorial_subtitle"
+        android:layout_width="@dimen/dp360"
+        android:layout_height="@dimen/dp100"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/guideline"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:srcCompat="@drawable/gesture_subtitle" />
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:id="@id/ll_player_gesture_subtitle"
+        android:paddingLeft="@dimen/dp9"
+        android:paddingRight="@dimen/dp9"
+        android:layout_width="@dimen/dp360"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp15"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_gesture_tutorial_subtitle">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp11"
+            android:textColor="@color/tag_blue"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:layout_width="@dimen/dp108"
+            android:layout_height="wrap_content"
+            android:text="@string/gesture_tutorial_subtitle_tip_1"
+            android:maxLines="2"
+            android:lineSpacingExtra="6.0sp"
+            android:fontFamily="@font/font_muli" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp11"
+            android:textColor="@color/tag_blue"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:layout_width="@dimen/dp108"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp9"
+            android:layout_marginRight="@dimen/dp9"
+            android:text="@string/gesture_tutorial_subtitle_tip_2"
+            android:maxLines="2"
+            android:lineSpacingExtra="6.0sp"
+            android:fontFamily="@font/font_muli" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp11"
+            android:textColor="@color/tag_blue"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:layout_width="@dimen/dp108"
+            android:layout_height="wrap_content"
+            android:text="@string/gesture_tutorial_subtitle_tip_3"
+            android:maxLines="2"
+            android:lineSpacingExtra="6.0sp"
+            android:fontFamily="@font/font_muli" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

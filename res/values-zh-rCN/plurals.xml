@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">已插入 %1$d 首曲目</item>
+        <item quantity="one">已插入 %1$d 首曲目</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">已选择 %1$d 个专辑</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">已选择 %1$d 位艺术家</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">已有同名文件。下列文件会被新文件替换。</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">您确定要删除这些项目吗？</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d 天</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d 个文件</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d 个文件夹</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d 小时</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">已选择%1$d个项目</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d 个项目</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d 个媒体文件</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d 分钟</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d 个视频</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">您确定要删除选中专辑吗？</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">您确定要删除选中艺术家吗？</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">您确定要删除选中文件夹吗？</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">您确定要删除选中歌曲吗？</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">您确定想要移除这些视频吗？</item>
+        <item quantity="one">您确定想要移除此视频吗？</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">下列文件会被永久删除</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">下列项目会被永久删除</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">文件</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">已选择 %1$d 个文件夹</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">文件夹</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d 小时</item>
+        <item quantity="one">%1$d 小时</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d 个项目</item>
+        <item quantity="one">%1$d 个项目</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">已复制 %1$d 个项目</item>
+        <item quantity="one">已复制 %1$d 个项目</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">已移动 %1$d 个项目</item>
+        <item quantity="one">已移动 %1$d 个项目</item>
+    </plurals>
+    <plurals name="media_manager_large_music_tips">
+        <item quantity="other">可清理 %1$d 个超过 50MB 的音乐文件</item>
+        <item quantity="one">可清理 %1$d 个超过 50MB 的音乐文件</item>
+    </plurals>
+    <plurals name="media_manager_large_video_tips">
+        <item quantity="other">可清理 %1$d 个超过 50MB 的视频</item>
+        <item quantity="one">可清理 %1$d 个超过 50MB 的视频</item>
+    </plurals>
+    <plurals name="media_manager_watched_video_tips">
+        <item quantity="other">%1$d 个观看过的视频可清理</item>
+        <item quantity="one">%1$d 个观看过的视频可清理</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d 分钟</item>
+        <item quantity="one">%1$d 分钟</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d 个项目会被锁定在您的私密文件夹中且只可被您访问</item>
+        <item quantity="one">%1$d 个项目会被锁定在您的私密文件夹中且只可被您访问</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d 条新通知</item>
+        <item quantity="one">%d 条新通知</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">从收藏夹中删除的歌曲。</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">从播放列表中删除的歌曲。</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">已选择 %1$d 首歌</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">添加到播放列表（%1$d 个视频）</item>
+        <item quantity="one">添加到播放列表（%1$d 个视频）</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">添加 %1$d 个视频到播放列表</item>
+        <item quantity="one">添加 %1$d 个视频到播放列表</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">已选择 %1$d 个视频</item>
+        <item quantity="one">已选择 %1$d 个视频</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d 首歌</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d 首歌</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d 个视频</item>
+        <item quantity="one">%1$d 个视频</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s（%2$s 字节）</item>
+        <item quantity="one">%1$s（%2$s 字节）</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">是否清除这些歌曲？</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d 秒</item>
+        <item quantity="one">%1$d 秒</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">分享 %1$d 个文件</item>
+        <item quantity="one">分享 %1$d 个文件</item>
+    </plurals>
+    <plurals name="share_file_btn_text">
+        <item quantity="other">共享文件（%1$d）</item>
+        <item quantity="one">共享文件（%1$d）</item>
+    </plurals>
+    <plurals name="share_notification_complete_info">
+        <item quantity="other">%1$d个文件已传输</item>
+        <item quantity="one">%1$d个文件已传输</item>
+    </plurals>
+    <plurals name="share_notification_transmission_progress">
+        <item quantity="other">%1$d个文件正在传输…</item>
+        <item quantity="one">%1$d个文件正在传输…</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">已选择 %1$d 首歌</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">已成功锁定 %1$d 个文件。您可以从抽屉菜单→私密文件夹访问。</item>
+        <item quantity="one">已成功锁定 %1$d 个文件。您可以从抽屉菜单→私密文件夹访问。</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">已成功添加 %1$d 个文件。您可设置隐私 PIN 码。</item>
+        <item quantity="one">已成功添加 %1$d 个文件。您可设置隐私 PIN 码。</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">已成功在您的私密文件夹中锁定 %1$d 个文件</item>
+        <item quantity="one">已成功在您的私密文件夹中锁定 %1$d 个文件</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">已成功从您的私密文件夹恢复 %1$d 个文件</item>
+        <item quantity="one">已成功从您的私密文件夹恢复 %1$d 个文件</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">解锁 %1$d 个视频吗？</item>
+        <item quantity="one">解锁 %1$d 个视频吗？</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">视频</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d 个视频</item>
+        <item quantity="one">%1$d 个视频</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">将会移动视频到公开文件夹</item>
+        <item quantity="one">将会移动视频到公开文件夹</item>
+    </plurals>
+</resources>

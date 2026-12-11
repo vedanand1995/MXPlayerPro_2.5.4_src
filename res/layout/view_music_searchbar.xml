@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="horizontal"
+    android:id="@id/container"
+    android:focusableInTouchMode="true"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_weight="1.0"
+        layout="@layout/search_music" />
+    <TextView
+        android:textSize="@dimen/sp_14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__96a2ba_85929c__light"
+        android:gravity="center"
+        android:layout_gravity="center|right"
+        android:id="@id/tv_cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp16"
+        android:text="@string/cancel_small"
+        android:layout_centerVertical="true"
+        android:lineSpacingExtra="6.0sp"
+        android:fontFamily="@font/font_muli_semibold"
+        app:mxSkin="textColor" />
+</LinearLayout>

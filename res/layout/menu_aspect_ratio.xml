@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:paddingLeft="@dimen/dp24"
+    android:paddingRight="@dimen/dp24"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="@id/place_holder"
+        android:layout_width="@dimen/dp34"
+        android:layout_height="10.0dip"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:textSize="@dimen/sp18"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:id="@id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp16"
+        android:text="@string/aspect_ratio"
+        android:lineSpacingExtra="8.0sp"
+        android:fontFamily="@font/font_muli_bold"
+        app:layout_constraintStart_toEndOf="@id/place_holder"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.Guideline
+        android:orientation="vertical"
+        android:id="@id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_begin="@dimen/dp156" />
+    <RadioGroup
+        android:id="@id/rb_group"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/textView3">
+        <androidx.appcompat.widget.AppCompatRadioButton
+            android:textSize="@dimen/sp14"
+            android:textColor="@color/white"
+            android:gravity="center_vertical"
+            android:id="@id/rb_default"
+            android:paddingLeft="@dimen/dp6"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp14"
+            android:layout_marginBottom="@dimen/dp7"
+            android:fontFamily="@font/font_muli"
+            app:layout_constraintTop_toBottomOf="@id/textView3" />
+        <androidx.appcompat.widget.AppCompatRadioButton
+            android:textSize="@dimen/sp14"
+            android:textColor="@color/white"
+            android:gravity="center_vertical"
+            android:id="@id/rb_1_1"
+            android:paddingLeft="@dimen/dp6"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp7"
+            android:layout_marginBottom="@dimen/dp7"
+            android:fontFamily="@font/font_muli"
+            app:layout_constraintTop_toBottomOf="@id/tv_default" />
+        <androidx.appcompat.widget.AppCompatRadioButton
+            android:textSize="@dimen/sp14"
+            android:textColor="@color/white"
+            android:gravity="center_vertical"
+            android:id="@id/rb_4_3"
+            android:paddingLeft="@dimen/dp6"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp7"
+            android:layout_marginBottom="@dimen/dp7"
+            android:fontFamily="@font/font_muli" />
+        <androidx.appcompat.widget.AppCompatRadioButton
+            android:textSize="@dimen/sp14"
+            android:textColor="@color/white"
+            android:gravity="center_vertical"
+            android:id="@id/rb_16_9"
+            android:paddingLeft="@dimen/dp6"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp7"
+            android:layout_marginBottom="@dimen/dp7"
+            android:fontFamily="@font/font_muli" />
+        <androidx.appcompat.widget.AppCompatRadioButton
+            android:textSize="@dimen/sp14"
+            android:textColor="@color/white"
+            android:gravity="center_vertical"
+            android:id="@id/rb_custom"
+            android:paddingLeft="@dimen/dp6"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp7"
+            android:layout_marginBottom="@dimen/dp7"
+            android:fontFamily="@font/font_muli" />
+    </RadioGroup>
+    <androidx.appcompat.widget.AppCompatCheckBox
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:id="@id/cb_apply_to_all"
+        android:paddingLeft="@dimen/dp6"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp7"
+        android:text="@string/apply_to_all_videos"
+        android:fontFamily="@font/font_muli"
+        app:buttonTint="@color/mxskin__menu_checkbox_color__light"
+        app:layout_constraintTop_toBottomOf="@id/rb_group" />
+</androidx.constraintlayout.widget.ConstraintLayout>

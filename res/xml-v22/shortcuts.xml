@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:icon="@drawable/sc_email"
+        android:enabled="true"
+        android:shortcutId="callback"
+        android:shortcutShortLabel="@string/bug_report_type_feedback"
+        android:shortcutLongLabel="@string/bug_report_type_feedback">
+        <intent
+            android:targetPackage="com.mxtech.videoplayer.pro"
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.mxtech.videoplayer.pro.ActivityWelcomeMX" />
+        <intent
+            android:targetPackage="com.mxtech.videoplayer.pro"
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.mxtech.videoplayer.help.BugReportDetailActivity">
+            <extra
+                android:name="issue_type_index"
+                android:value="3" />
+            <extra
+                android:name="source"
+                android:value="shortcut" />
+            <extra
+                android:name="from_page"
+                android:value="appShortcut" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:icon="@drawable/sc_recently_played"
+        android:enabled="true"
+        android:shortcutId="recentlyplayed"
+        android:shortcutShortLabel="@string/recently"
+        android:shortcutLongLabel="@string/recent_played">
+        <intent
+            android:targetPackage="com.mxtech.videoplayer.pro"
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.mxtech.videoplayer.pro.ActivityWelcomeMX" />
+        <intent
+            android:targetPackage="com.mxtech.videoplayer.pro"
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.mxtech.mediamanager.MediaManagerListActivity">
+            <extra
+                android:name="sort_type"
+                android:value="3" />
+            <extra
+                android:name="source"
+                android:value="shortcut" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:icon="@drawable/sc_mx_transfer"
+        android:enabled="true"
+        android:shortcutId="filetransfer"
+        android:shortcutShortLabel="@string/transfer"
+        android:shortcutLongLabel="@string/file_transfer">
+        <intent
+            android:targetPackage="com.mxtech.videoplayer.pro"
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.mxtech.videoplayer.pro.ActivityWelcomeMX" />
+        <intent
+            android:targetPackage="com.mxtech.videoplayer.pro"
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.mxtech.videoplayer.mxtransfer.ui.ActionActivity">
+            <extra
+                android:name="source"
+                android:value="shortcut" />
+        </intent>
+    </shortcut>
+</shortcuts>

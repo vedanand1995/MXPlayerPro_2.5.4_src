@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d টি ট্র্যাক ঢোকানো হয়েছে</item>
+        <item quantity="one">%1$d টি ট্র্যাক ঢোকানো হয়েছে</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$dটি অ্যালবাম নির্বাচন করা হয়েছে৷</item>
+        <item quantity="one">%1$d অ্যালবাম নির্বাচন করা হয়েছে৷</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d শিল্পী নির্বাচন করা হয়েছে৷</item>
+        <item quantity="one">%1$d শিল্পী নির্বাচিত৷</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">একই নামের ফাইলগুলি আগে থেকেই রয়েছে। নিম্নলিখিত ফাইলগুলি নতুনগুলি নতুন ফাইলগুলি দ্বারা প্রতিস্থাপিত হবে।</item>
+        <item quantity="one">একই নামের একটি ফাইল আগে থেকেই রয়েছে। নিম্নলিখিত ফাইলটি নতুনটির দ্বারা প্রতিস্থাপিত হবে।</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">আপনি নিশ্চিত এই আইটেমগুলি ডিলিট করতে চান?</item>
+        <item quantity="one">আপনি মুছে ফেলতে চান</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d দিন</item>
+        <item quantity="one">%1$d দিন</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$dটি ফাইল</item>
+        <item quantity="one">%1$dটি ফাইল</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$dটি ফোল্ডার</item>
+        <item quantity="one">%1$dটি ফোল্ডার</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ঘণ্টা</item>
+        <item quantity="one">%1$d ঘণ্টা</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d আইটেম নির্বাচন করা হয়েছে৷</item>
+        <item quantity="one">%1$d আইটেম নির্বাচিত</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$dটি আইটেম</item>
+        <item quantity="one">%1$dটি আইটেম</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$dটি মিডিয়া</item>
+        <item quantity="one">%1$dটি মিডিয়া</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d মিনিট</item>
+        <item quantity="one">%1$d মিনিট</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$dটি ভিডিও</item>
+        <item quantity="one">%1$dটি ভিডিও</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">আপনি কি এই অ্যালবামগুলি মুছতে চান?</item>
+        <item quantity="one">আপনি কি এই অ্যালবাম মুছে ফেলার বিষয়ে নিশ্চিত?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">আপনি কি নিশ্চিত যে আপনি এই শিল্পীদের মুছতে চান?</item>
+        <item quantity="one">আপনি কি নিশ্চিত যে আপনি এই শিল্পীটি মুছতে চান?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">আপনি কি এই ফোল্ডারগুলি মুছতে চান?</item>
+        <item quantity="one">আপনি কি এই ফোল্ডারটি মুছে ফেলার বিষয়ে নিশ্চিত?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">আপনি কি নিশ্চিত যে আপনি এই গানগুলি মুছতে চান?</item>
+        <item quantity="one">আপনি কি নিশ্চিত যে আপনি এই গানটি মুছতে চান?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">আপনি কি নিশ্চিত যে এই ভিডিওগুলি অপসারণ করতে চান?</item>
+        <item quantity="one">আপনি কি নিশ্চিত যে এই ভিডিওটি অপসারণ করতে চান?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">নিম্নোক্ত ফাইলগুলি স্থায়ীভাবে মুছে ফেলা হবে।</item>
+        <item quantity="one">নিম্নোক্ত ফাইলটি স্থায়ীভাবে মুছে ফেলা হবে।</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">নিম্নোক্ত আইটেমগুলি স্থায়ীভাবে মুছে ফেলা হবে।</item>
+        <item quantity="one">নিম্নোক্ত আইটেমটি স্থায়ীভাবে মুছে ফেলা হবে।</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">ফাইলগুলি</item>
+        <item quantity="one">ফাইল</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$dটি ফোল্ডার নির্বাচন করা হয়েছে৷</item>
+        <item quantity="one">%1$d ফোল্ডার নির্বাচন করা হয়েছে৷</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">ফোল্ডারগুলি</item>
+        <item quantity="one">ফোল্ডার</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d ঘন্টা</item>
+        <item quantity="one">%1$d ঘণ্টা</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d টি আইটেম</item>
+        <item quantity="one">%1$d টি আইটেম</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d টি আইটেম কপি হয়েছে।</item>
+        <item quantity="one">%1$d টি আইটেম কপি হয়েছে।</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d টি আইটেম সরানো হয়েছে।</item>
+        <item quantity="one">%1$d টি আইটেম সরানো হয়েছে।</item>
+    </plurals>
+    <plurals name="media_manager_large_music_tips">
+        <item quantity="other">50MB-এর বেশি %1$dটি মিউজিক ফাইল সাফ করা যেতে পারে৷</item>
+        <item quantity="one">50MB-এর বেশি %1$d মিউজিক ফাইল পরিষ্কার করা যেতে পারে৷</item>
+    </plurals>
+    <plurals name="media_manager_large_video_tips">
+        <item quantity="other">50MB এর বেশি %1$dটি ভিডিও পরিষ্কার করা যেতে পারে৷</item>
+        <item quantity="one">50MB এর বেশি %1$dটি ভিডিও পরিষ্কার করা যেতে পারে৷</item>
+    </plurals>
+    <plurals name="media_manager_watched_video_tips">
+        <item quantity="other">%1$dটি দেখা ভিডিও পরিষ্কার করা যেতে পারে৷</item>
+        <item quantity="one">%1$dটি দেখা ভিডিও পরিষ্কার করা যেতে পারে৷</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d মিনিট</item>
+        <item quantity="one">%1$dমিনিট</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d টি ফাইল আপনার প্রােট ফোল্ডারে লক করা হবে আর একমাত্র আপনি আক্সেস করতে পারবেন।</item>
+        <item quantity="one">%1$d টি ফাইল আপনার প্রাভেট ফোল্ডারে লক করা হবে আর একমাত্র আপনি আক্সেস করতে পারবেন।</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%dটি নতুন বিজ্ঞপ্তি</item>
+        <item quantity="one">%dটি নতুন বিজ্ঞপ্তি</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">আমার প্রিয় থেকে মুছে ফেলা গানগুলি।</item>
+        <item quantity="one">আমার প্রিয় থেকে গান মুছে ফেলা হয়েছে।</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">প্লেলিস্ট থেকে মুছে ফেলা গান।</item>
+        <item quantity="one">প্লেলিস্ট থেকে মুছে ফেলা গান।</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d গান নির্বাচিত</item>
+        <item quantity="one">%1$d টি গান নির্বাচন করা হয়েছে</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">প্লেলিস্টে যোগ করুন (%1$d টি ভিডিও)</item>
+        <item quantity="one">প্লেলিস্টে যোগ করুন (%1$d টি ভিডিও)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">প্লেলিস্টে %1$d টি ভিডিও যোগ করুন</item>
+        <item quantity="one">প্লেলিস্টে %1$d টি ভিডিও যোগ করুন</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d টি ভিডিও বাছা হয়েছে</item>
+        <item quantity="one">%1$d টি ভিডিও বাছা হয়েছে</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$dটি গান</item>
+        <item quantity="one">%1$d টি গান</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$dটি গান</item>
+        <item quantity="one">%1$d টি গান</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$dটি ভিডিও</item>
+        <item quantity="one">%1$dটি ভিডিও</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s বাইট)</item>
+        <item quantity="one">%1$s (%2$s বাইট)</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">আপনি কি এই গানগুলি সরাতে চান?</item>
+        <item quantity="one">আপনি কি এই গানটি সরানোর বিষয়ে নিশ্চিত?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d সেকেন্ড</item>
+        <item quantity="one">%1$d সেকেন্ড</item>
+    </plurals>
+    <plurals name="share_file_btn_file">
+        <item quantity="other">%1$dটি ফাইল শেয়ার করুন</item>
+        <item quantity="one">%1$dটি ফাইল শেয়ার করুন</item>
+    </plurals>
+    <plurals name="share_file_btn_text">
+        <item quantity="other">ফাইল শেয়ার করুন(%1$d)</item>
+        <item quantity="one">ফাইল শেয়ার করুন(%1$d)</item>
+    </plurals>
+    <plurals name="share_notification_complete_info">
+        <item quantity="other">%1$dটি ফাইল স্থানান্তরিত হয়েছে৷</item>
+        <item quantity="one">%1$dটি ফাইল স্থানান্তরিত হয়েছে৷</item>
+    </plurals>
+    <plurals name="share_notification_transmission_progress">
+        <item quantity="other">%1$dটি ফাইল স্থানান্তরিত হচ্ছে…</item>
+        <item quantity="one">%1$dটি ফাইল স্থানান্তরিত হচ্ছে…</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d টি গান নির্বাচন করা হয়েছে</item>
+        <item quantity="one">%1$d গান নির্বাচিত</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d টি ফাইল সফলভাবে লক করা হয়েছে. ড্রয়ার মেনু → প্রাইভেট ফোল্ডার - এ গিয়ে আপনি আক্সেস করতে পারেন।</item>
+        <item quantity="one">%1$d টি ফাইল সফলভাবে লক করা হয়েছে. ড্রয়ার মেনু → প্রাইভেট ফোল্ডার - এ গিয়ে আপনি আক্সেস করতে পারেন।</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1 $ d ফাইলগুলি সফলভাবে যুক্ত হয়েছে। আপনি আপনার গোপনীয়তা রক্ষা করতে পিন সেট করতে পারেন।.</item>
+        <item quantity="one">%1 $ d ফাইল সফলভাবে যুক্ত হয়েছে। আপনি আপনার গোপনীয়তা রক্ষা করতে পিন সেট করতে পারেন।.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d টি ফাইল আপনার প্রাইভেট ফোল্ডারে সফলভাবে লক করা হয়েছে।</item>
+        <item quantity="one">%1$d টি ফাইল আপনার প্রাইভেট ফোল্ডারে সফলভাবে লক করা হয়েছে।</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d টি ফাইল আপনার প্রাইভেট ফোল্ডার থেকে সফলভাবে উদ্ধৃত করা হয়েছে।</item>
+        <item quantity="one">%1$d টি ফাইল আপনার প্রাইভেট ফোল্ডার থেকে সফলভাবে উদ্ধৃত করা হয়েছে।</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$d টি ভিডিও আনলক করবেন?</item>
+        <item quantity="one">%1$d টি ভিডিও আনলক করবেন?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">ভিডিওগুলি</item>
+        <item quantity="one">ভিডিও</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d টি ভিডিও</item>
+        <item quantity="one">%1$dটি ভিডিও</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">ভিডিও টি পাব্লিকে নিয়ে যাওয়া হবে।</item>
+        <item quantity="one">ভিডিও টি পাব্লিককে নিয়ে যাওয়া হবে।</item>
+    </plurals>
+</resources>

@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d włożono ścieżek</item>
+        <item quantity="one">%1$d włożono ścieżkę</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Istnieją już pliki o takiej nazwie. Zostaną one zastąpione nowymi.</item>
+        <item quantity="one">Istnieje już plik o takiej nazwie. Zostanie on zastąpiony nowym.</item>
+        <item quantity="few">Istnieją już pliki o takiej nazwie. Zostaną one zastąpione nowymi.</item>
+        <item quantity="many">Istnieją już pliki o takiej nazwie. Zostaną one zastąpione nowymi.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dni</item>
+        <item quantity="one">%1$d dzień</item>
+        <item quantity="few">%1$d dni</item>
+        <item quantity="many">%1$d dni</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d plików</item>
+        <item quantity="one">%1$d plik</item>
+        <item quantity="few">%1$d pliki</item>
+        <item quantity="many">%1$d pliki</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d foldery</item>
+        <item quantity="one">%1$d folder</item>
+        <item quantity="few">%1$d foldery</item>
+        <item quantity="many">%1$d foldery</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d godzin</item>
+        <item quantity="one">%1$d godzina</item>
+        <item quantity="few">%1$d godziny</item>
+        <item quantity="many">%1$d godzina</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d elementów</item>
+        <item quantity="one">%1$d element</item>
+        <item quantity="few">%1$d elementy</item>
+        <item quantity="many">%1$d elementy</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d plikó multimedialnych</item>
+        <item quantity="one">%1$d plik multimedialny</item>
+        <item quantity="few">%1$d pliki multimedialne</item>
+        <item quantity="many">%1$d pliki multimedialne</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minut</item>
+        <item quantity="one">%1$d minuta</item>
+        <item quantity="few">%1$d minuty</item>
+        <item quantity="many">%1$d minut</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d filmów</item>
+        <item quantity="one">%1$d film</item>
+        <item quantity="few">%1$d filmy</item>
+        <item quantity="many">%1$d filmy</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Na pewno chcesz usunąc te pliki wideo?</item>
+        <item quantity="one">Na pewno chcesz usunąc ten plik wideo?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Następujące pliki zostaną trwale usunięte.</item>
+        <item quantity="one">Poniższy plik zostanie trwale usunięty.</item>
+        <item quantity="few">Następujące pliki zostaną trwale usunięte.</item>
+        <item quantity="many">Następujące pliki zostaną trwale usunięte.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Następujące elementy zostaną trwale usunięte.</item>
+        <item quantity="one">Poniższy element zostanie trwale usunięty.</item>
+        <item quantity="few">Następujące elementy zostaną trwale usunięte.</item>
+        <item quantity="many">Następujące elementy zostaną trwale usunięte.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">pliki</item>
+        <item quantity="one">Plik</item>
+        <item quantity="few">pliki</item>
+        <item quantity="many">pliki</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">folderów</item>
+        <item quantity="one">folder</item>
+        <item quantity="few">foldery</item>
+        <item quantity="many">foldery</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d godzin</item>
+        <item quantity="one">%1$d godzina</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d elementy</item>
+        <item quantity="one">%1$d element</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d elementów skopiowanych.</item>
+        <item quantity="one">%1$d element skopiowany.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d elementów przeniesionych.</item>
+        <item quantity="one">%1$d element przeniesiony.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d min.</item>
+        <item quantity="one">%1$d min</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d Pliki będą w twoim folderze prywatnym i są dostępne tylko dla ciebie.</item>
+        <item quantity="one">%1$d Plik będzie w twoim folderze prywatnym i jest dostępny tylko dla ciebie.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nowego powiadomienia</item>
+        <item quantity="one">%d nowe powiadomienie</item>
+        <item quantity="few">%d nowe powiadomienia</item>
+        <item quantity="many">%d nowych powiadomień</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Dodaj do listy odtwarzania (%1$d plików wideo)</item>
+        <item quantity="one">Dodaj do listy odtwarzania (%1$d plik wideo)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Dodaj %1$d pliki wideo do listy odtwarzania</item>
+        <item quantity="one">Dodaj %1$d plik wideo do listy odtwarzania</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d wybrano plików wideo</item>
+        <item quantity="one">%1$d wybrano plik wideo</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d sek.</item>
+        <item quantity="one">%1$d sek</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d Pliki zostały pomyślnie zablokowane. Możesz uzyskać dostęp z menu szuflady → Folder prywatny.</item>
+        <item quantity="one">%1$d Plik został pomyślnie zablokowany. Możesz uzyskać dostęp z menu szuflady → Folder prywatny.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d Plik dodany. Możesz ustawić kod PIN, aby chronić prywatność.</item>
+        <item quantity="one">%1$d Plik dodany. Możesz ustawić kod PIN, aby chronić prywatność.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d Pliki zostały pomyślnie zablokowane w twoim folderze prywatnym.</item>
+        <item quantity="one">%1$d Plik został pomyślnie zablokowany w twoim folderze prywatnym.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d Pliki zostały pomyślnie odblokowane z twojego folderu prywatnego.</item>
+        <item quantity="one">%1$d Plik został pomyślnie odblokowany z twojego folderu prywatnego.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Odblokować %1$d?</item>
+        <item quantity="one">Odblokować %1$d?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">filmów</item>
+        <item quantity="one">film</item>
+        <item quantity="few">filmy</item>
+        <item quantity="many">filmy</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d pliki wideo</item>
+        <item quantity="one">%1$d plik wideo</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Filmy zostaną przeniesione do Publiczne.</item>
+        <item quantity="one">Film zostanie przeniesiony do Publiczne.</item>
+    </plurals>
+</resources>

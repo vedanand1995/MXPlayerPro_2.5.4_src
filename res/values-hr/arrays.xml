@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>Pjesme</item>
+        <item>Playliste</item>
+        <item>Albumi</item>
+        <item>Izvođači</item>
+        <item>Mape</item>
+    </string-array>
+</resources>

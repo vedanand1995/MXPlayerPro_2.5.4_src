@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheckedTextView
+    android:textSize="@dimen/sp13"
+    android:gravity="center"
+    android:id="@id/audio_equalizer_preset_name"
+    android:paddingLeft="@dimen/dp12"
+    android:paddingRight="@dimen/dp12"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp28"
+    android:fontFamily="@font/font_muli"
+    style="?AudioEqualizerPresetCheckedTextView"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

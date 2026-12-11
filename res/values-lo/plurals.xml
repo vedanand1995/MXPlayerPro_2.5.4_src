@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">ມີໄຟລ໌ຊື່ນີ້ຢູ່ແລ້ວ. ໄຟລ໌ຕໍ່ໄປນີ້ຈະຖືກແທນທີ່ດ້ວຍໄຟລ໌ໃໝ່.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d ມື້</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d ໄຟລ໌</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d ໂຟນເດີ</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ຊົ່ວໂມງ</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d ລາຍການ</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d ໄຟລ໌ສື່</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d ນາທີ</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d ວີດີໂອ</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">ໄຟລ໌ຕໍ່ໄປນີ້ຈະຖືກລຶບຖາວອນ.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">ລາຍການຕໍ່ໄປນີ້ຈະຖືກລຶບຖາວອນ.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">ໄຟລ໌</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">ໂຟນເດີ</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d ການແຈ້ງເຕືອນໃໝ່</item>
+        <item quantity="one">%d ການແຈ້ງເຕືອນໃໝ່</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">ວີດີໂອ</item>
+    </plurals>
+</resources>

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d zapisa umetnuto</item>
+        <item quantity="one">%1$d zapis umetnut</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d albuma su odabrani</item>
+        <item quantity="one">%1$d album je odabran</item>
+        <item quantity="few">%1$d albuma su odabrana</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d izvođača su odabrani</item>
+        <item quantity="one">%1$d izvođač je odabran</item>
+        <item quantity="few">%1$d izvođača su odabrana</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Već postoje datoteke s istim imenom. Sljedeća datoteke će se zamijeniti novom.</item>
+        <item quantity="one">Već postoji datoteka s istim imenom. Sljedeća datoteka će se zamijeniti novom.</item>
+        <item quantity="few">Već postoje datoteke s istim imenom. Sljedeća datoteke će se zamijeniti novom.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dana</item>
+        <item quantity="one">%1$d dan</item>
+        <item quantity="few">%1$d dana</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d datoteka</item>
+        <item quantity="one">%1$d datoteka</item>
+        <item quantity="few">%1$d datoteke</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d mapa</item>
+        <item quantity="one">%1$d mapa</item>
+        <item quantity="few">%1$d mape</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d sati</item>
+        <item quantity="one">%1$d sat</item>
+        <item quantity="few">%1$d sata</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d stavki</item>
+        <item quantity="one">%1$d stavka</item>
+        <item quantity="few">%1$d stavke</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d medija</item>
+        <item quantity="one">%1$d medij</item>
+        <item quantity="few">%1$d medija</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minuta</item>
+        <item quantity="one">%1$d minuta</item>
+        <item quantity="few">%1$d minute</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d videozapisa</item>
+        <item quantity="one">%1$d videozapis</item>
+        <item quantity="few">%1$d videozapisa</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">Stvarno želiš izbrisati ove izvođače?</item>
+        <item quantity="one">Stvarno želiš izbrisati ovog izvođača?</item>
+        <item quantity="few">Stvarno želiš izbrisati ove izvođače?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">Stvarno želiš izbrisati ove mape?</item>
+        <item quantity="one">Stvarno želiš izbrisati ovu mapu?</item>
+        <item quantity="few">Stvarno želiš izbrisati ove mape?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">Stvarno želiš izbrisati ove pjesme?</item>
+        <item quantity="one">Stvarno želiš izbrisati ovu pjesmu?</item>
+        <item quantity="few">Stvarno želiš izbrisati ove pjesme?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Ukloniti ove videozapise?</item>
+        <item quantity="one">Ukloniti ovaj video?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Sljedeće datoteke će se trajno izbrisati.</item>
+        <item quantity="one">Sljedeća datoteka će se trajno izbrisati.</item>
+        <item quantity="few">Sljedeće datoteke će se trajno izbrisati.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Sljedeće stavke će se trajno izbrisati.</item>
+        <item quantity="one">Sljedeća stavka će se trajno izbrisati.</item>
+        <item quantity="few">Sljedeće stavke će se trajno izbrisati.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">datoteke</item>
+        <item quantity="one">datoteka</item>
+        <item quantity="few">datoteke</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d mapa je odabrano</item>
+        <item quantity="one">%1$d mapa je odabrana</item>
+        <item quantity="few">%1$d mape su odabrane</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">mape</item>
+        <item quantity="one">mapa</item>
+        <item quantity="few">mape</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d sata(i)</item>
+        <item quantity="one">%1$d sat</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d stavke(i)</item>
+        <item quantity="one">%1$d stavka</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d stavke(i) kopirano.</item>
+        <item quantity="one">%1$d stavka kopirana.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d stavke(i) premješteno.</item>
+        <item quantity="one">%1$d stavka premještena.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d minuta</item>
+        <item quantity="one">%1$d minuta</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d datoteke će biti zaključane u Osobnu mapu i bit će dostupne samo vama.</item>
+        <item quantity="one">%1$d datoteka će biti zaključana u Osobnu mapu i bit će dostupna samo vama.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d novih obavijesti</item>
+        <item quantity="one">%d nova obavijest</item>
+        <item quantity="few">%d nove obavijesti</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">Pjesme su izbrisane iz mojih favorita.</item>
+        <item quantity="one">Pjesma je izbrisana iz mojih favorita.</item>
+        <item quantity="few">Pjesme su izbrisane iz mojih favorita.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">Pjesme su izbrisane iz playliste.</item>
+        <item quantity="one">Pjesma je izbrisana iz playliste.</item>
+        <item quantity="few">Pjesme su izbrisane iz playliste.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d pjesama je odabrano</item>
+        <item quantity="one">%1$d pjesma je odabrana</item>
+        <item quantity="few">%1$d pjesme su odabrane</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Dodati u popis za izvođenje (%1$d videa)</item>
+        <item quantity="one">Dodati u popis za izvođenje (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Dodaj %1$d videa u popis za izvođenje</item>
+        <item quantity="one">Dodaj %1$d video u popis za izvođenje</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d videa odabrano</item>
+        <item quantity="one">%1$d video odabran</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d pjesama</item>
+        <item quantity="one">%1$d pjesma</item>
+        <item quantity="few">%1$d pjesme</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d pjesama</item>
+        <item quantity="one">%1$d pjesma</item>
+        <item quantity="few">%1$d pjesme</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d sekunde(i)</item>
+        <item quantity="one">%1$d sekunda</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d pjesama je izbrisano</item>
+        <item quantity="one">%1$d pjesma je izbrisana</item>
+        <item quantity="few">%1$d pjesme su izbrisane</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d datoteke uspješno zaključane. Možete im pristupiti iz Izbornik → Osobna mapa.</item>
+        <item quantity="one">%1$d datoteka uspješno zaključana. Možete joj pristupiti iz Izbornik → Osobna mapa.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d datoteke uspješno zaključane u Osobnu mapu.</item>
+        <item quantity="one">%1$d datoteka uspješno zaključana u Osobnu mapu.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d datoteke uspješno vraćene iz Osobne mape.</item>
+        <item quantity="one">%1$d datoteka uspješno vraćena iz Osobne mape.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Otključati %1$d videa?</item>
+        <item quantity="one">Otključati %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">videozapisi</item>
+        <item quantity="one">videozapis</item>
+        <item quantity="few">videozapisi</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d videa</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Videa će biti premještena u Javno.</item>
+        <item quantity="one">Video će biti premješten u Javno.</item>
+    </plurals>
+</resources>

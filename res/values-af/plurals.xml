@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">"Daar is al 'n bestand met dieselfde naam. Hierdie bestand sal vervang word."</item>
+        <item quantity="one">"Daar is al 'n bestand met dieselfde naam. Hierdie bestand sal vervang word."</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dae</item>
+        <item quantity="one">%1$d dag</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d lêers</item>
+        <item quantity="one">%1$d lêer</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d lêers</item>
+        <item quantity="one">%1$d lêer</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ure</item>
+        <item quantity="one">%1$d uur</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d items</item>
+        <item quantity="one">%1$d item</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d media</item>
+        <item quantity="one">%1$d media</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minute</item>
+        <item quantity="one">%1$d minuut</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">"%1$d video's"</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Die volgende lêers sal permanent uitgevee word.</item>
+        <item quantity="one">The following file will be deleted permanently.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Die volgende items sal permanent uitgevee word.</item>
+        <item quantity="one">Die volgende lêers sal permanent uitgevee word.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">lêers</item>
+        <item quantity="one">lêer</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">lêers</item>
+        <item quantity="one">Lêer</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nuwe kennisgewings</item>
+        <item quantity="one">%d nuwe kennisgewing</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">Video</item>
+        <item quantity="one">Video</item>
+    </plurals>
+</resources>

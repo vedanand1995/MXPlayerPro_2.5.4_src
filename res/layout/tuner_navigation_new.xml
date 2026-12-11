@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:scrollbars="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:fadeScrollbars="false"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/dp24"
+        android:paddingTop="@dimen/dp12"
+        android:paddingRight="@dimen/dp24"
+        android:paddingBottom="@dimen/dp4"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textSize="@dimen/sp13"
+                android:textStyle="normal"
+                android:textColor="@color/gray_text_color_80"
+                android:gravity="center_vertical"
+                android:id="@id/gesture_seek_speed_label"
+                android:layout_width="@dimen/dp140"
+                android:layout_height="@dimen/dp40"
+                android:fontFamily="@font/font_muli" />
+            <SeekBar
+                android:id="@id/gesture_seek_speed"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:progressDrawable="@drawable/menu_seek_bar_progress"
+                android:thumb="@drawable/menu_seek_bar_thumb"
+                android:layout_weight="1.0"
+                android:splitTrack="false" />
+            <TextView
+                android:textSize="@dimen/sp14"
+                android:textStyle="normal"
+                android:textColor="@color/white"
+                android:gravity="center|right"
+                android:id="@id/gesture_seek_speed_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/font_muli" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatCheckBox
+            android:textSize="@dimen/sp14"
+            android:textColor="@color/white"
+            android:gravity="center_vertical"
+            android:id="@id/showMoveButtons"
+            android:paddingLeft="@dimen/dp6"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp40"
+            android:text="@string/tune_navi_show_move_buttons" />
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textSize="@dimen/sp13"
+                android:textStyle="normal"
+                android:textColor="@color/gray_text_color_80"
+                android:gravity="center_vertical"
+                android:layout_width="@dimen/dp140"
+                android:layout_height="@dimen/dp40"
+                android:text="@string/tune_navi_move_interval_2"
+                android:fontFamily="@font/font_muli" />
+            <SeekBar
+                android:id="@id/moveInterval"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:progressDrawable="@drawable/menu_seek_bar_progress"
+                android:thumb="@drawable/menu_seek_bar_thumb"
+                android:layout_weight="1.0"
+                android:splitTrack="false" />
+            <TextView
+                android:textSize="@dimen/sp14"
+                android:textStyle="normal"
+                android:textColor="@color/white"
+                android:gravity="center_vertical"
+                android:id="@id/moveIntervalText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/font_muli" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatCheckBox
+            android:textSize="@dimen/sp14"
+            android:textColor="@color/white"
+            android:gravity="center_vertical"
+            android:id="@id/show_prev_next"
+            android:paddingLeft="@dimen/dp6"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp40"
+            android:text="@string/prev_next_buttons" />
+        <androidx.appcompat.widget.AppCompatCheckBox
+            android:textSize="@dimen/sp14"
+            android:textColor="@color/white"
+            android:gravity="center_vertical"
+            android:id="@id/display_seeking_position"
+            android:paddingLeft="@dimen/dp6"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp40"
+            android:text="@string/display_seeking_position" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">קיימים כבר קבצים בעלי אותו שם. הקבצים הבאים יוחלפו עם קבצים חדשים.</item>
+        <item quantity="one">קיים כבר קובץ בעל אותו שם. הקובץ הבא יוחלף באחד חדש.</item>
+        <item quantity="two">קיימים כבר קבצים בעלי אותו שם. הקבצים הבאים יוחלפו עם קבצים חדשים.</item>
+        <item quantity="many">קיימים כבר קבצים בעלי אותו שם. הקבצים הבאים יוחלפו עם קבצים חדשים.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d ימים</item>
+        <item quantity="one">יום %1$d</item>
+        <item quantity="two">%1$d ימים</item>
+        <item quantity="many">%1$d ימים</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d קבצים</item>
+        <item quantity="one">קובץ %1$d</item>
+        <item quantity="two">%1$d קבצים</item>
+        <item quantity="many">%1$d קבצים</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d תיקיות</item>
+        <item quantity="one">תיקיה %1$d</item>
+        <item quantity="two">%1$d תיקיות</item>
+        <item quantity="many">%1$d תיקיות</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d שעות</item>
+        <item quantity="one">שעה %1$d</item>
+        <item quantity="two">%1$d שעות</item>
+        <item quantity="many">%1$d שעות</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d פריטים</item>
+        <item quantity="one">פריט %1$d</item>
+        <item quantity="two">%1$d פריטים</item>
+        <item quantity="many">%1$d פריטים</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d מדיה</item>
+        <item quantity="one">%1$d מדיה</item>
+        <item quantity="two">%1$d מדיה</item>
+        <item quantity="many">%1$d מדיה</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d דקות</item>
+        <item quantity="one">%1$d דקה</item>
+        <item quantity="two">%1$d דקות</item>
+        <item quantity="many">%1$d דקות</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d וידאו</item>
+        <item quantity="one">%1$d וידאו</item>
+        <item quantity="two">%1$d וידאו</item>
+        <item quantity="many">%1$d וידאו</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">הקבצים הבאים יימחקו לצמיתות.</item>
+        <item quantity="one">הקובץ הבא יימחק לצמיתות.</item>
+        <item quantity="two">הקבצים הבאים יימחקו לצמיתות.</item>
+        <item quantity="many">הקבצים הבאים יימחקו לצמיתות.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">הפריטים הבאים יימחק לצמיתות.</item>
+        <item quantity="one">הפריט הבא יימחק לצמיתות.</item>
+        <item quantity="two">הפריטים הבאים יימחק לצמיתות.</item>
+        <item quantity="many">הפריטים הבאים יימחק לצמיתות.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">קבצים</item>
+        <item quantity="one">קובץ</item>
+        <item quantity="two">קבצים</item>
+        <item quantity="many">קבצים</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">תיקיות</item>
+        <item quantity="one">תיקיה</item>
+        <item quantity="two">תיקיות</item>
+        <item quantity="many">תיקיות</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d שעות</item>
+        <item quantity="one">שעה</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d דקות</item>
+        <item quantity="one">דקה</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d התראות חדשות</item>
+        <item quantity="one">התראה חדשה אחת (%d)</item>
+        <item quantity="two">%d התראות חדשות</item>
+        <item quantity="many">%d התראות חדשות</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d שניות</item>
+        <item quantity="one">שנייה</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">הקבצים %1$d ננעלו בהצלחה. ניתן לגשת אליהם מתפריט היישומים ← תיקייה פרטית.</item>
+        <item quantity="one">הקובץ %1$d ננעל בהצלחה. ניתן לגשת אליו מתפריט היישומים ← תיקייה פרטית.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">הקבצים %1$d ננעלו בהצלחה בתיקייה הפרטית שלך.</item>
+        <item quantity="one">הקובץ %1$d ננעל בהצלחה בתיקייה הפרטית שלך.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">לפתוח את הנעילה של הסרטונים %1$d?</item>
+        <item quantity="one">לפתוח את הנעילה של הסרטון %1$d?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">סרטוני וידאו</item>
+        <item quantity="one">סרטון וידאו</item>
+        <item quantity="two">סרטוני וידאו</item>
+        <item quantity="many">סרטוני וידאו</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d קובצי וידאו</item>
+        <item quantity="one">קובץ וידאו</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">הסרטונים יהפכו לציבוריים.</item>
+        <item quantity="one">הסרטון יהפוך לציבורי.</item>
+    </plurals>
+</resources>

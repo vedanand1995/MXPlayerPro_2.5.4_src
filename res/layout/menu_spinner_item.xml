@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    android:textSize="@dimen/sp14"
+    android:textStyle="normal"
+    android:textColor="@color/white"
+    android:ellipsize="end"
+    android:id="@android:id/text1"
+    android:paddingTop="@dimen/dp8"
+    android:paddingRight="@dimen/dp24"
+    android:paddingBottom="@dimen/dp8"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:maxLines="1"
+    android:singleLine="true"
+    android:fontFamily="@font/font_muli"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

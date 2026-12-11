@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:ellipsize="end"
+        android:id="@id/tv_title"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp10"
+        android:layout_marginRight="@dimen/dp64"
+        android:maxLines="2"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp10"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:id="@id/iv_duration"
+        android:background="@drawable/bg_round_corner_2dp_black_a50"
+        android:padding="@dimen/dp4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp4"
+        android:layout_marginBottom="@dimen/dp8"
+        android:fontFamily="@font/font_muli"
+        app:layout_constraintBottom_toTopOf="@id/v_divider"
+        app:layout_constraintStart_toStartOf="@id/tv_title"
+        app:layout_constraintTop_toBottomOf="@id/tv_title" />
+    <View
+        android:id="@id/v_divider"
+        android:background="@color/_19f2f2f2"
+        android:layout_width="0.0dip"
+        android:layout_height="1.0dip"
+        android:layout_marginRight="@dimen/dp16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_more"
+        android:paddingLeft="@dimen/dp10"
+        android:paddingRight="@dimen/dp10"
+        android:paddingBottom="@dimen/dp20"
+        android:layout_width="@dimen/dp44"
+        android:layout_height="@dimen/dp44"
+        android:src="@drawable/ic_more_dot2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

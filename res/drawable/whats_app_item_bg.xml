@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners
+        android:radius="@dimen/recent_radius" />
+    <gradient
+        android:startColor="@color/whats_app_item_gradient_color_end"
+        android:endColor="@color/whats_app_item_gradient_color_end"
+        android:angle="-90.0"
+        android:centerColor="@color/transparent" />
+</shape>

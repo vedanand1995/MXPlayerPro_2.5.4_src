@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textColor="@color/mxskin__share_download_dialog_title_color__light"
+        android:id="@id/iv_image_instructions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/shortcut_tips_image_instructions_text"
+        android:lineSpacingExtra="@dimen/sp6"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="textColor" />
+    <com.mxtech.videoplayer.utils.shortcut.view.ShortcutPhoneImageStepView
+        android:id="@id/step_view_1"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp160"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp12"
+        app:layout_constraintEnd_toStartOf="@id/step_view_2"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_image_instructions" />
+    <com.mxtech.videoplayer.utils.shortcut.view.ShortcutPhoneImageStepView
+        android:id="@id/step_view_2"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp160"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@id/step_view_1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/step_view_1"
+        app:layout_constraintTop_toTopOf="@id/step_view_1" />
+    <com.mxtech.videoplayer.utils.shortcut.view.ShortcutPhoneImageStepView
+        android:id="@id/step_view_3"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp160"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp16"
+        app:layout_constraintEnd_toStartOf="@id/step_view_4"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/step_view_2" />
+    <com.mxtech.videoplayer.utils.shortcut.view.ShortcutPhoneImageStepView
+        android:id="@id/step_view_4"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp160"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@id/step_view_3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/step_view_3"
+        app:layout_constraintTop_toTopOf="@id/step_view_3" />
+    <com.mxtech.videoplayer.utils.shortcut.view.ShortcutPhoneImageStepView
+        android:id="@id/step_view_5"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp160"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp16"
+        app:layout_constraintEnd_toStartOf="@id/step_view_6"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/step_view_3" />
+    <com.mxtech.videoplayer.utils.shortcut.view.ShortcutPhoneImageStepView
+        android:id="@id/step_view_6"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp160"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@id/step_view_5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/step_view_5"
+        app:layout_constraintTop_toTopOf="@id/step_view_5" />
+    <com.mxtech.videoplayer.utils.shortcut.view.ShortcutPhoneImageStepView
+        android:id="@id/step_view_7"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp160"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp16"
+        app:layout_constraintEnd_toStartOf="@id/step_view_8"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/step_view_5" />
+    <com.mxtech.videoplayer.utils.shortcut.view.ShortcutPhoneImageStepView
+        android:id="@id/step_view_8"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp160"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@id/step_view_7"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/step_view_7"
+        app:layout_constraintTop_toTopOf="@id/step_view_7" />
+</androidx.constraintlayout.widget.ConstraintLayout>

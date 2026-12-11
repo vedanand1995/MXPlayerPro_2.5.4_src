@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@color/mxskin__ffffff_161a1e__light"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/media_list"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <com.mxtech.videoplayer.fastscroll.FastScroller
+        android:orientation="vertical"
+        android:id="@id/fastscroll"
+        android:visibility="invisible"
+        android:layout_width="@dimen/fastscroll__handle_clickable_width"
+        android:layout_height="fill_parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <include
+        android:id="@id/empty_view"
+        android:visibility="gone"
+        layout="@layout/layout_empty_no_file" />
+</androidx.constraintlayout.widget.ConstraintLayout>

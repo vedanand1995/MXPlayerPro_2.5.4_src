@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp20"
+        android:fontFamily="@font/muli_semibold"
+        android:layout_marginStart="@dimen/dp24"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rv_sort_option"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_marginStart="@dimen/dp18"
+        android:layout_marginEnd="@dimen/dp18"
+        app:layout_constraintTop_toBottomOf="@id/tv_title" />
+    <com.mxtech.videoplayer.optionsmenu.view.OptionsMenuSelectSortView
+        android:id="@id/sort_left_layout"
+        android:background="?android:selectableItemBackground"
+        android:focusable="true"
+        android:visibility="gone"
+        android:nextFocusLeft="@id/menu_sort_left_layout"
+        android:layout_width="0.0dip"
+        android:layout_height="@dimen/dp28"
+        android:layout_marginTop="@dimen/dp16"
+        app:layout_constraintEnd_toStartOf="@id/sort_right_layout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/rv_sort_option"
+        style="?optionsMenuTextAppearance" />
+    <com.mxtech.videoplayer.optionsmenu.view.OptionsMenuSelectSortView
+        android:id="@id/sort_right_layout"
+        android:background="?android:selectableItemBackground"
+        android:focusable="true"
+        android:visibility="gone"
+        android:nextFocusRight="@id/menu_sort_right_layout"
+        android:layout_width="0.0dip"
+        android:layout_height="@dimen/dp28"
+        android:layout_marginTop="@dimen/dp16"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/sort_left_layout"
+        app:layout_constraintTop_toBottomOf="@id/rv_sort_option"
+        style="?optionsMenuTextAppearance" />
+</androidx.constraintlayout.widget.ConstraintLayout>

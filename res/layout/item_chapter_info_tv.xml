@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/item_container"
+    android:background="?selectableItemBackground"
+    android:paddingTop="@dimen/dp12"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:ellipsize="end"
+        android:gravity="start"
+        android:id="@id/tv_chapter"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:includeFontPadding="false"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp24"
+        android:layout_marginEnd="@dimen/dp8"
+        app:layout_constraintEnd_toStartOf="@id/iv_playing"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.mxtech.music.view.PlayerMaskRoundedImageView
+        android:id="@id/iv_playing"
+        android:layout_width="@dimen/dp16"
+        android:layout_height="@dimen/dp16"
+        android:layout_marginEnd="@dimen/dp4"
+        app:layout_constraintBottom_toBottomOf="@id/tv_chapter"
+        app:layout_constraintEnd_toStartOf="@id/tv_position"
+        app:layout_constraintTop_toTopOf="@id/tv_chapter"
+        app:riv_corner_radius="@dimen/dp2" />
+    <TextView
+        android:textSize="@dimen/sp12"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:id="@id/tv_position"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:includeFontPadding="false"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginEnd="@dimen/dp24"
+        app:layout_constraintBottom_toBottomOf="@id/tv_chapter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_chapter" />
+    <View
+        android:background="@color/color_f2f2f2_alpha_10"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp1"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_marginStart="@dimen/dp16"
+        android:layout_marginEnd="@dimen/dp16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_chapter" />
+</androidx.constraintlayout.widget.ConstraintLayout>

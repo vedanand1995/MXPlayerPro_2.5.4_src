@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>Këngët</item>
+        <item>"Listat për t'u luajtur"</item>
+        <item>Albumet</item>
+        <item>Artistët</item>
+        <item>Dosjet</item>
+    </string-array>
+</resources>

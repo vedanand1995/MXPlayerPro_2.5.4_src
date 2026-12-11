@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textColor="@color/mxskin__share_download_dialog_title_color__light"
+        android:gravity="top"
+        android:id="@id/tv_step_title"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp40"
+        android:maxLines="2"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="textColor" />
+    <androidx.cardview.widget.CardView
+        android:layout_width="@dimen/dp160"
+        android:layout_height="@dimen/dp136"
+        android:layout_marginTop="@dimen/dp8"
+        app:cardCornerRadius="@dimen/dp9"
+        app:cardElevation="0.0dip"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_step_title">
+        <ImageView
+            android:id="@id/iv_step"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

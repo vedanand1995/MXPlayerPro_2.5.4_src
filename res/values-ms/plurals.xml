@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d runut dimasukkan</item>
+        <item quantity="one">%1$d runut dimasukkan</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Sudah ada fail dengan nama yang sama. Fail tersebut akan ditukar dengan yang baharu.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Adakah anda pasti anda mahu memadamkan item ini ?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d hari</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d fail</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d Folder</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d item dipilih</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d barang</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d media</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minit</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d video</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Are you sure want to remove these Videos?</item>
+        <item quantity="one">Are you sure want to remove this Video?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Bentuk: Satu Item berikut akan dipadamkan secara kekal. Bentuk: Lain Item berikut akan dipadamkan selama-lamanya.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">The following items will be deleted permanently.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">Fail</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">Folder</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d hrs</item>
+        <item quantity="one">%1$d hr</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d item</item>
+        <item quantity="one">%1$d item</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d Item Disalin.</item>
+        <item quantity="one">%1$d Item Disalin.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d Item Dialihkan.</item>
+        <item quantity="one">%1$d Item Dialihkan.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d mins</item>
+        <item quantity="one">%1$d min</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d Files will be locked in your Private Folder and be accessible only by you.</item>
+        <item quantity="one">%1$d File will be locked in your Private Folder and be accessible only by you.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d pemberitahuan baharu</item>
+        <item quantity="one">%d pemberitahuan baharu</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Tambah Ke Senarai Main (%1$d video)</item>
+        <item quantity="one">Tambah Ke Senarai Main (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Tambah %1$d Video Ke Senarai Main</item>
+        <item quantity="one">Tambah %1$d Video Ke Senarai Main</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d videos selected</item>
+        <item quantity="one">%1$d video dipilih</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d Lagu</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d secs</item>
+        <item quantity="one">%1$d sec</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d Files successfully locked. You could access from Drawer Menu → Private Folder.</item>
+        <item quantity="one">%1$d File successfully locked. You could access from Drawer Menu → Private Folder.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">mantop.</item>
+        <item quantity="one">%1$d File successfully added. You can set PIN to protect your privacy.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d Files successfully locked in your Private Folder.</item>
+        <item quantity="one">%1$d File successfully locked in your Private Folder.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d Files successfully recovered from your Private Folder.</item>
+        <item quantity="one">%1$d File successfully locked in your Private Folder.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Unlock %1$d videos?</item>
+        <item quantity="one">Unlock %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">video</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Videos will be moved to Public.</item>
+        <item quantity="one">Video will be moved to Public.</item>
+    </plurals>
+</resources>

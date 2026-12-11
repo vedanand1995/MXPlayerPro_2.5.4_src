@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">此位置已經有同名檔案。以下檔案將被取代。</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">確定要刪除這些項目嗎？</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d 天</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d 個檔案</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d 個資料夾</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d 小時</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">已選擇 %1$d 個項目</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d 個項目</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d 個媒體</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d 分鐘</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d 個影片</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">以下檔案將被永久刪除。</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">以下項目將被永久刪除。</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">檔案</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">資料夾</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d 個新通知</item>
+        <item quantity="one">%d 個新通知</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">影片</item>
+    </plurals>
+</resources>

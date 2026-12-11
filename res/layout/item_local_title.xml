@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    android:orientation="horizontal"
+    android:background="@drawable/mxskin__bg_local_title_item__light"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp32"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center_vertical"
+        android:id="@id/title_icon"
+        android:layout_width="@dimen/dp18"
+        android:layout_height="@dimen/dp18"
+        android:layout_marginStart="@dimen/dp12"
+        android:layout_marginEnd="@dimen/dp4" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp11"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__505a78_dadde4__light"
+        android:layout_gravity="center_vertical"
+        android:id="@id/title_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lines="1"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="@dimen/sp5"
+        android:fontFamily="@font/muli_semibold"
+        android:layout_marginEnd="@dimen/dp12"
+        android:letterSpacing="0.0"
+        app:mxSkin="textColor" />
+</androidx.appcompat.widget.LinearLayoutCompat>

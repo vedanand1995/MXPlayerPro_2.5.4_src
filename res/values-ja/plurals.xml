@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d ‌曲挿入されました</item>
+        <item quantity="one">%1$d 曲挿入されました</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">同じ名前のファイルが既にあります。このファイルを新しいファイルで置き換えます。</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">アイテムを削除して本当によろしいですか?</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d 日</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d 個のファイル</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d 個のフォルダ</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d 時間</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d 項目を選択済み</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d 個の項目</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d 個のメディア</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d 分</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d 個の動画</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">これらの動画を削除してもよろしいですか？</item>
+        <item quantity="one">この動画を削除してもよろしいですか？</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">以下のファイルは完全に削除されます。</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">以下の項目は完全に削除されます。</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">ファイル</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">フォルダ</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d時間</item>
+        <item quantity="one">%1$d時間</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d 項目</item>
+        <item quantity="one">%1$d 項目</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d 項目をコピーしました。</item>
+        <item quantity="one">%1$d 項目をコピーしました。</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d 項目を移動しました。</item>
+        <item quantity="one">%1$d 項目を移動しました。</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d分</item>
+        <item quantity="one">%1$d分</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d個のファイルは、あなたのプライベートフォルダにロックされ、あなただけがアクセスできます。</item>
+        <item quantity="one">%1$d個のファイルは、あなたのプライベートフォルダにロックされ、あなただけがアクセスできます。</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d 件の新しい通知</item>
+        <item quantity="one">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">曲がよく使う項目から削除されました</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">再生リストに追加 (%1$d動画)</item>
+        <item quantity="one">再生リストに追加 (%1$d動画)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">%1$d動画を再生リストに追加</item>
+        <item quantity="one">%1$d動画を再生リストに追加</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d videos selected</item>
+        <item quantity="one">%1$d</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d秒</item>
+        <item quantity="one">%1$d秒</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d個のファイルをロックしました。ドロワーメニュー→プライベートフォルダでアクセスできます。</item>
+        <item quantity="one">%1$d個のファイルをロックしました。ドロワーメニュー→プライベートフォルダでアクセスできます。</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d個のファイルがあなたのプライベートフォルダ上でロックされました。</item>
+        <item quantity="one">%1$d個のファイルがあなたのプライベートフォルダ上でロックされました。</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d個のファイルがあなたのプライベートフォルダ上から復元されました。</item>
+        <item quantity="one">%1$d個のファイルがあなたのプライベートフォルダ上から復元されました。</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$dつのビデオをアンロックしますか？</item>
+        <item quantity="one">%1$dつのビデオをアンロックしますか？</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">動画</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d動画</item>
+        <item quantity="one">%1$d動画</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">ビデオはパブリックに移動されます。</item>
+        <item quantity="one">ビデオはパブリックに移動されます。</item>
+    </plurals>
+</resources>

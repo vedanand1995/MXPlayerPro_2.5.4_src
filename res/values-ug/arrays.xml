@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>ئاۋاز يۇلى</item>
+        <item>قويۇش تىزىملىكى</item>
+        <item>ئالبوم</item>
+        <item>سەنئەتكار</item>
+        <item>ھۆججەت قىسقۇچلار</item>
+    </string-array>
+</resources>

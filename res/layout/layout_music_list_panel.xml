@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    android:orientation="vertical"
+    android:background="@drawable/mxskin__bottom_dialog_theme__light"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/bottom_panel"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp48">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp16"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__milestone_login_popup_window_login_to_color__light"
+            android:ellipsize="end"
+            android:id="@id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp16"
+            android:text="@string/playing_queue_title"
+            android:singleLine="true"
+            android:lineSpacingExtra="4.0sp"
+            android:fontFamily="@font/font_muli"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:mxSkin="textColor" />
+        <TextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__gaana_detail_artist_name_text_color__light"
+            android:id="@id/count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp6"
+            android:fontFamily="@font/font_muli"
+            app:layout_constraintBottom_toBottomOf="@id/title"
+            app:layout_constraintStart_toEndOf="@id/title"
+            app:layout_constraintTop_toTopOf="@id/title" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/clear_btn"
+            android:layout_width="@dimen/dp24"
+            android:layout_height="@dimen/dp24"
+            android:layout_marginRight="@dimen/dp24"
+            android:src="@drawable/ic_more_delete"
+            app:layout_constraintBottom_toBottomOf="@id/title"
+            app:layout_constraintEnd_toStartOf="@id/shuffle_btn"
+            app:layout_constraintTop_toTopOf="@id/title"
+            app:mxSkin="tint"
+            app:tint="@color/mxskin__selector_color_delete_icon__light" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/shuffle_btn"
+            android:layout_width="@dimen/dp24"
+            android:layout_height="@dimen/dp24"
+            android:layout_marginRight="@dimen/dp16"
+            app:layout_constraintBottom_toBottomOf="@id/title"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/title" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View
+        android:id="@id/divider"
+        android:background="@color/mxskin__f1f1f1_30435b__light"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp1"
+        app:mxSkin="background" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/recycler_view"
+        android:fadingEdge="none"
+        android:clipToPadding="false"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp320"
+        android:overScrollMode="never" />
+</androidx.appcompat.widget.LinearLayoutCompat>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DarkBase" parent="@style/Theme.MX">
+        <item name="toolbarContentOverlay">@drawable/material_content_overlay_toponly</item>
+    </style>
+    <style name="LightBase" parent="@style/Theme.MX.Light">
+        <item name="toolbarContentOverlay">@drawable/material_content_overlay_toponly</item>
+    </style>
+    <style name="LightBase.DarkActionBar" parent="@style/Theme.MX.Light.DarkActionBar">
+        <item name="toolbarContentOverlay">@drawable/material_content_overlay_toponly</item>
+    </style>
+    <style name="Platform.Theme.MX" parent="@style/Theme.AppCompat.NoActionBar">
+        <item name="android:windowOverscan">true</item>
+    </style>
+    <style name="Platform.Theme.MX.Light" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowOverscan">true</item>
+    </style>
+    <style name="Platform.Theme.MX.Light.DarkActionBar" parent="@style/Theme.AppCompat.Light.DarkActionBar">
+        <item name="android:windowOverscan">true</item>
+    </style>
+    <style name="Preset" parent="@style/Base.Preset">
+        <item name="presetFrameBorder">true</item>
+    </style>
+</resources>

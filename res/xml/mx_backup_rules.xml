@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include
+        domain="sharedpref"
+        path="com.mxtech.videoplayer.pro_preferences.xml" />
+    <include
+        domain="database"
+        path="medias.db" />
+</full-backup-content>

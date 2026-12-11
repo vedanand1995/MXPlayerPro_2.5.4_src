@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resource>
+    <charset
+        display_name="Arabic"
+        name="ISO-8859-6" />
+    <charset
+        display_name="Arabic"
+        name="Cp1256" />
+    <charset
+        display_name="Baltic"
+        name="Cp1257" />
+    <charset
+        display_name="Baltic"
+        name="ISO-8859-13" />
+    <charset
+        display_name="Baltic, Scandinavia"
+        name="ISO-8859-4" />
+    <charset
+        display_name="Celtic"
+        name="ISO-8859-14" />
+    <charset
+        display_name="Central European, Slavic"
+        name="ISO-8859-2" />
+    <charset
+        display_name="Chinese, Simplified"
+        name="MS936" />
+    <charset
+        display_name="Chinese, Simplified"
+        name="GB18030" />
+    <charset
+        display_name="Chinese, Simplified"
+        name="EUC_CN" />
+    <charset
+        display_name="Chinese, Simplified"
+        name="GBK" />
+    <charset
+        display_name="Chinese, Simplified"
+        name="ISO-2022-CN" />
+    <charset
+        display_name="Chinese, Traditional"
+        name="MS950" />
+    <charset
+        display_name="Chinese, Traditional (Hong Kong)"
+        name="MS950_HKSCS" />
+    <charset
+        display_name="Chinese, Traditional"
+        name="Big5" />
+    <charset
+        display_name="Chinese, Traditional (Hong Kong)"
+        name="Big5-HKSCS" />
+    <charset
+        display_name="Cyrillic"
+        name="Cp1251" />
+    <charset
+        display_name="Cyrillic"
+        name="ISO-8859-5" />
+    <charset
+        display_name="Eastern European"
+        name="Cp1250" />
+    <charset
+        display_name="Greek"
+        name="Cp1253" />
+    <charset
+        display_name="Greek"
+        name="ISO-8859-7" />
+    <charset
+        display_name="Hebrew"
+        name="ISO-8859-8" />
+    <charset
+        display_name="Hebrew"
+        name="Cp1255" />
+    <charset
+        display_name="Indic scripts"
+        name="ISCII91" />
+    <charset
+        display_name="Japanese"
+        name="MS932" />
+    <charset
+        display_name="Japanese"
+        name="EUC_JP" />
+    <charset
+        display_name="Japanese"
+        name="Shift_JIS" />
+    <charset
+        display_name="Japanese"
+        name="ISO-2022-JP" />
+    <charset
+        display_name="Korean"
+        name="MS949" />
+    <charset
+        display_name="Korean"
+        name="EUC_KR" />
+    <charset
+        display_name="Korean"
+        name="ISO-2022-KR" />
+    <charset
+        display_name="Nordic"
+        name="ISO-8859-10" />
+    <charset
+        display_name="Romanian"
+        name="ISO-8859-16" />
+    <charset
+        display_name="Russian"
+        name="KOI8_R" />
+    <charset
+        display_name="South European"
+        name="ISO-8859-3" />
+    <charset
+        display_name="Thai"
+        name="TIS-620" />
+    <charset
+        display_name="Thai"
+        name="ISO-8859-11" />
+    <charset
+        display_name="Turkish"
+        name="Cp1254" />
+    <charset
+        display_name="Turkish"
+        name="ISO-8859-9" />
+    <charset
+        display_name="Unicode"
+        name="UTF-8" />
+    <charset
+        display_name="Unicode"
+        name="UTF-16" />
+    <charset
+        display_name="Unicode"
+        name="UTF-16BE" />
+    <charset
+        display_name="Unicode"
+        name="UTF-16LE" />
+    <charset
+        display_name="Unicode"
+        name="UTF-32" />
+    <charset
+        display_name="Unicode"
+        name="UTF-32BE" />
+    <charset
+        display_name="Unicode"
+        name="UTF-32LE" />
+    <charset
+        name="US-ASCII" />
+    <charset
+        display_name="Vietnamese"
+        name="Cp1258" />
+    <charset
+        display_name="Western European"
+        name="ISO-8859-1" />
+    <charset
+        display_name="Western European"
+        name="ISO-8859-15" />
+    <charset
+        display_name="Western European (ANSI)"
+        name="Cp1252" />
+</resource>

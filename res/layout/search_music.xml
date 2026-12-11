@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:id="@id/ll_edit_text"
+    android:background="@drawable/mxskin__bg_searchbar__light"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:layout_toLeftOf="@id/tv_cancel"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center_vertical"
+        android:layout_width="@dimen/dp16"
+        android:layout_height="@dimen/dp16"
+        android:layout_marginLeft="@dimen/dp8"
+        android:layout_marginRight="@dimen/dp4"
+        android:src="@drawable/mxskin__ic_search__light"
+        app:mxSkin="tint"
+        app:tint="@color/mxskin__music_item_subtitle_color__light" />
+    <EditText
+        android:gravity="center_vertical"
+        android:layout_gravity="center_vertical"
+        android:id="@id/search_edit"
+        android:background="@null"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:hint="Search songs..."
+        android:maxLines="1"
+        android:layout_weight="1.0"
+        android:inputType="text"
+        android:imeOptions="actionSearch"
+        android:layout_marginEnd="@dimen/dp8"
+        style="?mxMusicSearchEditText">
+        <tag
+            android:value="music_search"
+            android:id="@id/keyboard_ad_enable_tag" />
+    </EditText>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center_vertical"
+        android:id="@id/iv_close"
+        android:padding="@dimen/dp4"
+        android:layout_width="@dimen/dp24"
+        android:layout_height="@dimen/dp24"
+        android:layout_marginRight="@dimen/dp4"
+        android:src="@drawable/ic_close_seach_view"
+        android:alpha="0.5"
+        app:mxSkin="tint"
+        app:tint="@color/mxskin__music_item_subtitle_color__light" />
+</LinearLayout>

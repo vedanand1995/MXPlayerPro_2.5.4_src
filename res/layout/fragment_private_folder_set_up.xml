@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/mxskin__forgot_pin_background__light"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewFlipper
+        android:id="@id/view_flipper"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <include
+            android:id="@id/include_pin"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            layout="@layout/private_folder_vs_set_up_pin" />
+        <include
+            android:id="@id/include_pin_confirm"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            layout="@layout/private_folder_vs_set_up_pin" />
+        <include
+            android:id="@id/include_email"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            layout="@layout/private_folder_vs_set_up_email" />
+    </ViewFlipper>
+</LinearLayout>

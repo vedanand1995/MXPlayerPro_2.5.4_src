@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/layout_browse_cards"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/dp14"
+        android:textStyle="bold"
+        android:textColor="@color/black_accent"
+        android:gravity="center"
+        android:id="@id/btn_browse_download"
+        android:background="@drawable/bg_local_download"
+        android:layout_width="fill_parent"
+        android:layout_height="38.0dip"
+        android:layout_marginLeft="16.0dip"
+        android:layout_marginTop="15.0dip"
+        android:layout_marginRight="16.0dip"
+        android:text="@string/find_something_video_up"
+        android:elevation="20.0dip" />
+</RelativeLayout>

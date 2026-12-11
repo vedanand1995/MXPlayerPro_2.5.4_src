@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textAppearance="?android:textAppearanceMedium"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="12.0dip"
+        android:text="@string/ask_use_found_custom_codec" />
+    <TableLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24.0dip"
+        android:layout_marginRight="12.0dip"
+        android:layout_marginBottom="12.0dip"
+        android:shrinkColumns="1">
+        <TableRow>
+            <TextView
+                android:textSize="15.0sp"
+                android:textColor="?android:textColorSecondary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="12.0dip"
+                android:text="@string/detail_file" />
+            <TextView
+                android:textSize="15.0sp"
+                android:textColor="?android:textColorSecondary"
+                android:id="@id/name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </TableRow>
+        <TableRow>
+            <TextView
+                android:textSize="15.0sp"
+                android:textColor="?android:textColorSecondary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="12.0dip"
+                android:text="@string/detail_uri" />
+            <TextView
+                android:textSize="15.0sp"
+                android:textColor="?android:textColorSecondary"
+                android:id="@id/path"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </TableRow>
+        <TableRow>
+            <TextView
+                android:textSize="15.0sp"
+                android:textColor="?android:textColorSecondary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="12.0dip"
+                android:text="@string/detail_size" />
+            <TextView
+                android:textSize="15.0sp"
+                android:textColor="?android:textColorSecondary"
+                android:id="@id/size"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </TableRow>
+        <TableRow>
+            <TextView
+                android:textSize="15.0sp"
+                android:textColor="?android:textColorSecondary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="12.0dip"
+                android:text="@string/detail_date" />
+            <TextView
+                android:textSize="15.0sp"
+                android:textColor="?android:textColorSecondary"
+                android:id="@id/time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </TableRow>
+    </TableLayout>
+</LinearLayout>

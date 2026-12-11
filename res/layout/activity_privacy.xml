@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:id="@id/privacy_update_layout"
+    android:paddingLeft="@dimen/dp16"
+    android:paddingRight="@dimen/dp16"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:layout_gravity="center_horizontal"
+        android:layout_width="@dimen/dp_72"
+        android:layout_height="@dimen/dp_72"
+        android:layout_marginTop="@dimen/dp16"
+        android:src="@mipmap/icon" />
+    <TextView
+        android:textSize="20.0sp"
+        android:textStyle="normal"
+        android:textColor="#ff000000"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp12"
+        android:text="@string/privace_import_updates"
+        android:fontFamily="@font/font_muli_semibold" />
+    <ScrollView
+        android:scrollbarSize="2.0dip"
+        android:scrollbarThumbVertical="@color/scrollbar_color"
+        android:scrollbarStyle="outsideOverlay"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        android:layout_marginTop="@dimen/dp12"
+        android:layout_weight="1.0">
+        <com.mxtech.widget.LinkMovementTextView
+            android:textSize="14.0sp"
+            android:textColor="#8a000000"
+            android:textColorLink="#ff4285f4"
+            android:id="@id/privacy_update_content"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/privacy_update_content_pro_new"
+            android:lineSpacingExtra="6.0sp" />
+    </ScrollView>
+    <Button
+        android:textSize="14.0sp"
+        android:textStyle="normal"
+        android:textColor="@android:color/white"
+        android:layout_gravity="bottom|center"
+        android:id="@id/privacy_continue"
+        android:background="@drawable/btn_update_bg"
+        android:paddingLeft="@dimen/dp12"
+        android:paddingTop="@dimen/dp6"
+        android:paddingRight="@dimen/dp12"
+        android:paddingBottom="@dimen/dp6"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_36"
+        android:layout_marginTop="@dimen/dp16"
+        android:layout_marginBottom="@dimen/dp16"
+        android:text="@string/privacy_agress"
+        android:fontFamily="@font/font_muli_semibold"
+        android:letterSpacing="0.04" />
+</LinearLayout>

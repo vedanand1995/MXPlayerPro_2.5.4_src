@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/dp56_un_sw"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_width="@dimen/dp72"
+        android:layout_height="wrap_content"
+        android:src="@drawable/mxskin__logo_local_music__light"
+        android:scaleType="fitXY"
+        android:adjustViewBounds="true"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/dp10"
+        android:layout_alignParentStart="true"
+        app:mxSkin="src" />
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@id/layout_more"
+        android:padding="@dimen/dp10"
+        android:layout_width="@dimen/dp44"
+        android:layout_height="@dimen/dp44"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/dp4"
+        android:layout_alignParentEnd="true">
+        <com.mxtech.widget.RedDotImageView
+            android:layout_gravity="center"
+            android:id="@id/iv_menu_more"
+            android:visibility="visible"
+            android:layout_width="@dimen/dp24"
+            android:layout_height="@dimen/dp24"
+            android:src="@drawable/mxskin__local_music_bar_more__light"
+            app:mxSkin="tint"
+            app:tint="@color/mxskin__theme_toolbar_primary_color__light" />
+    </LinearLayout>
+</RelativeLayout>

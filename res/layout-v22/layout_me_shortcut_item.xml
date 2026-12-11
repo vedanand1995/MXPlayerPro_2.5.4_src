@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:orientation="vertical"
+    android:layout_width="@dimen/dp90"
+    android:layout_height="wrap_content"
+    android:foreground="?selectableItemBackgroundBorderless"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/icon"
+        android:layout_width="@dimen/dp28"
+        android:layout_height="@dimen/dp28"
+        android:tint="@color/_3c8cf0"
+        app:layout_constraintBottom_toTopOf="@id/name"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp12"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__505a78_dadde4__light"
+        android:gravity="center_horizontal"
+        android:id="@id/name"
+        android:paddingLeft="@dimen/dp2"
+        android:paddingRight="@dimen/dp2"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp4"
+        android:maxLines="2"
+        android:fontFamily="@font/font_muli"
+        android:paddingHorizontal="@dimen/dp2"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/icon"
+        app:mxSkin="textColor" />
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@id/iv_red_dot"
+        android:background="#fff9293f"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp6_un_sw"
+        android:layout_height="@dimen/dp6_un_sw"
+        android:layout_marginEnd="-2.0dip"
+        app:layout_constraintEnd_toEndOf="@id/icon"
+        app:layout_constraintTop_toTopOf="@id/icon"
+        app:shapeAppearance="@style/CircleImageViewStyle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

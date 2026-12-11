@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Већ постоје датотеке с истим именима. Следеће датотеке ће бити замењене новим.</item>
+        <item quantity="one">Већ постоји датотека под тим именом. Следећа датотека ће бити замењена новом.</item>
+        <item quantity="few">Већ постоје датотеке с истим именима. Следеће датотеке ће бити замењене новим.</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d дана</item>
+        <item quantity="one">%1$d дан</item>
+        <item quantity="few">%1$d дана</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d датотека</item>
+        <item quantity="one">%1$d датотека</item>
+        <item quantity="few">%1$d датотеке</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d фасцикли</item>
+        <item quantity="one">%1$d фасцикла</item>
+        <item quantity="few">%1$d фасцикле</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d сати</item>
+        <item quantity="one">%1$d сат</item>
+        <item quantity="few">%1$d сата</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d ставки</item>
+        <item quantity="one">%1$d ставка</item>
+        <item quantity="few">%1$d ставке</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d медијских датотека</item>
+        <item quantity="one">%1$d медијска датотека</item>
+        <item quantity="few">%1$d медијске датотеке</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d минута</item>
+        <item quantity="one">%1$d минут</item>
+        <item quantity="few">%1$d минута</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d видео-снимака</item>
+        <item quantity="one">%1$d видео-снимак</item>
+        <item quantity="few">%1$d видео-снимка</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Следеће датотеке ће бити трајно избрисане.</item>
+        <item quantity="one">Следећа датотека ће бити трајно избрисана.</item>
+        <item quantity="few">Следеће датотеке ће бити трајно избрисане.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Следеће ставке ће бити трајно избрисане.</item>
+        <item quantity="one">Следећа ставка ће бити трајно избрисана.</item>
+        <item quantity="few">Следеће ставке ће бити трајно избрисане.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">датотека</item>
+        <item quantity="one">датотека</item>
+        <item quantity="few">датотеке</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">фасцикли</item>
+        <item quantity="one">фасцикла</item>
+        <item quantity="few">фасцикле</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d нових обавештења</item>
+        <item quantity="one">%d ново обавештење</item>
+        <item quantity="few">%d нова обавештења</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">видео-снимака</item>
+        <item quantity="one">видео-снимак</item>
+        <item quantity="few">видео-снимка</item>
+    </plurals>
+</resources>

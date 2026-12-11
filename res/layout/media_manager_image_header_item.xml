@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@color/mxskin__fafafa_1c2939__light"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/dp36"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_arrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_menu_arrow_down"
+        android:layout_marginStart="@dimen/dp12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="tint"
+        app:tint="@color/mxskin__96a2ba_85929c__light" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp13"
+        android:textColor="@color/mxskin__35344c_dadde4__light"
+        android:ellipsize="end"
+        android:id="@id/tv_title"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp4"
+        android:layout_marginEnd="@dimen/dp16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tv_select_all"
+        app:layout_constraintStart_toEndOf="@id/iv_arrow"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_goneMarginStart="@dimen/dp12"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp13"
+        android:textColor="@color/mxskin__35344c_85929c__light"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:id="@id/tv_select_all"
+        android:paddingLeft="@dimen/dp16"
+        android:paddingRight="@dimen/dp16"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:text="@string/media_manager_select_all"
+        android:maxLines="1"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxSkin="textColor" />
+</androidx.constraintlayout.widget.ConstraintLayout>

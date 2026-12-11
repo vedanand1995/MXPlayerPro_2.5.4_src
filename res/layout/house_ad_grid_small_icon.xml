@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mxtech.videoplayer.list.MediaListItemLayout
+    android:id="@id/list_item"
+    android:background="?gridItemBackground"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.mxtech.videoplayer.widget.CheckableConstraintLayout
+        android:id="@id/origin_ui_container"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <FrameLayout
+            android:id="@id/native_ad_icon_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8.0dip"
+            android:layout_marginRight="8.0dip"
+            android:layout_marginStart="8.0dip"
+            android:layout_marginEnd="8.0dip"
+            app:layout_constraintBottom_toTopOf="@id/native_ad_title"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@id/native_ad_image"
+                android:layout_width="@dimen/directory_width"
+                android:layout_height="@dimen/directory_width"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+            <ImageView
+                android:layout_gravity="bottom|center|left"
+                android:id="@id/ad_tag_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip" />
+        </FrameLayout>
+        <FrameLayout
+            android:id="@id/native_ad_choice_container"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="@id/native_ad_icon_container"
+            app:layout_constraintTop_toTopOf="@id/native_ad_icon_container" />
+    </com.mxtech.videoplayer.widget.CheckableConstraintLayout>
+    <TextView
+        android:textAppearance="?gridFolderPrimaryTextAppearance"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:id="@id/native_ad_title"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8.0dip"
+        android:layout_marginRight="8.0dip"
+        android:maxLines="2"
+        android:layout_toRightOf="@id/native_ad_icon_container"
+        android:layout_below="@id/origin_ui_container" />
+    <TextView
+        android:textAppearance="?gridFolderSecondaryTextAppearance"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:id="@id/native_ad_sub_title"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8.0dip"
+        android:layout_marginTop="2.0dip"
+        android:layout_marginRight="8.0dip"
+        android:layout_marginBottom="8.0dip"
+        android:maxLines="1"
+        android:layout_toRightOf="@id/native_ad_icon_container"
+        android:layout_below="@id/native_ad_title" />
+</com.mxtech.videoplayer.list.MediaListItemLayout>

@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">%1$d tracce inserite</item>
+        <item quantity="one">%1$d traccia inserita</item>
+    </plurals>
+    <plurals name="album_selected">
+        <item quantity="other">%1$d Album selezionati</item>
+        <item quantity="one">%1$d Album selezionato</item>
+    </plurals>
+    <plurals name="artist_selected">
+        <item quantity="other">%1$d Artisti selezionati</item>
+        <item quantity="one">%1$d Artista selezionato</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Sono già presenti file con i nomi specificati. Al salvataggio, i file esistenti saranno sovrascritti.</item>
+        <item quantity="one">Esiste già un file con lo stesso nome, che sarà sostituito.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Sei sicuro di che voler eliminare questi elementi ?</item>
+        <item quantity="one">Sei sicuro di voler cancellare</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d giorni</item>
+        <item quantity="one">%1$d giorno</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d file</item>
+        <item quantity="one">%1$d file</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d cartelle</item>
+        <item quantity="one">%1$d cartella</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ore</item>
+        <item quantity="one">%1$d ora</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d elementi selezionati</item>
+        <item quantity="one">%1$d elemento selezionato</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d elementi</item>
+        <item quantity="one">%1$d elemento</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d file multimediali</item>
+        <item quantity="one">%1$d file multimediale</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minuti</item>
+        <item quantity="one">%1$d minuto</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="delete_album_question">
+        <item quantity="other">Sei sicuro di voler eliminare questi album?</item>
+        <item quantity="one">Sei sicuro di voler eliminare questo album?</item>
+    </plurals>
+    <plurals name="delete_artist_question">
+        <item quantity="other">Sei sicuro di voler eliminare questi artisti?</item>
+        <item quantity="one">Sei sicuro di voler eliminare questo artista?</item>
+    </plurals>
+    <plurals name="delete_folder_question">
+        <item quantity="other">Sei sicuro di voler eliminare queste cartelle?</item>
+        <item quantity="one">Sei sicuro di voler eliminare questa cartella?</item>
+    </plurals>
+    <plurals name="delete_song_question">
+        <item quantity="other">Sei sicuro di voler eliminare queste canzoni?</item>
+        <item quantity="one">Sei sicuro di voler eliminare questa canzone?</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Sei sicuro di voler rimuovere questi Video?</item>
+        <item quantity="one">Sei sicuro di voler rimuovere questo Video?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">I seguenti file saranno eliminati definitivamente.</item>
+        <item quantity="one">Il seguente file sarà eliminato definitivamente.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">I seguenti elementi saranno eliminati definitivamente.</item>
+        <item quantity="one">Il seguente elemento sarà eliminato definitivamente.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">file</item>
+        <item quantity="one">file</item>
+    </plurals>
+    <plurals name="folder_selected">
+        <item quantity="other">%1$d Cartelle selezionate</item>
+        <item quantity="one">%1$d Cartella selezionata</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">cartelle</item>
+        <item quantity="one">cartella</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d ore</item>
+        <item quantity="one">%1$d ora</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d elementi</item>
+        <item quantity="one">%1$d elemento</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d Elementi Copiati.</item>
+        <item quantity="one">%1$d elemento Copiato.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d Elementi Spostati.</item>
+        <item quantity="one">%1$d Elemento spostato.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d min</item>
+        <item quantity="one">%1$d min</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$d file saranno bloccati nella tua cartella privata ed accessibili solo a te.</item>
+        <item quantity="one">%1$d file sarà bloccato nella tua cartella privata ed accessibile solo a te.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nuove notifiche</item>
+        <item quantity="one">%d nuova notifica</item>
+    </plurals>
+    <plurals name="n_song_delete_from_favourite">
+        <item quantity="other">Canzoni eliminate dalle Mie Preferite.</item>
+        <item quantity="one">Canzone eliminata dalle Mie Preferite.</item>
+    </plurals>
+    <plurals name="n_song_delete_from_playlist">
+        <item quantity="other">Canzoni eliminate dalla playlist.</item>
+        <item quantity="one">Canzone eliminata dalla playlist.</item>
+    </plurals>
+    <plurals name="n_songs_selected">
+        <item quantity="other">%1$d Canzoni Selezionate</item>
+        <item quantity="one">%1$d Canzone Selezionata</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">Aggiungi a Playlist (%1$d video)</item>
+        <item quantity="one">Aggiungi a Playlist (%1$d video)</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">Aggiungi %1$d Video Alla Playlist</item>
+        <item quantity="one">Aggiungi %1$d Video Alla Playlist</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">%1$d video selezionati</item>
+        <item quantity="one">%1$d video selezionato</item>
+    </plurals>
+    <plurals name="number_song">
+        <item quantity="other">%1$d Canzoni</item>
+        <item quantity="one">%1$d Canzone</item>
+    </plurals>
+    <plurals name="number_songs_cap">
+        <item quantity="other">%1$d Canzoni</item>
+        <item quantity="one">%1$d Canzone</item>
+    </plurals>
+    <plurals name="private_folder_properties_contains">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="private_folder_properties_total_size">
+        <item quantity="other">%1$s (%2$s byte)</item>
+        <item quantity="one">%1$s (%2$s byte)</item>
+    </plurals>
+    <plurals name="remove_song__question">
+        <item quantity="other">Sei sicuro di voler rimuovere questi brani?</item>
+        <item quantity="one">Sei sicuro di voler rimuovere questo brano?</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d sec</item>
+        <item quantity="one">%1$d sec</item>
+    </plurals>
+    <plurals name="song_selected">
+        <item quantity="other">%1$d Canzoni selezionate</item>
+        <item quantity="one">%1$d Canzone selezionata</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d File bloccati con successo. Puoi accedere nella cartella privata.</item>
+        <item quantity="one">%1$d File bloccato con successo. Puoi accedere nella cartella privata.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_not_set_up">
+        <item quantity="other">%1$d File sono stati aggiunti con successo. Ora puoi impostare il PIN per proteggere la tua privacy.</item>
+        <item quantity="one">%1$d File sono stati aggiunti con successo. Ora puoi impostare il PIN per proteggere la tua privacy.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d File bloccati con successo nella tua cartella privata.</item>
+        <item quantity="one">%1$d File bloccato con successo nella tua cartella privata.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$d File recuperati con successo nella tua cartella privata.</item>
+        <item quantity="one">%1$d File recuperato con successo nella tua cartella privata.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Sbloccare %1$d video?</item>
+        <item quantity="one">Sbloccare %1$d video?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">video</item>
+        <item quantity="one">video</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d video</item>
+        <item quantity="one">%1$d video</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">I video diventeranno pubblici.</item>
+        <item quantity="one">Il video diventerà pubblico.</item>
+    </plurals>
+</resources>

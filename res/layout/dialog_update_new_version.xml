@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="@color/transparent"
+    android:layout_width="@dimen/dp280"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:background="@drawable/mxskin__bg_round_corner_white_4dp__light"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="@dimen/dp42"
+        android:layout_alignBottom="@id/bottom_line"
+        app:mxSkin="background" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_top"
+        android:layout_width="@dimen/dp280"
+        android:layout_height="@dimen/dp142"
+        android:src="@drawable/in_app_update_top_vert"
+        android:scaleType="fitXY" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp20"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__35344c_dadde4__light"
+        android:ellipsize="end"
+        android:id="@id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp8"
+        android:text="@string/game_upgrade_title"
+        android:lines="1"
+        android:layout_below="@id/iv_top"
+        android:lineSpacingExtra="@dimen/sp8"
+        android:fontFamily="@font/font_muli_bold"
+        android:layout_marginStart="@dimen/dp24"
+        android:layout_marginEnd="@dimen/dp24"
+        app:mxSkin="textColor" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__505a78_85929c__light"
+        android:id="@id/tv_content"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp16"
+        android:text="@string/recommends_update_to_latest_version"
+        android:layout_below="@id/tv_title"
+        android:lineSpacingExtra="@dimen/sp6"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp24"
+        android:layout_marginEnd="@dimen/dp24"
+        app:mxSkin="textColor" />
+    <androidx.cardview.widget.CardView
+        android:id="@id/cd_update"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp36"
+        android:layout_margin="@dimen/dp24"
+        android:layout_below="@id/tv_content"
+        app:cardBackgroundColor="@color/color_tab_select"
+        app:cardCornerRadius="@dimen/dp4"
+        app:cardElevation="@dimen/dp2">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp14"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:id="@id/tv_update"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/dp8"
+            android:text="@string/update"
+            android:lineSpacingExtra="@dimen/sp6"
+            android:fontFamily="@font/font_muli_bold"
+            app:textAllCaps="false" />
+    </androidx.cardview.widget.CardView>
+    <View
+        android:id="@id/bottom_line"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        android:layout_below="@id/cd_update" />
+</RelativeLayout>

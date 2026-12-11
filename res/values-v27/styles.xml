@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DarkBase" parent="@style/Theme.MX">
+        <item name="android:fontFamily">@font/font_muli</item>
+        <item name="android:navigationBarColor">@color/custom_navigation_bar_color_black</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="mxNavigationBarColor">@color/custom_navigation_bar_color_black</item>
+        <item name="toolbarContentOverlay">@drawable/material_content_overlay</item>
+    </style>
+    <style name="Default" parent="@style/Theme.MX">
+        <item name="android:fontFamily">@font/font_muli</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:navigationBarColor">?navigationBarColor</item>
+        <item name="android:windowLightNavigationBar">?navigationBarStyle</item>
+        <item name="AudioEqualizerPresetCheckedTextView">@style/AudioEqualizerPresetCheckedTextViewBaseLight</item>
+        <item name="equalizerDb">@style/equalizerDbLight</item>
+        <item name="equalizerDisableMaskColor">@color/mxskin__equalizer_disable_mask_color__light</item>
+        <item name="equalizerHz">@style/equalizerHzLight</item>
+        <item name="equalizerPercentText">@style/equalizerPercentTextLight</item>
+        <item name="equalizerSpinnerColor">@color/mxskin__equalizer_subtitle__light</item>
+        <item name="equalizerSubtitle">@style/equalizerSubtitleLight</item>
+        <item name="equalizerSwitch">@style/equalizerSwitchLight</item>
+        <item name="equalizerTitle">@style/equalizerTitleLight</item>
+    </style>
+    <style name="Default.White" parent="@style/Theme.MX">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:fontFamily">@font/font_muli</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:navigationBarColor">?navigationBarColor</item>
+        <item name="android:windowLightNavigationBar">?navigationBarStyle</item>
+    </style>
+    <style name="LightBase" parent="@style/Theme.MX.Light">
+        <item name="android:navigationBarColor">?navigationBarColor</item>
+        <item name="android:windowLightNavigationBar">?navigationBarStyle</item>
+        <item name="toolbarContentOverlay">@drawable/material_content_overlay</item>
+    </style>
+    <style name="LightBase.DarkActionBar" parent="@style/Theme.MX.Light.DarkActionBar">
+        <item name="android:navigationBarColor">?navigationBarColor</item>
+        <item name="android:windowLightNavigationBar">?navigationBarStyle</item>
+        <item name="toolbarContentOverlay">@drawable/material_content_overlay</item>
+    </style>
+    <style name="PlaybackDarkTheme" parent="@style/Base.Playback.Dark">
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="alertDialogTheme">@style/DarkGrayAlertDialogTheme</item>
+        <item name="colorAccent">@color/darkgray_accent</item>
+    </style>
+</resources>

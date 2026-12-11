@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/layout"
+    android:background="@drawable/mxskin__bg_btn_shuffle__light"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/image"
+        android:layout_width="@dimen/dp16"
+        android:layout_height="@dimen/dp16"
+        android:layout_marginLeft="@dimen/dp27"
+        android:layout_centerVertical="true"
+        app:mxSkin="tint"
+        app:tint="@color/mxskin__shuffle_drawable_color__light" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp14"
+        android:textStyle="normal"
+        android:textColor="@color/mxskin__shuffle_text_color__light"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:layout_gravity="center_vertical"
+        android:id="@id/text"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:layout_marginLeft="@dimen/dp7"
+        android:layout_marginRight="@dimen/dp16"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:layout_toRightOf="@id/image"
+        android:layout_alignParentRight="true"
+        android:fontFamily="@font/font_muli_semibold"
+        app:mxSkin="textColor" />
+</RelativeLayout>

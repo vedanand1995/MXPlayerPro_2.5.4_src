@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_play_next">
+        <item quantity="other">Inseridas %1$d faixas</item>
+        <item quantity="one">Inserida %1$d faixa</item>
+    </plurals>
+    <plurals name="ask_replace_file">
+        <item quantity="other">Já existem ficheiros com o mesmo nome. Os seguintes ficheiros serão substituídos pelos mais recentes.</item>
+        <item quantity="one">Já existe um ficheiro com o mesmo nome. O ficheiro seguinte será substituído pelo mais recente.</item>
+    </plurals>
+    <plurals name="cloud_delete_content_text">
+        <item quantity="other">Tem a certeza que deseja eliminar estes itens?</item>
+        <item quantity="one">Tem a certeza que deseja eliminar</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d dias</item>
+        <item quantity="one">%1$d dia</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d ficheiros</item>
+        <item quantity="one">%1$d ficheiro</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d pastas</item>
+        <item quantity="one">%1$d pasta</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d horas</item>
+        <item quantity="one">%1$d hora</item>
+    </plurals>
+    <plurals name="count_item_selected">
+        <item quantity="other">%1$d itens selecionados</item>
+        <item quantity="one">%1$d item selecionado</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d itens</item>
+        <item quantity="one">%1$d item</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d conteúdos multimédia</item>
+        <item quantity="one">%1$d conteúdo multimédia</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d minutos</item>
+        <item quantity="one">%1$d minuto</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d vídeos</item>
+        <item quantity="one">%1$d vídeo</item>
+    </plurals>
+    <plurals name="edit_delete_video_from_playlist">
+        <item quantity="other">Tem a certeza que deseja remover estes vídeos?</item>
+        <item quantity="one">Tem a certeza que deseja remover este vídeo?</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">Os seguintes ficheiros serão eliminados permanentemente.</item>
+        <item quantity="one">O seguinte ficheiro será eliminado permanentemente.</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">Os seguintes itens serão eliminados permanentemente.</item>
+        <item quantity="one">O seguinte item será eliminado permanentemente.</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">ficheiros</item>
+        <item quantity="one">ficheiro</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">pastas</item>
+        <item quantity="one">pasta</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d hrs</item>
+        <item quantity="one">%1$d hr</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$d itens</item>
+        <item quantity="one">%1$d item</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">Copiados %1$d itens.</item>
+        <item quantity="one">Copiado %1$d item.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">Movidos %1$d itens.</item>
+        <item quantity="one">Movido %1$d item.</item>
+    </plurals>
+    <plurals name="media_manager_large_music_tips">
+        <item quantity="other">%1$d ficheiros de música com mais de 50 MB podem ser limpos</item>
+        <item quantity="one">%1$d ficheiro de música com mais de 50 MB pode ser limpo</item>
+    </plurals>
+    <plurals name="media_manager_large_video_tips">
+        <item quantity="other">%1$d vídeos com mais de 50 MB podem ser limpos</item>
+        <item quantity="one">%1$d vídeo com mais de 50 MB pode ser limpo</item>
+    </plurals>
+    <plurals name="media_manager_watched_video_tips">
+        <item quantity="other">%1$d vídeos visualizados podem ser limpos</item>
+        <item quantity="one">%1$d vídeo visualizado pode ser limpo</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d mins</item>
+        <item quantity="one">%1$d min</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">"%1$d Ficheiros serão bloqueados na sua 'Pasta privada' e apenas estarão acessíveis a si."</item>
+        <item quantity="one">"%1$d Ficheiro será bloqueado na sua 'Pasta privada' e apenas estará acessível a si."</item>
+    </plurals>
+    <plurals name="num_add_to_playlist">
+        <item quantity="other">"Adicionar à 'Lista de reprodução' (%1$d vídeos)"</item>
+        <item quantity="one">"Adicionar à 'Lista de reprodução' (%1$d vídeo)"</item>
+    </plurals>
+    <plurals name="num_add_to_playlist_2">
+        <item quantity="other">"Adicionar %1$d vídeos à 'Lista de reprodução'"</item>
+        <item quantity="one">"Adicionar %1$d vídeo à 'Lista de reprodução'"</item>
+    </plurals>
+    <plurals name="num_video_selected">
+        <item quantity="other">Selecionados %1$d vídeos</item>
+        <item quantity="one">Selecionado %1$d vídeo</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d segs</item>
+        <item quantity="one">%1$d seg</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d Ficheiros bloqueados com sucesso. Poderá aceder a partir de Menu → Pasta privada.</item>
+        <item quantity="one">%1$d Ficheiro bloqueado com sucesso. Poderá aceder a partir de Menu → Pasta privada.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">"%1$d Ficheiros bloqueados com sucesso na sua 'Pasta privada'."</item>
+        <item quantity="one">"%1$d Ficheiro bloqueado com sucesso na sua 'Pasta privada'."</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">"%1$d Ficheiros recuperados com sucesso a partir da sua 'Pasta privada'."</item>
+        <item quantity="one">"%1$d Ficheiro recuperado com sucesso a partir da sua 'Pasta privada'."</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">Desbloquear %1$d vídeos?</item>
+        <item quantity="one">Desbloquear %1$d vídeo?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">vídeos</item>
+        <item quantity="one">vídeo</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$d vídeos</item>
+        <item quantity="one">%1$d vídeo</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">Os vídeos serão movidos para o Público.</item>
+        <item quantity="one">O vídeo será movido para o Público.</item>
+    </plurals>
+</resources>

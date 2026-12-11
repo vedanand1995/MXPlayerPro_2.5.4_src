@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="@dimen/dp204"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_box"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp116"
+        android:layout_marginTop="@dimen/dp20"
+        android:src="@drawable/ic_cleaner_scan_box"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_light_1"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp116"
+        android:src="@drawable/ic_cleaner_scan_light_1"
+        app:layout_constraintBottom_toBottomOf="@id/iv_box"
+        app:layout_constraintTop_toTopOf="@id/iv_box" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_light_2"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp116"
+        android:src="@drawable/ic_cleaner_scan_light_2"
+        app:layout_constraintBottom_toBottomOf="@id/iv_box"
+        app:layout_constraintTop_toTopOf="@id/iv_box" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/iv_scan"
+        android:layout_width="@dimen/dp80"
+        android:layout_height="@dimen/dp86"
+        android:src="@drawable/ic_cleaner_scan"
+        android:layout_marginEnd="@dimen/dp8"
+        app:layout_constraintBottom_toBottomOf="@id/iv_box"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iv_box" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp16"
+        android:textColor="@color/mxskin__35344c_ffffff__light"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp26"
+        android:text="@string/media_manager_clean_scanning"
+        android:fontFamily="@font/font_muli_semibold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_box"
+        app:mxSkin="textColor" />
+</androidx.constraintlayout.widget.ConstraintLayout>

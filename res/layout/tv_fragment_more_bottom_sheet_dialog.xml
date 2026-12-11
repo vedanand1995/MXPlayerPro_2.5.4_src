@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?dialogBackgroundColor"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:id="@id/title"
+        android:paddingLeft="16.0dip"
+        android:paddingRight="16.0dip"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16.0dip"
+        android:layout_marginBottom="16.0dip"
+        style="@style/ModernText.Secondary.Large" />
+    <androidx.core.widget.NestedScrollView
+        android:focusable="true"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:focusable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:id="@id/share"
+                android:background="?gridItemBackground"
+                android:paddingLeft="16.0dip"
+                android:paddingRight="16.0dip"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="56.0dip">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="24.0dip"
+                    android:layout_height="24.0dip"
+                    android:src="@drawable/ic_share_white_24dp"
+                    app:tint="?android:textColorPrimary" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16.0dip"
+                    android:text="@string/share"
+                    style="@style/ModernText.Primary.Small" />
+            </LinearLayout>
+            <LinearLayout
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:id="@id/rename"
+                android:background="?gridItemBackground"
+                android:paddingLeft="16.0dip"
+                android:paddingRight="16.0dip"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="56.0dip">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="24.0dip"
+                    android:layout_height="24.0dip"
+                    android:src="@drawable/ic_more_rename"
+                    app:tint="?android:textColorPrimary" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16.0dip"
+                    android:text="@string/menu_rename"
+                    style="@style/ModernText.Primary.Small" />
+            </LinearLayout>
+            <LinearLayout
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:id="@id/subtitle"
+                android:background="?gridItemBackground"
+                android:paddingLeft="16.0dip"
+                android:paddingRight="16.0dip"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:layout_width="fill_parent"
+                android:layout_height="56.0dip">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="24.0dip"
+                    android:layout_height="24.0dip"
+                    android:src="@drawable/ic_more_subtitle"
+                    app:tint="?android:textColorPrimary" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16.0dip"
+                    android:text="@string/menu_search_subtitle"
+                    style="@style/ModernText.Primary.Small" />
+            </LinearLayout>
+            <LinearLayout
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:id="@id/properties"
+                android:background="?gridItemBackground"
+                android:paddingLeft="16.0dip"
+                android:paddingRight="16.0dip"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:layout_width="fill_parent"
+                android:layout_height="56.0dip">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="24.0dip"
+                    android:layout_height="24.0dip"
+                    android:src="@drawable/ic_more_properties"
+                    app:tint="?android:textColorPrimary" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16.0dip"
+                    android:text="@string/menu_property"
+                    style="@style/ModernText.Primary.Small" />
+            </LinearLayout>
+            <LinearLayout
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:id="@id/delete"
+                android:background="?gridItemBackground"
+                android:paddingLeft="16.0dip"
+                android:paddingRight="16.0dip"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:layout_width="fill_parent"
+                android:layout_height="56.0dip">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="24.0dip"
+                    android:layout_height="24.0dip"
+                    android:src="@drawable/ic_more_delete"
+                    app:tint="?android:textColorPrimary" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16.0dip"
+                    android:text="@string/menu_delete"
+                    style="@style/ModernText.Primary.Small" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

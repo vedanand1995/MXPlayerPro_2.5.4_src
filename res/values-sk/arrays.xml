@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="new_local_music_tab_full">
+        <item>Skladby</item>
+        <item>Zoznamy skladieb</item>
+        <item>Albumy</item>
+        <item>Interpreti</item>
+        <item>Priečinky</item>
+    </string-array>
+</resources>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_margin="4.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:id="@id/time"
+                android:paddingLeft="32.0dip"
+                android:paddingRight="16.0dip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4.0dip"
+                android:layout_marginBottom="5.0dip">
+                <TextView
+                    android:id="@id/hour"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    style="@style/SleepTimerTimeStyle" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/timespan_abbr_hour"
+                    style="@style/SleepTimerTimeUnitStyle" />
+                <TextView
+                    android:id="@id/minute1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    style="@style/SleepTimerTimeStyle" />
+                <TextView
+                    android:id="@id/minute0"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    style="@style/SleepTimerTimeStyle" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/timespan_abbr_minute"
+                    style="@style/SleepTimerTimeUnitStyle" />
+            </LinearLayout>
+            <View
+                android:background="#22ffffff"
+                android:layout_width="fill_parent"
+                android:layout_height="1.0dip" />
+        </LinearLayout>
+        <com.mxtech.widget.CircleZoomButton
+            android:layout_gravity="center_vertical"
+            android:id="@id/dec"
+            android:background="@null"
+            android:layout_marginLeft="16.0dip"
+            android:src="@drawable/minus"
+            android:scaleType="center"
+            style="@style/PlaybackFloatingButton" />
+        <com.mxtech.widget.CircleZoomButton
+            android:layout_gravity="center_vertical"
+            android:id="@id/inc"
+            android:background="@null"
+            android:layout_marginLeft="12.0dip"
+            android:src="@drawable/plus"
+            android:scaleType="center"
+            style="@style/PlaybackFloatingButton">
+            <requestFocus />
+        </com.mxtech.widget.CircleZoomButton>
+    </LinearLayout>
+    <CheckBox
+        android:id="@id/finish_last_media"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4.0dip"
+        android:layout_marginTop="16.0dip"
+        android:layout_marginRight="4.0dip"
+        android:text="@string/sleep_timer_finish_last_media" />
+</LinearLayout>

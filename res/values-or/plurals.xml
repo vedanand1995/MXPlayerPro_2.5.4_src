@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ask_replace_file">
+        <item quantity="other">ଏହି ଏକା ନାମଗୁଡ଼ିକ ରେ ଏକ ଫାଇଲ ଗୁଡ଼ିକ ଆଗରୁ ଅଛି। ସେହି ଫାଇଲ ଗୁଡ଼ିକ ନୂତନ ଫାଇଲ ଗୁଡ଼ିକ ସହ ପ୍ରତିସ୍ଥାପନ ହେବ।</item>
+        <item quantity="one">ଏହି ଏକା ନାମ ରେ ଏକ ଫାଇଲ ଆଗରୁ ଅଛି। ସେହି ଫାଇଲଟି ନୂତନ ଫାଇଲ ସହ ପ୍ରତିସ୍ଥାପନ ହେବ।</item>
+    </plurals>
+    <plurals name="count_days">
+        <item quantity="other">%1$d ଦିନ</item>
+        <item quantity="one">%1$d ଦିନ</item>
+    </plurals>
+    <plurals name="count_files">
+        <item quantity="other">%1$d ଫାଇଲ ଗୁଡ଼ିକ</item>
+        <item quantity="one">%1$d ଟି ଫାଇଲ</item>
+    </plurals>
+    <plurals name="count_folders">
+        <item quantity="other">%1$d ଫୋଲ୍ଡର ଗୁଡ଼ିକ</item>
+        <item quantity="one">%1$d ଟି ଫୋଲ୍ଡର</item>
+    </plurals>
+    <plurals name="count_hours">
+        <item quantity="other">%1$d ଘଣ୍ଟା</item>
+        <item quantity="one">%1$d ଘଣ୍ଟା</item>
+    </plurals>
+    <plurals name="count_items">
+        <item quantity="other">%1$d ଆଇଟମ</item>
+        <item quantity="one">%1$d ଆଇଟମ</item>
+    </plurals>
+    <plurals name="count_media">
+        <item quantity="other">%1$d ମିଡ଼ିଆ ଫାଇଲ ଗୁଡ଼ିକ</item>
+        <item quantity="one">%1$d ଟି ମିଡ଼ିଆ ଫାଇଲ</item>
+    </plurals>
+    <plurals name="count_minutes">
+        <item quantity="other">%1$d ମିନିଟ</item>
+        <item quantity="one">%1$d ମିନିଟ</item>
+    </plurals>
+    <plurals name="count_video">
+        <item quantity="other">%1$d ଟି ଭିଡ଼ିଓ</item>
+        <item quantity="one">%1$d ଭିଡ଼ିଓ</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_file">
+        <item quantity="other">ନିମ୍ନସ୍ଥ ଫାଇଲଗୁଡ଼ିକ ସବୁଦିନ ପାଇଁ ବିଲୋପ ହେଇଯିବ।</item>
+        <item quantity="one">ନିମ୍ନସ୍ଥ ଫାଇଲ ସବୁଦିନ ପାଇଁ ବିଲୋପ ହେଇଯିବ।</item>
+    </plurals>
+    <plurals name="edit_inquire_delete_item">
+        <item quantity="other">ନିମ୍ନସ୍ଥ ଆଇଟମଗୁଡ଼ିକ ସବୁଦିନ ପାଇଁ ବିଲୋପ ହେଇଯିବ।</item>
+        <item quantity="one">ନିମ୍ନସ୍ଥ ଆଇଟମ ସବୁଦିନ ପାଇଁ ବିଲୋପ ହେଇଯିବ।</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="other">ଫାଇଲ ଗୁଡ଼ିକ</item>
+        <item quantity="one">ଫାଇଲ</item>
+    </plurals>
+    <plurals name="folders">
+        <item quantity="other">ଫୋଲ୍ଡର ଗୁଡ଼ିକ</item>
+        <item quantity="one">ଫୋଲ୍ଡର</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="other">%1$d ଘଣ୍ଟା</item>
+        <item quantity="one">%1$d ଘଣ୍ଟା</item>
+    </plurals>
+    <plurals name="item_number">
+        <item quantity="other">%1$dଟି ବସ୍ତୁ</item>
+        <item quantity="one">%1$d ବସ୍ତୁ</item>
+    </plurals>
+    <plurals name="item_number_copied">
+        <item quantity="other">%1$d ଟି ଜିନିଷ ନକଲ ହେଲା.</item>
+        <item quantity="one">%1$d ଟିଏ ଜିନିଷ ନକଲ ହେଲା.</item>
+    </plurals>
+    <plurals name="item_number_moved">
+        <item quantity="other">%1$d ଟି ଜିନିଷ ଘୁଞ୍ଚାହେଲା.</item>
+        <item quantity="one">%1$d ଟିଏ ଜିନିଷ ଘୁଞ୍ଚାହେଲା.</item>
+    </plurals>
+    <plurals name="min_count">
+        <item quantity="other">%1$d ମିନିଟ୍</item>
+        <item quantity="one">%1$d ମିନିଟ୍‌</item>
+    </plurals>
+    <plurals name="msg_add_private_file">
+        <item quantity="other">%1$dଟି ଫାଇଲ୍ ଆପଣଙ୍କର ବ୍ୟକ୍ତିଗତ ଫୋଲ୍ଡରରେ ଲକ୍ ହୋଇଯିବ ଏବଂ କେବଳ ଆପଣଙ୍କ ପାଇଁ ଉପଲବ୍ଧ ହେବ.</item>
+        <item quantity="one">%1$dଟିଏ ଫାଇଲ୍ ଆପଣଙ୍କର ବ୍ୟକ୍ତିଗତ ଫୋଲ୍ଡରରେ ଲକ୍ ହୋଇଯିବ ଏବଂ କେବଳ ଆପଣଙ୍କ ପାଇଁ ଉପଲବ୍ଧ ହେବ.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="sec_count">
+        <item quantity="other">%1$d ସେକେଣ୍ଡ</item>
+        <item quantity="one">%1$d ସେକେଣ୍ଡ</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder">
+        <item quantity="other">%1$d ଫାଇଲ ସଫଳତାର ସହିତ ଲକ୍ ହୋଇଛି | ଆପଣ ଡ୍ରୟର ମେନୁ → ବ୍ୟକ୍ତିଗତ ଫୋଲ୍ଡରରୁ ପ୍ରବେଶ କରିପାରିବେ.</item>
+        <item quantity="one">%1$d ଫାଇଲ ସଫଳତାର ସହିତ ଲକ୍ ହୋଇଛି | ଆପଣ ଡ୍ରୟର ମେନୁ → ବ୍ୟକ୍ତିଗତ ଫୋଲ୍ଡରରୁ ପ୍ରବେଶ କରିପାରିବେ.</item>
+    </plurals>
+    <plurals name="successfully_locked_in_private_folder_set_up">
+        <item quantity="other">%1$d ଟି ଫାଇଲ ଆପଣଙ୍କର ବ୍ୟକ୍ତିଗତ ଫୋଲ୍ଡରରେ ସଫଳତାର ସହିତ ଲକ୍ ହୋଇଛି.</item>
+        <item quantity="one">%1$d ଟିଏ ଫାଇଲ ଆପଣଙ୍କର ବ୍ୟକ୍ତିଗତ ଫୋଲ୍ଡରରେ ସଫଳତାର ସହିତ ଲକ୍ ହୋଇଛି.</item>
+    </plurals>
+    <plurals name="successfully_recover_from_private_folder">
+        <item quantity="other">%1$dଟି ଫାଇଲ୍ ଆପଣଙ୍କର ବ୍ୟକ୍ତିଗତ ଫୋଲ୍ଡରରୁ ସଫଳତାର ସହିତ ପୁନରୁଦ୍ଧାର ହେଲା.</item>
+        <item quantity="one">%1$d ଟିଏ ଫାଇଲ୍ ଆପଣଙ୍କର ବ୍ୟକ୍ତିଗତ ଫୋଲ୍ଡରରୁ ସଫଳତାର ସହିତ ପୁନରୁଦ୍ଧାର ହେଲା.</item>
+    </plurals>
+    <plurals name="unlock_video_title">
+        <item quantity="other">%1$dଟି ଭିଡିଓ ହଟାଇବେ କି?</item>
+        <item quantity="one">%1$d ଭିଡିଓ ହଟାଇବେ କି?</item>
+    </plurals>
+    <plurals name="video">
+        <item quantity="other">ଭିଡ଼ିଓ ଗୁଡ଼ିକ</item>
+        <item quantity="one">ଭିଡ଼ିଓ</item>
+    </plurals>
+    <plurals name="video_count">
+        <item quantity="other">%1$dଟି ଭିଡ଼ିଓ</item>
+        <item quantity="one">%1$dଟିଏ ଭିଡ଼ିଓ</item>
+    </plurals>
+    <plurals name="video_will_be_moved_to_public">
+        <item quantity="other">ଭିଡିଓ ସର୍ବସାଧାରଣକୁ ସ୍ଥାନାନ୍ତରିତ ହେବ.</item>
+        <item quantity="one">ଭିଡିଓ ସର୍ବସାଧାରଣକୁ ସ୍ଥାନାନ୍ତରିତ ହେବ.</item>
+    </plurals>
+</resources>

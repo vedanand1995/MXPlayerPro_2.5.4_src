@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="@dimen/sp11"
+        android:textStyle="normal"
+        android:textColor="@color/video_edit_up_color"
+        android:id="@id/edit_up_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/video_edit_edit_up_ten"
+        android:fontFamily="@font/font_muli"
+        android:layout_marginStart="@dimen/dp24"
+        android:layout_marginEnd="@dimen/dp24"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rec_frame"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp44"
+        android:layout_marginTop="@dimen/dp6"
+        android:layout_marginStart="@dimen/dp24"
+        android:layout_marginEnd="@dimen/dp24"
+        app:layout_constraintEnd_toEndOf="@id/view_range_select_bar"
+        app:layout_constraintStart_toStartOf="@id/view_range_select_bar"
+        app:layout_constraintTop_toTopOf="@id/view_range_select_bar" />
+    <com.mxtech.edit.view.RangeSelectBarView
+        android:id="@id/view_range_select_bar"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp56"
+        android:layout_marginTop="@dimen/dp21"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:textSize="@dimen/sp10"
+        android:textStyle="normal"
+        android:textColor="@color/video_edit_time_color"
+        android:gravity="center_vertical"
+        android:id="@id/tv_left_time"
+        android:background="@drawable/bg_video_edit_time"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp20"
+        android:layout_marginTop="@dimen/dp79"
+        android:fontFamily="@font/font_muli"
+        android:paddingStart="@dimen/dp4"
+        android:paddingEnd="@dimen/dp4"
+        app:layout_constraintStart_toStartOf="@id/view_range_select_bar"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:textSize="@dimen/sp10"
+        android:textStyle="normal"
+        android:textColor="@color/video_edit_time_color"
+        android:gravity="center_vertical"
+        android:id="@id/tv_right_time"
+        android:background="@drawable/bg_video_edit_time"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp20"
+        android:layout_marginTop="@dimen/dp79"
+        android:fontFamily="@font/font_muli"
+        android:paddingStart="@dimen/dp4"
+        android:paddingEnd="@dimen/dp4"
+        app:layout_constraintStart_toStartOf="@id/view_range_select_bar"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

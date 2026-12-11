@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    android:orientation="vertical"
+    android:background="@drawable/mxskin__bg_local_music_more__light"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp48">
+        <TextView
+            android:textSize="@dimen/sp16"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__grid_primary_text__light"
+            android:gravity="center_vertical"
+            android:id="@id/textView5"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp48"
+            android:layout_marginLeft="@dimen/dp16"
+            android:text="@string/sleep_timer"
+            android:layout_centerVertical="true"
+            android:lineSpacingExtra="4.0sp"
+            android:fontFamily="@font/font_muli_semibold"
+            app:mxSkin="textColor"
+            style="@style/ModernText.Primary.Small" />
+        <TextView
+            android:textSize="@dimen/sp16"
+            android:textStyle="normal"
+            android:textColor="@color/_3c8cf0"
+            android:id="@id/tv_ok"
+            android:padding="@dimen/dp10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp6"
+            android:text="@string/done_small"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:lineSpacingExtra="4.0sp"
+            android:fontFamily="@font/font_muli_extrabold" />
+    </RelativeLayout>
+    <View
+        android:background="@color/mxskin__f1f1f1_30435b__light"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        app:mxSkin="background" />
+    <ScrollView
+        android:id="@id/scroll_view"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.0">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@id/ll_radio_group_container"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <include
+                android:id="@id/rl_on"
+                layout="@layout/item_sleep_timer" />
+            <include
+                android:id="@id/rl_15"
+                layout="@layout/item_sleep_timer" />
+            <include
+                android:id="@id/rl_30"
+                layout="@layout/item_sleep_timer" />
+            <include
+                android:id="@id/rl_45"
+                layout="@layout/item_sleep_timer" />
+            <include
+                android:id="@id/rl_60"
+                layout="@layout/item_sleep_timer" />
+            <include
+                android:id="@id/rl_custom"
+                layout="@layout/item_sleep_timer" />
+            <View
+                android:background="@color/mxskin__f1f1f1_30435b__light"
+                android:layout_width="fill_parent"
+                android:layout_height="1.0dip"
+                android:layout_marginLeft="@dimen/dp16"
+                android:layout_marginRight="@dimen/dp16"
+                app:mxSkin="background" />
+            <RelativeLayout
+                android:id="@id/rl_end_of_song"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp44"
+                android:layout_marginBottom="@dimen/dp4">
+                <TextView
+                    android:textSize="@dimen/sp16"
+                    android:textStyle="normal"
+                    android:textColor="@color/mxskin__505a78_dadde4__light"
+                    android:id="@id/tv_end_of_song"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp16"
+                    android:text="@string/play_song_till_the_end"
+                    android:layout_centerVertical="true"
+                    android:lineSpacingExtra="4.0sp"
+                    android:fontFamily="@font/font_muli"
+                    app:mxSkin="textColor" />
+                <com.mxtech.videoplayer.optionsmenu.view.BlueModernSwitch
+                    android:id="@id/switch_end_of_song"
+                    android:padding="@dimen/dp8"
+                    android:clickable="true"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="@dimen/dp8"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.appcompat.widget.LinearLayoutCompat>

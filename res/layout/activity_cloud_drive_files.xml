@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@color/mxskin__aurora_background__light"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    app:mxSkin="background"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.mxtech.widget.MXImmersiveToolbar
+        android:theme="?actionBarTheme"
+        android:gravity="center_vertical"
+        android:id="@id/toolbar"
+        android:layout_width="fill_parent"
+        android:layout_height="?actionBarSize"
+        app:contentInsetEnd="0.0dip"
+        app:contentInsetStartWithNavigation="0.0dip"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mxBackground="@drawable/mxskin__theme_toolbar_bg__light"
+        app:mxSkin="toolbarIndicator"
+        app:navigationIcon="@drawable/mxskin__ic_back__light"
+        style="?actionBarStyle">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp18"
+            android:textStyle="normal"
+            android:textColor="@color/mxskin__theme_toolbar_primary_color__light"
+            android:ellipsize="end"
+            android:id="@id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/drive_cloud_drive"
+            android:maxLines="1"
+            android:includeFontPadding="false"
+            android:layout_marginEnd="@dimen/dp50"
+            app:fontFamily="@font/font_muli_semibold"
+            app:mxSkin="textColor" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="end"
+            android:id="@id/iv_order"
+            android:padding="@dimen/dp9"
+            android:visibility="gone"
+            android:layout_width="@dimen/dp42"
+            android:layout_height="@dimen/dp42"
+            android:src="@drawable/ic_music_sort"
+            android:layout_marginEnd="@dimen/dp4"
+            app:mxSkin="tint"
+            app:tint="@color/mxskin__theme_toolbar_primary_color__light" />
+    </com.mxtech.widget.MXImmersiveToolbar>
+    <View
+        android:id="@id/toolbar_split_line"
+        android:background="@color/mxskin__f2f2f2_1c2939__light"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp1"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:mxSkin="background" />
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@id/view_no_internet_layout"
+        android:background="@color/mxskin__ffffff_161a1e__light"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_split_line"
+        app:mxSkin="background">
+        <include
+            android:id="@id/view_no_internet_tips"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp40"
+            android:layout_marginTop="@dimen/dp8"
+            android:layout_marginStart="@dimen/dp16"
+            android:layout_marginEnd="@dimen/dp16"
+            layout="@layout/view_cloud_drive_network_tips" />
+    </LinearLayout>
+    <FrameLayout
+        android:id="@id/container"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/view_no_internet_layout" />
+</androidx.constraintlayout.widget.ConstraintLayout>
