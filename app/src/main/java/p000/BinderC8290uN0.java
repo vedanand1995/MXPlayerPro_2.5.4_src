@@ -1,0 +1,34 @@
+package p000;
+
+import android.os.Binder;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
+
+/* JADX INFO: renamed from: uN0, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: /home/ubuntu/mx-apk-build/build/apk/classes.dex */
+public class BinderC8290uN0 extends Binder implements IInterface {
+    public BinderC8290uN0(String str) {
+        attachInterface(this, str);
+    }
+
+    @Override // android.os.IInterface
+    public final IBinder asBinder() {
+        return this;
+    }
+
+    @Override // android.os.Binder
+    public final boolean onTransact(int i, Parcel parcel, Parcel parcel2, int i2) {
+        if (i <= 16777215) {
+            parcel.enforceInterface(getInterfaceDescriptor());
+        } else if (super.onTransact(i, parcel, parcel2, i2)) {
+            return true;
+        }
+        return mo143s(i, parcel, parcel2);
+    }
+
+    /* JADX INFO: renamed from: s */
+    public boolean mo143s(int i, Parcel parcel, Parcel parcel2) {
+        throw null;
+    }
+}

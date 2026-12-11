@@ -1,0 +1,18 @@
+package com.nimbusds.jose.jwk.source;
+
+import com.nimbusds.jose.jwk.JWK;
+import com.nimbusds.jose.jwk.JWKSelector;
+import com.nimbusds.jose.jwk.JWKSet;
+import com.nimbusds.jose.proc.JWKSecurityContext;
+import java.util.List;
+
+/* JADX INFO: loaded from: /home/ubuntu/mx-apk-build/build/apk/classes2.dex */
+public class JWKSecurityContextJWKSet implements JWKSource<JWKSecurityContext> {
+    @Override // com.nimbusds.jose.jwk.source.JWKSource
+    public List<JWK> get(JWKSelector jWKSelector, JWKSecurityContext jWKSecurityContext) {
+        if (jWKSecurityContext != null) {
+            return jWKSelector.select(new JWKSet(jWKSecurityContext.getKeys()));
+        }
+        throw new IllegalArgumentException("Security Context must not be null");
+    }
+}
